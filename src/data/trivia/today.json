@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T08:25:19.018Z",
-  "model": "gemini-3.6-flash, gemini-3.8-flash",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T10:58:11.344Z",
+  "model": "gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,84 +11,84 @@
   },
   "questions": [
     {
-      "id": "2026-11-28-event-29-q13",
-      "category": "Royalty",
+      "id": "2026-11-29-event-12-q12",
+      "category": "Music",
       "story": "On this day",
-      "question": "On this day in 1919, who made history by taking her seat as the very first female Member of Parliament in the UK House of Commons?",
+      "question": "On this day in 1963, the Beatles released which landmark single in the United Kingdom, their first to use four-track recording equipment?",
       "options": [
-        "Countess Markievicz",
-        "Eleanor Rathbone",
-        "Margaret Bondfield",
-        "Lady Astor"
-      ],
-      "answerIndex": 3,
-      "explanation": "Nancy Astor, Viscountess Astor, became the first woman to physically sit in the House of Commons after her election in 1919.",
-      "context": "On this day in 1919: Lady Astor is elected as a Member of the Parliament of the United Kingdom. She is the first woman to sit in the House of Commons. (Countess Markievicz, the first to be elected, refused to sit.)\nNancy Astor, Viscountess Astor (British politician (1879–1964)): Nancy Witcher Langhorne Astor, Viscountess Astor was an American-born British politician who was the first woman seated as a Member of Parliament (MP), serving from 1919 to 1945. Astor was born in Danville, Virginia, and raised in Greenwood, Virginia.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Nancy_Astor%2C_Viscountess_Astor"
-    },
-    {
-      "id": "2026-11-28-popular-18-q4",
-      "category": "Film",
-      "story": "Most read",
-      "question": "Which upcoming Marvel Cinematic Universe film, directed by the Russo brothers, features Robert Downey Jr. portraying Doctor Doom?",
-      "options": [
-        "Avengers: Doomsday",
-        "Avengers: Secret Wars",
-        "Fantastic Four: First Steps",
-        "Armor Wars"
+        "I Want to Hold Your Hand",
+        "Please Please Me",
+        "Love Me Do",
+        "She Loves You"
       ],
       "answerIndex": 0,
-      "explanation": "Robert Downey Jr. returns to the Marvel Cinematic Universe to play main villain Doctor Doom in Avengers: Doomsday.",
-      "context": "Avengers: Doomsday (Upcoming Marvel Studios film): Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      "explanation": "Recorded in October 1963, 'I Want to Hold Your Hand' was issued in the UK on 29 November 1963 as the band's first four-track release.",
+      "context": "On this day in 1963: \"I Want to Hold Your Hand\", recorded on October 17, 1963, is released by the Beatles in the United Kingdom.\nI Want to Hold Your Hand (1963 single by the Beatles): \"I Want to Hold Your Hand\" is a song by the English rock band the Beatles, written by John Lennon and Paul McCartney. Recorded on 17 October 1963 and released on 29 November 1963 in the United Kingdom, it was the first Beatles record to be made using four-track recording equipment.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/I_Want_to_Hold_Your_Hand"
     },
     {
-      "id": "2026-11-28-popular-39-q1",
-      "category": "Music",
+      "id": "2026-11-29-popular-7-q2",
+      "category": "Film",
       "story": "Most read",
-      "question": "Which English rock, blues and jazz singer achieved a top-ten hit in 1977 with the song 'Pearl's a Singer'?",
+      "question": "Which 2026 film instalment in The Hunger Games franchise serves as a sequel to The Ballad of Songbirds & Snakes?",
       "options": [
-        "Kiki Dee",
-        "Dusty Springfield",
-        "Elkie Brooks",
-        "Bonnie Tyler"
+        "Mockingjay",
+        "The Arena Games",
+        "Sunrise on the Reaping",
+        "Catching Fire"
       ],
       "answerIndex": 2,
-      "explanation": "Elkie Brooks earned a top-ten UK single with 'Pearl's a Singer' in the late 1970s following her tenure in bands like Dada and Vinegar Joe.",
-      "context": "Elkie Brooks (English singer (born 1945)): Elkie Brooks is an English rock, blues and jazz singer. She was a vocalist with the bands Dada and Vinegar Joe, and later became a solo artist. She gained her biggest success in the late 1970s and 1980s, releasing 13 UK Top 75 singles, and reached the top ten with \"Pearl's a Singer\", \"Sunshine After the Rain\", \"Fool (1981), and \"No More the Fool\" (1986). She has been nominated twice for the Brit Awards.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Elkie_Brooks"
+      "explanation": "Sunrise on the Reaping, released in 2026 and based on Suzanne Collins's novel, is the second prequel in the overall film series.",
+      "context": "The Hunger Games: Sunrise on the Reaping (2026 film by Francis Lawrence): The Hunger Games: Sunrise on the Reaping is a 2026 American dystopian film produced and directed by Francis Lawrence from a screenplay by Billy Ray and Michael Lesslie. Based on the 2025 novel Sunrise on the Reaping by Suzanne Collins, it is the sixth installment in The Hunger Games film series, serving as the second prequel to The Hunger Games (2012) after The Hunger Games: The Ballad of Songbirds & Snakes (2023).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Hunger_Games%3A_Sunrise_on_the_Reaping"
     },
     {
-      "id": "2026-11-28-popular-10-q7",
-      "category": "Sport",
+      "id": "2026-11-29-popular-1-q1",
+      "category": "Art",
       "story": "Most read",
-      "question": "Which professional motorcycle racer achieved eight of his first ten Grand Prix World Championships in the premier MotoGP class?",
+      "question": "Which early Greek sculpture is widely noted for displaying an archaic smile?",
       "options": [
-        "Jorge Lorenzo",
-        "Marc Márquez",
-        "Valentino Rossi",
-        "Dani Pedrosa"
+        "Venus de Milo",
+        "Kroisos Kouros",
+        "Discobolus",
+        "Winged Victory of Samothrace"
       ],
       "answerIndex": 1,
-      "explanation": "Spanish road racer Marc Márquez has accumulated ten Grand Prix titles, including eight top-tier MotoGP class championships.",
-      "context": "Marc Márquez (Spanish motorcycle racer (born 1993)): Marc Márquez Alentà is a Spanish Grand Prix motorcycle road racer who races for the Ducati Lenovo Team in MotoGP. He previously raced for Honda's factory team from 2013 to 2023, and for the Ducati satellite team Gresini Racing in 2024. Widely considered one of the greatest motorcycle racers of all time, he has won 10 Grand Prix World Championships, including eight in the MotoGP class.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
+      "explanation": "The Kroisos Kouros is considered one of the finest surviving examples of a statue featuring the distinctive archaic smile.",
+      "context": "Archaic smile (Feature used by Archaic Greek sculptors): The archaic smile was used by sculptors in Archaic Greece, especially in the second quarter of the 6th century BCE, possibly to suggest that their subject was alive and infused with a sense of well-being. One of the most famous examples of the archaic smile is the Kroisos Kouros, and the Peplos Kore is another.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Archaic_smile"
     },
     {
-      "id": "2026-11-28-popular-13-q9",
-      "category": "Science",
+      "id": "2026-11-29-popular-33-q7",
+      "category": "Sport",
       "story": "Most read",
-      "question": "Which general anatomical term describes a flexible body framework maintained purely by fluid pressure inside an organism?",
+      "question": "Prior to entering the NFL, quarterback Aaron Rodgers played college football for which team?",
       "options": [
-        "Cytoskeleton",
-        "Endoskeleton",
-        "Hydroskeleton",
-        "Exoskeleton"
+        "California Golden Bears",
+        "USC Trojans",
+        "UCLA Bruins",
+        "Stanford Cardinal"
       ],
-      "answerIndex": 2,
-      "explanation": "A hydroskeleton relies on hydrostatic pressure from internal body fluids to maintain structural shape, unlike endoskeletons or rigid exoskeletons.",
-      "context": "Skeleton (Part of the body that forms the supporting structure): A skeleton is the structural frame that supports the body of most animals. There are several types of skeletons, including the exoskeleton, which is a rigid outer shell that holds up an organism's shape; the endoskeleton, a rigid internal frame to which the organs and soft tissues attach; and the hydroskeleton, a flexible internal structure supported by the hydrostatic pressure of body fluids.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Skeleton"
+      "answerIndex": 0,
+      "explanation": "Aaron Rodgers played for the California Golden Bears, setting single-season and career records for low interception rates before being drafted in 2005.",
+      "context": "Aaron Rodgers (American football player (born 1983)): Aaron Charles Rodgers is an American professional football quarterback. He played college football for the California Golden Bears, setting the school's record for lowest single-season and career interception rates before being selected by the Green Bay Packers in the first round of the 2005 NFL draft. After backing up Brett Favre for the first three years of his NFL career, Rodgers became the Packers' starting quarterback in 2008.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aaron_Rodgers"
+    },
+    {
+      "id": "2026-11-29-popular-17-q5",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Which television miniseries created by Silka Luisa serves as a direct sequel to the 1982 and 2017 neo-noir science fiction films?",
+      "options": [
+        "Blade Runner 2099",
+        "Altered Carbon",
+        "Cyberpunk 2077",
+        "Total Recall 2070"
+      ],
+      "answerIndex": 0,
+      "explanation": "Blade Runner 2099 was created for Amazon Prime Video as a series continuation of the Blade Runner film franchise.",
+      "context": "Blade Runner 2099 (2026 American television miniseries): Blade Runner 2099 is an American science fiction television miniseries created by Silka Luisa for Amazon Prime Video. It is an installment in the Blade Runner franchise, serving as a sequel to the films Blade Runner (1982) and Blade Runner 2049 (2017). The franchise is based on Philip K. Dick's 1968 novel Do Androids Dream of Electric Sheep?.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Blade_Runner_2099"
     }
   ]
 }
