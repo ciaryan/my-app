@@ -1,108 +1,109 @@
 {
   "version": 1,
-  "date": "2026-11-28",
-  "newsDate": "2026-11-27",
-  "generatedAt": "2026-11-28T07:55:13.417Z",
+  "date": "2026-11-29",
+  "newsDate": "2026-11-28",
+  "generatedAt": "2026-11-29T07:31:33.650Z",
   "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
-    "revisionIds": [1388443216, 1388427453],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+    "revisionIds": [1388657571],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-11-27-8-q3",
+      "id": "2026-11-28-18-q8",
       "category": "Sports",
-      "story": "2026–27 ISU Grand Prix of Figure Skating > 2026 NHK Trophy",
-      "question": "American figure skater Ilia Malinin set a new men's short programme world record at which international competition in Japan?",
-      "options": [
-        "World Championships",
-        "Skate America",
-        "NHK Trophy",
-        "Four Continents"
-      ],
-      "answerIndex": 2,
-      "explanation": "Ilia Malinin scored 114.81 points in the short programme at the NHK Trophy in Tokyo to break the previous record.",
-      "context": "2026–27 ISU Grand Prix of Figure Skating > 2026 NHK Trophy: In figure skating, Ilia Malinin of the United States sets a men's short programme world record with 114.81 points at the NHK Trophy in Tokyo, Japan, surpassing compatriot Nathan Chen's previous record of 113.97 points set at the 2022 Winter Olympics.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_NHK_Trophy",
+      "story": "2026 Copa Libertadores > 2026 Copa Libertadores final > SE Palmeiras in international football",
+      "question": "Which Brazilian football team won their fourth Copa Libertadores title by defeating Estudiantes de La Plata 1–0 in the final?",
+      "options": ["São Paulo", "Santos", "Flamengo", "Palmeiras"],
+      "answerIndex": 3,
+      "explanation": "Palmeiras secured the South American championship with a 1–0 victory, joining Flamengo as the joint-most successful Brazilian side in the tournament's history.",
+      "context": "2026 Copa Libertadores > 2026 Copa Libertadores final > SE Palmeiras in international football: In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo, the most successful Brazilian clubs in the continental competition.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+      "topicUrl": "https://en.wikipedia.org/wiki/SE_Palmeiras_in_international_football",
       "readMore": {
-        "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261127-majestic-malinin-breaks-short-programme-world-record"
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review"
       }
     },
     {
-      "id": "2026-11-27-3-q9",
-      "category": "Business and economy",
-      "story": "2026 Iran war fuel crisis",
-      "question": "Which international low-cost airline saw its main operating subsidiary file for bankruptcy following a surge in jet fuel prices?",
-      "options": [
-        "Wizz Air",
-        "Play",
-        "Norse Atlantic Airways",
-        "Norwegian Air Shuttle"
-      ],
-      "answerIndex": 2,
-      "explanation": "Rising fuel expenses led the subsidiary of Norse Atlantic Airways to seek insolvency protection and halt flight operations.",
-      "context": "2026 Iran war fuel crisis: Norwegian low-cost carrier Norse Atlantic Airways announces that its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding amid rising fuel costs, cancelling all flights and suspending ticket sales.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis",
-      "readMore": {
-        "publisher": "CNBC",
-        "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html"
-      }
-    },
-    {
-      "id": "2026-11-27-7-q2",
+      "id": "2026-11-28-17-q7",
       "category": "Politics and elections",
-      "story": "2026 New Zealand general election",
-      "question": "Following special vote counting in New Zealand's election, which political group found itself holding a potential kingmaker position after the ruling coalition lost its majority?",
+      "story": "2026 Victorian state election",
+      "question": "Who made history in the Victorian state election by becoming the first millennial and the first woman elected premier via a general election victory?",
       "options": [
-        "ACT New Zealand",
-        "The Green Party",
-        "Te Pāti Māori",
-        "The Opportunity Party"
+        "Daniel Andrews",
+        "Jacinta Allan",
+        "Ben Carroll",
+        "Jess Wilson"
       ],
       "answerIndex": 3,
-      "explanation": "As the governing coalition fell to 65 seats, the Opportunity Party ended up in a position to determine the parliamentary majority.",
-      "context": "2026 New Zealand general election: The counting of special votes results in the National Party losing two electorate seats, including one overhang seat. The National–ACT–NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election",
+      "explanation": "Liberal leader Jess Wilson led her party to victory, ending Labor's run in government after incumbent premier Ben Carroll conceded defeat.",
+      "context": "2026 Victorian state election: Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
       "readMore": {
-        "publisher": "BBC News",
-        "url": "https://www.bbc.com/news/articles/c670278qk879o"
+        "publisher": "ABC News Australia",
+        "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
       }
     },
     {
-      "id": "2026-11-26-15-q5",
-      "category": "Law and crime",
-      "story": "",
-      "question": "An argument between drivers operating which mode of transport in Beirut escalated into a deadly street shootout?",
-      "options": ["Trams", "Minibuses", "Taxis", "Delivery vans"],
+      "id": "2026-11-28-4-q9",
+      "category": "Armed conflicts and attacks",
+      "story": "Piracy off the coast of Somalia",
+      "question": "Off the coast of which Middle Eastern nation did armed attackers from Somalia board and hijack the merchant vessel Marsa Virgo?",
+      "options": ["Djibouti", "Yemen", "Oman", "Saudi Arabia"],
       "answerIndex": 1,
-      "explanation": "A dispute between minibus drivers in the Lebanese capital escalated into gunfire on the street.",
-      "context": "A shootout between minibus drivers after a quarrel on a street in Beirut, Lebanon, kills two people and injures three more.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_26",
+      "explanation": "Gunmen hiding among refugees seized the Panama-flagged ship off Balhaf in Yemeni waters.",
+      "context": "Piracy off the coast of Somalia: Six gunmen from Somalia that were hiding among refugees in Yemen hijack Panama-flagged merchant vessel Marsa Virgo off Balhaf, Yemen.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+      "topicUrl": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia",
       "readMore": {
-        "publisher": "L’Orient Today",
-        "url": "https://today.lorientlejour.com/article/1555723/minibus-drivers-exchange-gunfire-in-broad-daylight-on-a-south-beirut-street.html"
+        "publisher": "AFP via Arab News",
+        "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"
       }
     },
     {
-      "id": "2026-11-27-4-q1",
+      "id": "2026-11-28-9-q1",
       "category": "Business and economy",
       "story": "",
-      "question": "Which European nation officially entered a recession after its economy shrank for two quarters in a row?",
-      "options": ["Germany", "France", "Italy", "Spain"],
+      "question": "Which American financial institution became the largest US bank failure since April 2024 after being shut down by regulators?",
+      "options": [
+        "Silicon Valley Bank",
+        "United Fidelity Bank",
+        "Signature Bank",
+        "Republic First Bancorp"
+      ],
       "answerIndex": 1,
-      "explanation": "France experienced two consecutive quarters of economic contraction, resulting in a formal recession.",
-      "context": "France’s economy is contracted for two consecutive quarters and enters into a recession.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27",
+      "explanation": "Regulators closed United Fidelity Bank of Indiana due to concerns over potential debt default, making it the biggest American bank failure in over two years.",
+      "context": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
       "readMore": {
-        "publisher": "AOL",
-        "url": "https://www.aol.com/articles/france-falls-recession-143511000.html"
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+      }
+    },
+    {
+      "id": "2026-11-28-15-q5",
+      "category": "Politics and elections",
+      "story": "2026 Taiwanese local elections",
+      "question": "Which opposition political party won control of 12 local governments in Taiwan's municipal elections?",
+      "options": [
+        "New Party",
+        "Taiwan People's Party",
+        "Democratic Progressive Party",
+        "Kuomintang"
+      ],
+      "answerIndex": 3,
+      "explanation": "The opposition Kuomintang secured 12 out of 22 local administrations, while the ruling Democratic Progressive Party gained control of 10.",
+      "context": "2026 Taiwanese local elections: The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections",
+      "readMore": {
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
       }
     }
   ]
