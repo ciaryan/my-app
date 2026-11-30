@@ -1,63 +1,47 @@
 {
   "version": 1,
-  "date": "2026-11-29",
-  "newsDate": "2026-11-28",
-  "generatedAt": "2026-11-29T07:31:33.650Z",
+  "date": "2026-11-30",
+  "newsDate": "2026-11-29",
+  "generatedAt": "2026-11-30T08:33:09.546Z",
   "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-    "revisionIds": [1388657571],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+    "revisionIds": [1388812451, 1388800930],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-11-28-18-q8",
-      "category": "Sports",
-      "story": "2026 Copa Libertadores > 2026 Copa Libertadores final > SE Palmeiras in international football",
-      "question": "Which Brazilian football team won their fourth Copa Libertadores title by defeating Estudiantes de La Plata 1–0 in the final?",
-      "options": ["São Paulo", "Santos", "Flamengo", "Palmeiras"],
-      "answerIndex": 3,
-      "explanation": "Palmeiras secured the South American championship with a 1–0 victory, joining Flamengo as the joint-most successful Brazilian side in the tournament's history.",
-      "context": "2026 Copa Libertadores > 2026 Copa Libertadores final > SE Palmeiras in international football: In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo, the most successful Brazilian clubs in the continental competition.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-      "topicUrl": "https://en.wikipedia.org/wiki/SE_Palmeiras_in_international_football",
-      "readMore": {
-        "publisher": "FIFA",
-        "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review"
-      }
-    },
-    {
-      "id": "2026-11-28-17-q7",
+      "id": "2026-11-28-18-q11",
       "category": "Politics and elections",
-      "story": "2026 Victorian state election",
-      "question": "Who made history in the Victorian state election by becoming the first millennial and the first woman elected premier via a general election victory?",
+      "story": "2024–2026 Georgian protests",
+      "question": "Protesters gathered in Tbilisi to mark two years since their government suspended its bid to join which international block?",
       "options": [
-        "Daniel Andrews",
-        "Jacinta Allan",
-        "Ben Carroll",
-        "Jess Wilson"
+        "Council of Europe",
+        "NATO",
+        "World Trade Organization",
+        "European Union"
       ],
       "answerIndex": 3,
-      "explanation": "Liberal leader Jess Wilson led her party to victory, ending Labor's run in government after incumbent premier Ben Carroll conceded defeat.",
-      "context": "2026 Victorian state election: Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
+      "explanation": "Tens of thousands of people rallied in Georgia to protest the government's decision two years prior to pause negotiations on joining the EU.",
+      "context": "2024–2026 Georgian protests: Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+      "topicUrl": "https://en.wikipedia.org/wiki/2024%E2%80%932026_Georgian_protests",
       "readMore": {
-        "publisher": "ABC News Australia",
-        "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
+        "publisher": "Euronews",
+        "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
       }
     },
     {
-      "id": "2026-11-28-4-q9",
+      "id": "2026-11-28-8-q12",
       "category": "Armed conflicts and attacks",
       "story": "Piracy off the coast of Somalia",
-      "question": "Off the coast of which Middle Eastern nation did armed attackers from Somalia board and hijack the merchant vessel Marsa Virgo?",
-      "options": ["Djibouti", "Yemen", "Oman", "Saudi Arabia"],
-      "answerIndex": 1,
-      "explanation": "Gunmen hiding among refugees seized the Panama-flagged ship off Balhaf in Yemeni waters.",
-      "context": "Piracy off the coast of Somalia: Six gunmen from Somalia that were hiding among refugees in Yemen hijack Panama-flagged merchant vessel Marsa Virgo off Balhaf, Yemen.",
+      "question": "A UAE-operated merchant vessel was hijacked off the coast of Yemen by armed attackers originating from which nation?",
+      "options": ["Sudan", "Eritrea", "Somalia", "Djibouti"],
+      "answerIndex": 2,
+      "explanation": "Six armed Somali men seized the vessel Marsa Virgo off the coast of Yemen after disguising themselves among refugees.",
+      "context": "Piracy off the coast of Somalia: Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama-flagged, United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf, Yemen.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
       "topicUrl": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia",
       "readMore": {
@@ -66,19 +50,19 @@
       }
     },
     {
-      "id": "2026-11-28-9-q1",
+      "id": "2026-11-28-9-q7",
       "category": "Business and economy",
       "story": "",
-      "question": "Which American financial institution became the largest US bank failure since April 2024 after being shut down by regulators?",
+      "question": "Regulators shut down United Fidelity Bank, marking the largest failure of a US bank since which major collapse in 2023?",
       "options": [
+        "First Republic Bank",
         "Silicon Valley Bank",
-        "United Fidelity Bank",
         "Signature Bank",
-        "Republic First Bancorp"
+        "Silvergate Bank"
       ],
-      "answerIndex": 1,
-      "explanation": "Regulators closed United Fidelity Bank of Indiana due to concerns over potential debt default, making it the biggest American bank failure in over two years.",
-      "context": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
+      "answerIndex": 0,
+      "explanation": "With approximately $5.9 billion in assets, the closure of United Fidelity Bank became the biggest US banking collapse since First Republic Bank fell in 2023.",
+      "context": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since First Republic Bank's in 2023.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
       "readMore": {
         "publisher": "CNN",
@@ -86,24 +70,35 @@
       }
     },
     {
-      "id": "2026-11-28-15-q5",
-      "category": "Politics and elections",
-      "story": "2026 Taiwanese local elections",
-      "question": "Which opposition political party won control of 12 local governments in Taiwan's municipal elections?",
-      "options": [
-        "New Party",
-        "Taiwan People's Party",
-        "Democratic Progressive Party",
-        "Kuomintang"
-      ],
-      "answerIndex": 3,
-      "explanation": "The opposition Kuomintang secured 12 out of 22 local administrations, while the ruling Democratic Progressive Party gained control of 10.",
-      "context": "2026 Taiwanese local elections: The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
+      "id": "2026-11-28-13-q8",
+      "category": "Law and crime",
+      "story": "2026 European unrest > Flamingo Revolution",
+      "question": "Anti-government protests demanding the resignation of Prime Minister Edi Rama led to clashes with police in which country?",
+      "options": ["Albania", "North Macedonia", "Kosovo", "Montenegro"],
+      "answerIndex": 0,
+      "explanation": "Thousands of demonstrators gathered in Tirana to push for the resignation of Albanian Prime Minister Edi Rama.",
+      "context": "2026 European unrest > Flamingo Revolution: Thousands of protesters demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons. At least 30 people are injured, and three protesters are arrested.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections",
+      "topicUrl": "https://en.wikipedia.org/wiki/Flamingo_Revolution",
       "readMore": {
-        "publisher": "The Guardian",
-        "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana"
+      }
+    },
+    {
+      "id": "2026-11-29-8-q2",
+      "category": "Politics and elections",
+      "story": "2026 Swiss referendums",
+      "question": "Voters in which European country recently passed a referendum measure to curb noise pollution by restricting the use of fireworks?",
+      "options": ["Germany", "Switzerland", "Netherlands", "Austria"],
+      "answerIndex": 1,
+      "explanation": "Swiss voters backed ballot measures to limit firework usage for noise reduction and ease arms export rules, while turning down proposed tax adjustments.",
+      "context": "2026 Swiss referendums: Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Swiss_referendums",
+      "readMore": {
+        "publisher": "AFP via MSN",
+        "url": "https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"
       }
     }
   ]
