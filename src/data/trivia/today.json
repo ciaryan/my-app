@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T08:56:28.782Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T23:03:28.489Z",
   "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,74 +11,64 @@
   },
   "questions": [
     {
-      "id": "2026-11-30-selected-10-q2",
-      "category": "Science",
+      "id": "2026-12-01-event-61-q11",
+      "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1934, which iconic steam locomotive became the first to officially reach a speed of over 100 miles per hour?",
-      "options": ["Mallard", "Rocket", "City of Truro", "Flying Scotsman"],
-      "answerIndex": 3,
-      "explanation": "No. 4472 Flying Scotsman became the first steam locomotive to be officially recorded exceeding 100 mph (161 km/h) in 1934.",
-      "context": "On this day in 1934: Flying Scotsman became the first steam locomotive officially to exceed 100 miles per hour (161 km/h).\nLNER Class A3 4472 Flying Scotsman (British express steam locomotive): No. 4472 Flying Scotsman is an LNER Class A3 4-6-2 \"Pacific\" type steam locomotive built in 1923 for the London and North Eastern Railway (LNER) at Doncaster Works to a design by Sir Nigel Gresley.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/LNER_Class_A3_4472_Flying_Scotsman"
+      "question": "On this day in 1640, João IV was acclaimed as ruler of Portugal, bringing an end to 59 years of personal union with which kingdom?",
+      "options": ["Scotland", "Spain", "England", "France"],
+      "answerIndex": 1,
+      "explanation": "The ascension of King João IV ended the Iberian Union, which had united the Portuguese and Spanish crowns under the Habsburg dynasty since 1580.",
+      "context": "On this day in 1640: End of the Iberian Union: Portugal acclaims as King João IV of Portugal, ending 59 years of personal union of the crowns of Portugal and Spain and the end of the rule of the Philippine Dynasty.\nIberian Union (Union of Castile, Aragon and Portugal, 1580–1640): The Iberian Union, or the Hispanic Monarchy, describes the period from 1580 to 1640 in which the Monarchy of Spain under the Habsburg dynasty, then the personal union of the crowns of Castile and Aragon, brought in personal union also the Kingdom of Portugal.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Iberian_Union"
     },
     {
-      "id": "2026-11-30-popular-6-q4",
+      "id": "2026-12-01-popular-3-q1",
+      "category": "Film",
+      "story": "Most read",
+      "question": "Which filmmaker was chosen to direct the upcoming standalone space opera Star Wars: Starfighter?",
+      "options": [
+        "Gareth Edwards",
+        "Shawn Levy",
+        "J. J. Abrams",
+        "Rian Johnson"
+      ],
+      "answerIndex": 1,
+      "explanation": "Shawn Levy was tapped to direct Star Wars: Starfighter, working alongside screenwriter Jonathan Tropper.",
+      "context": "Star Wars: Starfighter (Upcoming film directed by Shawn Levy): Star Wars: Starfighter is an upcoming American space opera film directed by Shawn Levy and written by Jonathan Tropper. Produced by Lucasfilm and 21 Laps Entertainment, and set to be distributed by Walt Disney Studios Motion Pictures, it is intended to be a standalone installment in the Star Wars franchise set five years after the events of the film Star Wars: The Rise of Skywalker (2019).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Star_Wars%3A_Starfighter"
+    },
+    {
+      "id": "2026-12-01-popular-12-q3",
       "category": "Music",
       "story": "Most read",
-      "question": "Al Jardine is best known as a co-founder and rhythm guitarist of which iconic American rock group?",
-      "options": ["The Doors", "The Beach Boys", "The Monkees", "The Byrds"],
-      "answerIndex": 1,
-      "explanation": "Al Jardine co-founded the Beach Boys, performing rhythm guitar, harmony vocals, and occasional lead vocals.",
-      "context": "Al Jardine (American musician (born 1942)): Alan Charles Jardine is an American musician, singer, and songwriter who co-founded the Beach Boys. He is best known as the band's rhythm guitarist, harmony vocalist, and occasional lead singer on singles such as \"Help Me, Rhonda\" (1965) and \"Then I Kissed Her\" (1965).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Al_Jardine"
+      "question": "Formed in Hawthorne, California, in 1961, which iconic rock group became famous for their vocal harmonies and \"California sound\"?",
+      "options": ["The Byrds", "The Eagles", "The Monkees", "The Beach Boys"],
+      "answerIndex": 3,
+      "explanation": "The Beach Boys were founded in 1961 by the Wilson brothers, Mike Love, and Al Jardine, establishing their signature West Coast musical style.",
+      "context": "The Beach Boys (American rock band): The Beach Boys were an American rock band formed in Hawthorne, California, in 1961. The group's founding members were brothers Brian, Dennis, and Carl Wilson, their cousin Mike Love, and their friend Al Jardine. One of the most popular and influential acts of the rock era, they are known for their musical ingenuity, vocal harmonies, and lyrics initially reflecting southern California's youth culture of surfing, cars, and romance dubbed the \"California sound\".",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Beach_Boys"
     },
     {
-      "id": "2026-11-30-popular-38-q8",
-      "category": "Art",
-      "story": "Most read",
-      "question": "American visual artist Cynthia Plaster Caster became widely recognized for creating plaster casts of what?",
-      "options": [
-        "Celebrities' erect penises",
-        "Pop stars' footprints",
-        "Famous musicians' hands",
-        "Actors' faces"
-      ],
-      "answerIndex": 0,
-      "explanation": "Cynthia Dorothy Albritton built her artistic reputation by producing plaster casts of famous musicians and artists.",
-      "context": "Cynthia Plaster Caster (American artist (1947–2022)): Cynthia Dorothy Albritton, better known by the pseudonym Cynthia Plaster Caster, was an American visual artist and self-described \"recovering groupie\" who gained fame for creating plaster casts of celebrities' erect penises. Albritton began her career in 1968 by casting penises of rock musicians. She later expanded her subjects to include filmmakers and other types of artists, eventually amassing a collection of over 70 plaster penises. In 2000, she began casting female artists' breasts.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Cynthia_Plaster_Caster"
-    },
-    {
-      "id": "2026-11-30-popular-18-q5",
+      "id": "2026-12-01-popular-2-q2",
       "category": "Literature",
       "story": "Most read",
-      "question": "The 2026 war film The Mosquito Bowl was adapted from a non-fiction book written by which author?",
-      "options": [
-        "Jon Krakauer",
-        "Buzz Bissinger",
-        "Sebastian Junger",
-        "Michael Lewis"
-      ],
-      "answerIndex": 1,
-      "explanation": "Peter Berg directed the film based on Buzz Bissinger's 2022 non-fiction work about World War II.",
-      "context": "The Mosquito Bowl (2026 film by Peter Berg): The Mosquito Bowl is a 2026 American war film directed, co-written, and produced by Peter Berg for Netflix. Based on the 2022 Buzz Bissinger non-fiction novel The Mosquito Bowl: A Game of Life and Death in World War II, the film stars Nicholas Galitzine, Bill Skarsgård, Ray Nicholson, and Tom Francis in the leading roles.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Mosquito_Bowl"
+      "question": "Directed by Nitesh Tiwari, the 2026 Indian epic film Ramayana is based on the ancient Hindu text attributed to which author?",
+      "options": ["Valmiki", "Vyasa", "Kalidasa", "Tulsidas"],
+      "answerIndex": 0,
+      "explanation": "The two-part cinematic adaptation is based on the classical epic written by the sage Valmiki.",
+      "context": "Ramayana (2026 film) (Indian film by Nitesh Tiwari): Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
     },
     {
-      "id": "2026-11-30-popular-19-q6",
-      "category": "TV",
+      "id": "2026-12-01-popular-4-q9",
+      "category": "History",
       "story": "Most read",
-      "question": "The drama series The Hunting Wives, which aired on Netflix, is based on a book written by which author?",
-      "options": [
-        "Gillian Flynn",
-        "Liane Moriarty",
-        "Paula Hawkins",
-        "May Cobb"
-      ],
-      "answerIndex": 3,
-      "explanation": "The Hunting Wives television series is adapted directly from May Cobb's novel of the same name.",
-      "context": "The Hunting Wives (American drama television series): The Hunting Wives is an American drama television series based on the novel of the same name by May Cobb. It stars Brittany Snow, Malin Åkerman, Evan Jonigkeit, Katie Lowes, George Ferrier, Dermot Mulroney, Jaime Ray Newman, and Chrissy Metz. The series premiered on Netflix on July 21, 2025. In September 2025, the series was renewed for a second season, which premiered on November 26, 2026. In October 2026, the series was renewed for a third season.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Hunting_Wives"
+      "question": "Founded in 2013 and led by Santiago Abascal, Vox is a nationalist, far-right political party based in which country?",
+      "options": ["Spain", "Portugal", "Italy", "Argentina"],
+      "answerIndex": 0,
+      "explanation": "Vox is a Spanish right-wing political party established in 2013 and headed by party president Santiago Abascal.",
+      "context": "Vox (political party) (Far-right political party in Spain): Vox is a nationalist, far-right and Eurosceptic political party in Spain. Founded in 2013, it is led by party president Santiago Abascal, and vice president and secretary-general Ignacio Garriga.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vox_(political_party)"
     }
   ]
 }
