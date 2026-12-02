@@ -1,119 +1,114 @@
 {
   "version": 1,
-  "date": "2026-12-01",
-  "newsDate": "2026-11-30",
-  "generatedAt": "2026-12-01T22:34:59.957Z",
-  "model": "gemini-3.8-flash, gemini-3.5-flash",
+  "date": "2026-12-02",
+  "newsDate": "2026-12-01",
+  "generatedAt": "2026-12-02T02:19:45.830Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
-    "revisionIds": [1389072351, 1389072872],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+    "revisionIds": [1389144482, 1389072351],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-11-29-13-q9",
-      "category": "Sports",
-      "story": "",
-      "question": "American hurdles star Masai Russell was named World Athletics Athlete of the Year after an unbeaten season in which event?",
+      "id": "2026-12-01-5-q1",
+      "category": "International relations",
+      "story": "China–North Korea relations",
+      "question": "North Korean leader Kim Jong Un recently travelled to Beijing for a state visit focusing on economic and trade ties. Which mode of transport did he use for the journey?",
       "options": [
-        "400-metre hurdles",
-        "60-metre hurdles",
-        "100-metre hurdles",
-        "100-metre sprint"
+        "A private jet",
+        "A naval frigate",
+        "A high-speed bullet train",
+        "An armoured train"
       ],
-      "answerIndex": 2,
-      "explanation": "Masai Russell achieved the prestigious World Athletics award following world records and an unbeaten run in the 100-metre hurdles.",
-      "context": "In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their undefeated seasons and world-record performances.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
-      "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/dos-santos-and-russell-named-world-athletes-year"
-      }
-    },
-    {
-      "id": "2026-11-30-8-q1",
-      "category": "Law and crime",
-      "story": "International Criminal Court investigation in the Philippines",
-      "question": "Which former Asian president has become the first from the continent to go on trial before the International Criminal Court?",
-      "options": [
-        "Mahathir Mohamad",
-        "Ferdinand Marcos Jr.",
-        "Rodrigo Duterte",
-        "Joko Widodo"
-      ],
-      "answerIndex": 2,
-      "explanation": "Rodrigo Duterte is facing trial at the ICC over crimes against humanity linked to his aggressive anti-narcotics campaign in the Philippines.",
-      "context": "International Criminal Court investigation in the Philippines: The International Criminal Court begins the trial of Rodrigo Duterte, the first former leader of an Asian nation to stand trial before the court, on three counts of crimes against humanity stemming from his war on drugs as Davao City mayor and later as president of the Philippines.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/International_Criminal_Court_investigation_in_the_Philippines",
-      "readMore": {
-        "publisher": "AFP via ABS-CBN News",
-        "url": "https://www.abs-cbn.com/news/nation/2026/11/30/duterte-pleads-not-guilty-at-start-of-icc-trial-1719"
-      }
-    },
-    {
-      "id": "2026-11-30-1-q10",
-      "category": "Armed conflicts and attacks",
-      "story": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear",
-      "question": "In which body of water did an American military strike hit a suspected drug vessel as part of Operation Southern Spear?",
-      "options": [
-        "Pacific Ocean",
-        "Caribbean Sea",
-        "Gulf of Mexico",
-        "Bering Sea"
-      ],
-      "answerIndex": 1,
-      "explanation": "An American airstrike hit an alleged narcotics vessel operating in the Caribbean Sea as part of the ongoing operation.",
-      "context": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear: Six people are killed in an American airstrike against an alleged drug boat in the Caribbean Sea, bringing the total number of people killed since the strikes began to 246.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
+      "answerIndex": 3,
+      "explanation": "The North Korean leader made his trip to China aboard his dedicated armoured railway train, named Taeyangho.",
+      "context": "China–North Korea relations: North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The high-level visit will reportedly focus on promoting economic and trade ties between both countries.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/China%E2%80%93North_Korea_relations",
       "readMore": {
         "publisher": "AP",
-        "url": "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1"
+        "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
       }
     },
     {
-      "id": "2026-11-30-11-q4",
+      "id": "2026-12-01-8-q3",
       "category": "Politics and elections",
-      "story": "2026 Swedish general election, 2026 Swedish government formation",
-      "question": "The Riksdag recently voted to approve which politician for a second consecutive term as prime minister?",
+      "story": "2026 Victorian state election",
+      "question": "In a historic moment for Australian politics, a political party outside the Labor–Coalition rivalry is set to form the official opposition in Victoria for the first time. Which party reached this milestone?",
       "options": [
-        "Ulf Kristersson",
-        "Jimmie Åkesson",
-        "Stefan Löfven",
-        "Magdalena Andersson"
+        "The Greens",
+        "One Nation",
+        "The Animal Justice Party",
+        "The Liberal Democrats"
       ],
       "answerIndex": 0,
-      "explanation": "Sweden's parliament re-elected Ulf Kristersson as prime minister following party splits and abstentions in the chamber.",
-      "context": "2026 Swedish general election, 2026 Swedish government formation: The Riksdag elects Ulf Kristersson for a second consecutive term as Swedish prime minister, following a split in the Centre Party and the abstention of the Sweden Democrats.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
+      "explanation": "The Victorian Greens secured enough support to form the state's official parliamentary opposition, breaking the traditional two-party monopoly.",
+      "context": "2026 Victorian state election: The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first Green political party to form opposition on a state or federal level, and the first outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17"
+        "publisher": "ABC News Australia",
+        "url": "https://www.abc.net.au/news/2026-12-01/ellen-sandell-victorian-greens-opposition-leader/107447104"
       }
     },
     {
-      "id": "2026-11-30-9-q2",
-      "category": "Law and crime",
-      "story": "Libyan financing in the 2007 French presidential election",
-      "question": "The Court of Appeal in Paris has upheld the criminal conspiracy conviction of which former president?",
+      "id": "2026-12-01-1-q9",
+      "category": "Armed conflicts and attacks",
+      "story": "Middle Eastern crisis > 2026 Iran war",
+      "question": "According to reports from Iran's Islamic Revolutionary Guard Corps, three oil tankers were struck by naval mines in which strategic waterway?",
       "options": [
-        "François Hollande",
-        "Jacques Chirac",
-        "Nicolas Sarkozy",
-        "Valéry Giscard d'Estaing"
+        "Bab-el-Mandeb",
+        "Strait of Malacca",
+        "Strait of Hormuz",
+        "Suez Canal"
       ],
       "answerIndex": 2,
-      "explanation": "An appeals court affirmed Nicolas Sarkozy's five-year prison sentence, alongside fines and bans from voting and holding public office.",
-      "context": "Libyan financing in the 2007 French presidential election: The Court of Appeal of Paris upholds the criminal conspiracy convictions for former French president Nicolas Sarkozy, who is again sentenced to five years in prison, a €100,000 fine, a five-year ban from holding public office, and an additional five-year loss of voting rights. Former interior minister Brice Hortefeux's two-year sentence for electronic tagging is also upheld, while former adviser Claude Guéant's prison sentence is reduced to five years.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/Libyan_financing_in_the_2007_French_presidential_election",
+      "explanation": "Iranian forces claimed three shipping vessels sustained damage from underwater explosives within the Strait of Hormuz.",
+      "context": "Middle Eastern crisis > 2026 Iran war: Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Iran_war",
       "readMore": {
-        "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
+      }
+    },
+    {
+      "id": "2026-11-30-14-q8",
+      "category": "Science and technology",
+      "story": "",
+      "question": "British Prime Minister Andy Burnham revealed that an artificial intelligence exploit was used in a major cyberattack targeting which government department?",
+      "options": [
+        "Department for Work and Pensions",
+        "HM Revenue and Customs",
+        "Home Office",
+        "Department for Transport"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Prime Minister confirmed that attackers used AI tools to breach the Department for Work and Pensions, locking out millions of users.",
+      "context": "British prime minister Andy Burnham confirms that last week's cyberattack on the Department for Work and Pensions was enabled using AI and warns of further AI-enabled attacks to come. Millions of welfare recipients remain locked out of online services.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
+      "readMore": {
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
+      }
+    },
+    {
+      "id": "2026-12-01-6-q2",
+      "category": "International relations",
+      "story": "Estonia–Russia relations, Russian sabotage operations in Europe",
+      "question": "Following attempted sabotage against local defence firms, which Baltic nation took the measure of closing all five of its border crossings with Russia?",
+      "options": ["Finland", "Lithuania", "Estonia", "Latvia"],
+      "answerIndex": 2,
+      "explanation": "Estonian authorities closed every border crossing along the Russian frontier after security services identified Russian intelligence involvement in sabotage attempts.",
+      "context": "Estonia–Russia relations, Russian sabotage operations in Europe: Estonia closes all five border crossings with Russia following an attempted sabotage targeting Estonian defence manufacturers. The Estonian Internal Security Service attributes the incidents to Russian intelligence agencies.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/Estonia%E2%80%93Russia_relations",
+      "readMore": {
+        "publisher": "AP",
+        "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
       }
     }
   ]
