@@ -1,114 +1,99 @@
 {
   "version": 1,
-  "date": "2026-12-02",
-  "newsDate": "2026-12-01",
-  "generatedAt": "2026-12-02T02:19:45.830Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-03",
+  "newsDate": "2026-12-02",
+  "generatedAt": "2026-12-03T00:35:23.678Z",
+  "model": "gemini-3.6-flash, gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
-    "revisionIds": [1389144482, 1389072351],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+    "revisionIds": [1389305619],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-01-5-q1",
-      "category": "International relations",
-      "story": "China–North Korea relations",
-      "question": "North Korean leader Kim Jong Un recently travelled to Beijing for a state visit focusing on economic and trade ties. Which mode of transport did he use for the journey?",
+      "id": "2026-12-02-16-q4",
+      "category": "Sports",
+      "story": "2026 Major League Baseball lockout",
+      "question": "Why did team owners in Major League Baseball initiate a player lockout?",
       "options": [
-        "A private jet",
-        "A naval frigate",
-        "A high-speed bullet train",
-        "An armoured train"
+        "A disagreement over a proposed salary cap",
+        "A dispute regarding player drug testing protocols",
+        "An argument over expanding the regular season schedule",
+        "A disagreement regarding international player draft rules"
       ],
-      "answerIndex": 3,
-      "explanation": "The North Korean leader made his trip to China aboard his dedicated armoured railway train, named Taeyangho.",
-      "context": "China–North Korea relations: North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The high-level visit will reportedly focus on promoting economic and trade ties between both countries.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
-      "topicUrl": "https://en.wikipedia.org/wiki/China%E2%80%93North_Korea_relations",
+      "answerIndex": 0,
+      "explanation": "MLB ownership implemented the lockout after negotiations with the players' association broke down over a salary cap dispute.",
+      "context": "2026 Major League Baseball lockout: The ownership of Major League Baseball begins a lockout of their players association after the parties fail to reach a new collective bargaining agreement the day prior over a salary cap dispute.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+        "publisher": "Major League Baseball",
+        "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
       }
     },
     {
-      "id": "2026-12-01-8-q3",
-      "category": "Politics and elections",
-      "story": "2026 Victorian state election",
-      "question": "In a historic moment for Australian politics, a political party outside the Labor–Coalition rivalry is set to form the official opposition in Victoria for the first time. Which party reached this milestone?",
-      "options": [
-        "The Greens",
-        "One Nation",
-        "The Animal Justice Party",
-        "The Liberal Democrats"
-      ],
+      "id": "2026-12-02-8-q1",
+      "category": "Business and economy",
+      "story": "Petroleum industry in Kenya",
+      "question": "Which nation recently initiated its first commercial production of crude oil in Turkana County?",
+      "options": ["Ethiopia", "Tanzania", "Kenya", "Uganda"],
+      "answerIndex": 2,
+      "explanation": "President William Ruto officially launched commercial crude oil extraction in Kenya, targeting an initial daily output of 20,000 barrels.",
+      "context": "Petroleum industry in Kenya: Kenya becomes an oil-producing country as President William Ruto launches commercial crude oil production in Turkana County, with the Gulf Energy-operated project initially targeting 20,000 barrels daily.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "topicUrl": "https://en.wikipedia.org/wiki/Petroleum_industry_in_Kenya",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"
+      }
+    },
+    {
+      "id": "2026-12-02-14-q2",
+      "category": "Law and crime",
+      "story": "",
+      "question": "Fourteen runners from which country were ordered by a Chilean court to pay a fine after damaging an ancient archaeological site in the Atacama Desert?",
+      "options": ["France", "Germany", "Italy", "Spain"],
       "answerIndex": 0,
-      "explanation": "The Victorian Greens secured enough support to form the state's official parliamentary opposition, breaking the traditional two-party monopoly.",
-      "context": "2026 Victorian state election: The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first Green political party to form opposition on a state or federal level, and the first outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+      "explanation": "The French athletes were released after paying 50 million pesos and received a three-year ban from entering Chile.",
+      "context": "A Chilean court releases 14 French runners accused of damaging the protected Atacama Giant archaeological site in the Atacama Desert, ordering them to pay 50 million pesos (US$48,560) and prohibiting their return for three years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "readMore": {
+        "publisher": "AP",
+        "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"
+      }
+    },
+    {
+      "id": "2026-12-02-15-q3",
+      "category": "Politics and elections",
+      "story": "2019 Bougainvillean independence referendum",
+      "question": "The parliament of which country voted against ratifying the 2019 independence referendum for Bougainville?",
+      "options": ["Solomon Islands", "Fiji", "Vanuatu", "Papua New Guinea"],
+      "answerIndex": 3,
+      "explanation": "Papua New Guinea's parliament rejected the ratification, with Prime Minister James Marape proposing a 15-year self-governing transition period instead.",
+      "context": "2019 Bougainvillean independence referendum: The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville. Incumbent prime minister James Marape proposes to Bougainville a 15-year self-government period before another parliamentary vote.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "topicUrl": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum",
       "readMore": {
         "publisher": "ABC News Australia",
-        "url": "https://www.abc.net.au/news/2026-12-01/ellen-sandell-victorian-greens-opposition-leader/107447104"
+        "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
       }
     },
     {
-      "id": "2026-12-01-1-q9",
+      "id": "2026-12-02-3-q7",
       "category": "Armed conflicts and attacks",
-      "story": "Middle Eastern crisis > 2026 Iran war",
-      "question": "According to reports from Iran's Islamic Revolutionary Guard Corps, three oil tankers were struck by naval mines in which strategic waterway?",
-      "options": [
-        "Bab-el-Mandeb",
-        "Strait of Malacca",
-        "Strait of Hormuz",
-        "Suez Canal"
-      ],
-      "answerIndex": 2,
-      "explanation": "Iranian forces claimed three shipping vessels sustained damage from underwater explosives within the Strait of Hormuz.",
-      "context": "Middle Eastern crisis > 2026 Iran war: Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Iran_war",
+      "story": "Mexican drug war",
+      "question": "In which country was Carlos Alberto Ahumada Rivera, a high-ranking cartel figure, apprehended by security forces in Tepic?",
+      "options": ["Guatemala", "Honduras", "Colombia", "Mexico"],
+      "answerIndex": 3,
+      "explanation": "Mexican authorities arrested the Jalisco New Generation Cartel cell leader in Nayarit state.",
+      "context": "Mexican drug war: Carlos Alberto Ahumada Rivera, the leader of a Jalisco New Generation Cartel sicario cell, is arrested in the city of Tepic, Nayarit by Mexican authorities. Cartel blockades are reported on Federal Highways 15 and 15D.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "topicUrl": "https://en.wikipedia.org/wiki/Mexican_drug_war",
       "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
-      }
-    },
-    {
-      "id": "2026-11-30-14-q8",
-      "category": "Science and technology",
-      "story": "",
-      "question": "British Prime Minister Andy Burnham revealed that an artificial intelligence exploit was used in a major cyberattack targeting which government department?",
-      "options": [
-        "Department for Work and Pensions",
-        "HM Revenue and Customs",
-        "Home Office",
-        "Department for Transport"
-      ],
-      "answerIndex": 0,
-      "explanation": "The Prime Minister confirmed that attackers used AI tools to breach the Department for Work and Pensions, locking out millions of users.",
-      "context": "British prime minister Andy Burnham confirms that last week's cyberattack on the Department for Work and Pensions was enabled using AI and warns of further AI-enabled attacks to come. Millions of welfare recipients remain locked out of online services.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
-      "readMore": {
-        "publisher": "The Guardian",
-        "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
-      }
-    },
-    {
-      "id": "2026-12-01-6-q2",
-      "category": "International relations",
-      "story": "Estonia–Russia relations, Russian sabotage operations in Europe",
-      "question": "Following attempted sabotage against local defence firms, which Baltic nation took the measure of closing all five of its border crossings with Russia?",
-      "options": ["Finland", "Lithuania", "Estonia", "Latvia"],
-      "answerIndex": 2,
-      "explanation": "Estonian authorities closed every border crossing along the Russian frontier after security services identified Russian intelligence involvement in sabotage attempts.",
-      "context": "Estonia–Russia relations, Russian sabotage operations in Europe: Estonia closes all five border crossings with Russia following an attempted sabotage targeting Estonian defence manufacturers. The Estonian Internal Security Service attributes the incidents to Russian intelligence agencies.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
-      "topicUrl": "https://en.wikipedia.org/wiki/Estonia%E2%80%93Russia_relations",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
+        "publisher": "La Jornada",
+        "url": "https://www.jornada.com.mx/noticia/2026/12/02/politica/emite-eu-alerta-de-seguridad-por-bloqueos-y-quema-de-vehiculos-en-nayarit"
       }
     }
   ]
