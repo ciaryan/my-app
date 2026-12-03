@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T03:30:15.560Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T08:18:57.379Z",
   "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,79 +11,69 @@
   },
   "questions": [
     {
-      "id": "2026-12-02-birth-156-q12",
+      "id": "2026-12-03-selected-10-q12",
       "category": "Music",
       "story": "On this day",
-      "question": "Born on this day in 1931, Wynton Kelly gained fame playing which musical instrument?",
-      "options": ["Guitar", "Piano", "Drums", "Trumpet"],
-      "answerIndex": 1,
-      "explanation": "Wynton Kelly was a renowned American jazz pianist and composer recognised for his blues-inspired style.",
-      "context": "On this day in 1931: Wynton Kelly, American pianist and composer (died 1971)\nWynton Kelly (American jazz pianist (1931–1971)): Wynton Charles Kelly was an American jazz pianist and composer. He is known for his lively, blues-based playing and as one of the finest accompanists in jazz. He began playing professionally at the age of 12 and was pianist on a No. 1 R&B hit at the age of 16.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Wynton_Kelly"
+      "question": "On this day in 1968, NBC aired Singer Presents... Elvis, marking Elvis Presley's first live musical performance in how many years?",
+      "options": ["Seven", "Ten", "Twelve", "Five"],
+      "answerIndex": 0,
+      "explanation": "The 1968 NBC television special was Elvis Presley's first live show in seven years.",
+      "context": "On this day in 1968: American singer Elvis Presley's first television special and first live performance in seven years, Singer Presents ... Elvis, was broadcast by NBC.\nElvis Presley (American singer and actor (1935–1977)): Elvis Aaron Presley was an American singer and actor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley"
     },
     {
-      "id": "2026-12-02-popular-1-q1",
-      "category": "Royalty",
-      "story": "Most read",
-      "question": "Which former actress and model was named second runner-up at the 1967 Miss World competition?",
-      "options": [
-        "Malin Akerman",
-        "Hunter Schafer",
-        "Shakira Caine",
-        "Patricia Haines"
-      ],
-      "answerIndex": 2,
-      "explanation": "Shakira, Lady Caine achieved second runner-up at the Miss World 1967 beauty contest.",
-      "context": "Shakira Caine (Guyanese-British former actress and fashion model (born 1947)): Shakira, Lady Caine is a Guyanese and British former actress, fashion model and beauty pageant titleholder who competed at Miss World 1967, where she was second runner-up. She was married to English actor Michael Caine until his death in 2026.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Shakira_Caine"
-    },
-    {
-      "id": "2026-12-02-popular-6-q2",
+      "id": "2026-12-03-popular-14-q3",
       "category": "Film",
       "story": "Most read",
-      "question": "Which English actor featured as \"Coco\" in the original 1969 film The Italian Job alongside his older brother?",
-      "options": [
-        "Daniel Quinn-Toye",
-        "Bernard Kay",
-        "Stanley Caine",
-        "Michael Caine"
-      ],
-      "answerIndex": 2,
-      "explanation": "Stanley Caine was best known for portraying the character Coco in the classic 1969 crime caper movie.",
-      "context": "Stanley Caine (British actor (1935–2013)): Stanley Caine was an English actor and the younger brother of actor Michael Caine. He was best known for his role as \"Coco\" in The Italian Job, a film released in 1969 also starring Michael Caine.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Stanley_Caine"
+      "question": "Which legendary Hollywood actor, famous for his roles in classic Westerns, was born Marion Robert Morrison and nicknamed 'Duke'?",
+      "options": ["Bernard Kay", "Michael Caine", "Chi McBride", "John Wayne"],
+      "answerIndex": 3,
+      "explanation": "John Wayne's real name was Marion Robert Morrison, and he was affectionately known to fans and colleagues as Duke.",
+      "context": "John Wayne (American actor (1907–1979)): Marion Robert Morrison, known professionally as John Wayne, was an American actor. Nicknamed \"Duke\", he became a popular icon through his starring roles in films which were produced during Hollywood's Golden Age, especially in Western and war films. His career flourished from the silent film era of the 1920s to the American New Wave in the 1970s, as he appeared in a total of 179 film and television productions.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Wayne"
     },
     {
-      "id": "2026-12-02-popular-14-q9",
+      "id": "2026-12-03-popular-5-q2",
       "category": "History",
       "story": "Most read",
-      "question": "Which long-serving US politician replaced Daniel Patrick Moynihan as the senior senator for New York in 2001?",
+      "question": "In 1965, Warren Buffett and Charlie Munger began transforming which Nebraska-based former textile manufacturer into a global conglomerate?",
       "options": [
-        "Chuck Schumer",
-        "Mike Mansfield",
-        "James Monroe",
-        "Herbert Hoover"
-      ],
-      "answerIndex": 0,
-      "explanation": "Chuck Schumer became New York's senior US senator in 2001 after Moynihan retired from office.",
-      "context": "Chuck Schumer (American politician (born 1950)): Charles Ellis Schumer is an American politician serving since 1999 as a United States senator from New York. A member of the Democratic Party, he has led the Senate Democratic Caucus since 2017 and served as Senate majority leader from 2021 to 2025 and will serve as majority leader once again starting in the 120th Congress. He has served two stints as Senate minority leader, from 2017 to 2021 and since 2025. He became New York's senior senator in 2001, upon Daniel Patrick Moynihan's retirement.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Chuck_Schumer"
-    },
-    {
-      "id": "2026-12-02-popular-27-q10",
-      "category": "TV",
-      "story": "Most read",
-      "question": "Which Swedish-American actress featured in the HBO mockumentary series The Comeback in 2005?",
-      "options": [
-        "Fumika Shimizu",
-        "Malin Akerman",
-        "Glenda Jackson",
-        "Yvonne Catterfeld"
+        "Theranos",
+        "Berkshire Hathaway",
+        "Sema Group",
+        "XCOR Aerospace"
       ],
       "answerIndex": 1,
-      "explanation": "Malin Akerman had a main role on HBO's mockumentary series The Comeback before starring in major film comedies.",
-      "context": "Malin Akerman (Swedish and American actress (born 1978)): Malin Maria Åkerman, often anglicised to Malin Akerman, is a Swedish and American actress. She first appeared in smaller parts in both Canadian and American productions, including The Utopian Society (2003) and Harold & Kumar Go to White Castle (2004). Following a main role on the HBO mockumentary series The Comeback (2005), Akerman co-starred in the commercially successful romantic comedies The Heartbreak Kid (2007) and 27 Dresses (2008).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Malin_Akerman"
+      "explanation": "Berkshire Hathaway was originally a textile company before Warren Buffett took management and turned it into a massive multinational holding company.",
+      "context": "Berkshire Hathaway (American multinational conglomerate holding company): Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska. Originally a textile manufacturer, the company transitioned into a conglomerate starting in 1965 under the management of chairman and CEO Warren Buffett and vice chairman Charlie Munger. Greg Abel succeeded Buffett as CEO at the beginning of 2026.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+    },
+    {
+      "id": "2026-12-03-popular-28-q8",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Before starting his career in stand-up comedy and appearing on Live at the Apollo, what trade did Jack Skipper work in?",
+      "options": ["Test engineer", "Farmer", "Journalist", "Carpet fitter"],
+      "answerIndex": 3,
+      "explanation": "Jack Skipper was employed as a carpet fitter before transitioning to full-time stand-up comedy.",
+      "context": "Jack Skipper (English stand-up comedian (born 1988)): Jack Laurence Skipper is an English stand-up comedian, social media personality and actor. After beginning his career as a carpet fitter, he went on to embark on comedy and has fronted the tours Skint (2024–2026) and Nothing Heavy (2027). He has also made appearances on The Stand Up Sketch Show, Live at the Apollo and appears as a contestant on the twenty-sixth series of I'm a Celebrity...Get Me Out of Here! (2026).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jack_Skipper"
+    },
+    {
+      "id": "2026-12-03-popular-25-q6",
+      "category": "Literature",
+      "story": "Most read",
+      "question": "Author Donella Meadows served as the primary writer for which landmark 1972 report on environmental and economic sustainability?",
+      "options": [
+        "The Limits to Growth",
+        "Thinking In Systems",
+        "The Working Poor",
+        "Arab and Jew"
+      ],
+      "answerIndex": 0,
+      "explanation": "Donella Meadows was the lead author of the influential 1972 report The Limits to Growth.",
+      "context": "Thinking In Systems: A Primer (Textbook by Donella Meadows): Thinking in Systems provides an introduction to systems thinking by Donella Meadows, the main author of the 1972 report The Limits to Growth, and describes some of the ideas behind the analysis used in that report.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thinking_In_Systems%3A_A_Primer"
     }
   ]
 }
