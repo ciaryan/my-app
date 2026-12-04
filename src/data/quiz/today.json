@@ -1,99 +1,98 @@
 {
   "version": 1,
-  "date": "2026-12-03",
-  "newsDate": "2026-12-02",
-  "generatedAt": "2026-12-03T00:35:23.678Z",
-  "model": "gemini-3.6-flash, gemini-3.5-flash",
+  "date": "2026-12-04",
+  "newsDate": "2026-12-03",
+  "generatedAt": "2026-12-04T01:15:49.687Z",
+  "model": "gemini-3.5-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
-    "revisionIds": [1389305619],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+    "revisionIds": [1389489709, 1389486000],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-02-16-q4",
-      "category": "Sports",
-      "story": "2026 Major League Baseball lockout",
-      "question": "Why did team owners in Major League Baseball initiate a player lockout?",
-      "options": [
-        "A disagreement over a proposed salary cap",
-        "A dispute regarding player drug testing protocols",
-        "An argument over expanding the regular season schedule",
-        "A disagreement regarding international player draft rules"
-      ],
-      "answerIndex": 0,
-      "explanation": "MLB ownership implemented the lockout after negotiations with the players' association broke down over a salary cap dispute.",
-      "context": "2026 Major League Baseball lockout: The ownership of Major League Baseball begins a lockout of their players association after the parties fail to reach a new collective bargaining agreement the day prior over a salary cap dispute.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout",
+      "id": "2026-12-03-11-q7",
+      "category": "Politics and elections",
+      "story": "Venezuelan crisis",
+      "question": "Opposition figure Edmundo González has announced plans to return from exile in Spain to which home nation?",
+      "options": ["Bolivia", "Nicaragua", "Cuba", "Venezuela"],
+      "answerIndex": 3,
+      "explanation": "Edmundo González revealed he will end his exile in Spain and return to Venezuela.",
+      "context": "Venezuelan crisis: Venezuelan opposition leader and disputed president of Venezuela Edmundo González announces he is returning to Venezuela from exile in Spain.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+      "topicUrl": "https://en.wikipedia.org/wiki/Venezuelan_crisis",
       "readMore": {
-        "publisher": "Major League Baseball",
-        "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain"
       }
     },
     {
-      "id": "2026-12-02-8-q1",
-      "category": "Business and economy",
-      "story": "Petroleum industry in Kenya",
-      "question": "Which nation recently initiated its first commercial production of crude oil in Turkana County?",
-      "options": ["Ethiopia", "Tanzania", "Kenya", "Uganda"],
-      "answerIndex": 2,
-      "explanation": "President William Ruto officially launched commercial crude oil extraction in Kenya, targeting an initial daily output of 20,000 barrels.",
-      "context": "Petroleum industry in Kenya: Kenya becomes an oil-producing country as President William Ruto launches commercial crude oil production in Turkana County, with the Gulf Energy-operated project initially targeting 20,000 barrels daily.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
-      "topicUrl": "https://en.wikipedia.org/wiki/Petroleum_industry_in_Kenya",
+      "id": "2026-12-03-5-q1",
+      "category": "International relations",
+      "story": "France–Haiti relations > Haitian independence debt, Haitian crisis",
+      "question": "Which country's parliament has voted to set up a joint committee to consider financial restitution for the independence indemnity it extracted in 1825?",
+      "options": ["The Netherlands", "France", "The United Kingdom", "Spain"],
+      "answerIndex": 1,
+      "explanation": "France's National Assembly approved a proposal to form a joint committee alongside Haiti to review the historical debt levied on the nation after its independence.",
+      "context": "France–Haiti relations > Haitian independence debt, Haitian crisis: France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+      "topicUrl": "https://en.wikipedia.org/wiki/Haitian_independence_debt",
       "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"
+        "publisher": "The Haitian Times",
+        "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/"
       }
     },
     {
-      "id": "2026-12-02-14-q2",
+      "id": "2026-12-03-9-q5",
       "category": "Law and crime",
       "story": "",
-      "question": "Fourteen runners from which country were ordered by a Chilean court to pay a fine after damaging an ancient archaeological site in the Atacama Desert?",
-      "options": ["France", "Germany", "Italy", "Spain"],
-      "answerIndex": 0,
-      "explanation": "The French athletes were released after paying 50 million pesos and received a three-year ban from entering Chile.",
-      "context": "A Chilean court releases 14 French runners accused of damaging the protected Atacama Giant archaeological site in the Atacama Desert, ordering them to pay 50 million pesos (US$48,560) and prohibiting their return for three years.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "question": "A joint international police operation involving Germany, the Czech Republic, the US and local forces led to the arrest of two crypto-laundering suspects in which nation?",
+      "options": ["Romania", "Poland", "Serbia", "Hungary"],
+      "answerIndex": 2,
+      "explanation": "Serbian police collaborated with international partners to arrest two Russian nationals suspected of operating an illegal cryptocurrency laundering ring.",
+      "context": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around $21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
       "readMore": {
         "publisher": "AP",
-        "url": "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"
+        "url": "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c"
       }
     },
     {
-      "id": "2026-12-02-15-q3",
-      "category": "Politics and elections",
-      "story": "2019 Bougainvillean independence referendum",
-      "question": "The parliament of which country voted against ratifying the 2019 independence referendum for Bougainville?",
-      "options": ["Solomon Islands", "Fiji", "Vanuatu", "Papua New Guinea"],
-      "answerIndex": 3,
-      "explanation": "Papua New Guinea's parliament rejected the ratification, with Prime Minister James Marape proposing a 15-year self-governing transition period instead.",
-      "context": "2019 Bougainvillean independence referendum: The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville. Incumbent prime minister James Marape proposes to Bougainville a 15-year self-government period before another parliamentary vote.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
-      "topicUrl": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum",
-      "readMore": {
-        "publisher": "ABC News Australia",
-        "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
-      }
-    },
-    {
-      "id": "2026-12-02-3-q7",
+      "id": "2026-12-03-1-q9",
       "category": "Armed conflicts and attacks",
-      "story": "Mexican drug war",
-      "question": "In which country was Carlos Alberto Ahumada Rivera, a high-ranking cartel figure, apprehended by security forces in Tepic?",
-      "options": ["Guatemala", "Honduras", "Colombia", "Mexico"],
+      "story": "Middle Eastern crisis > Houthi–Saudi conflict, Yemeni civil war > Saudi Arabia–Syria relations",
+      "question": "Military officials from Syria were killed in a strike on a naval facility located in which country?",
+      "options": ["Jordan", "Oman", "Yemen", "Saudi Arabia"],
       "answerIndex": 3,
-      "explanation": "Mexican authorities arrested the Jalisco New Generation Cartel cell leader in Nayarit state.",
-      "context": "Mexican drug war: Carlos Alberto Ahumada Rivera, the leader of a Jalisco New Generation Cartel sicario cell, is arrested in the city of Tepic, Nayarit by Mexican authorities. Cartel blockades are reported on Federal Highways 15 and 15D.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
-      "topicUrl": "https://en.wikipedia.org/wiki/Mexican_drug_war",
+      "explanation": "Four Syrian naval officers lost their lives following a Houthi attack on a military base inside Saudi Arabia.",
+      "context": "Middle Eastern crisis > Houthi–Saudi conflict, Yemeni civil war > Saudi Arabia–Syria relations: Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others are injured in a Houthi attack at a naval base in Saudi Arabia. The Syrian defense ministry's acknowledgement of the deaths is the first official confirmation that Syrian soldiers were stationed in Saudi Arabia.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+      "topicUrl": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Syria_relations",
       "readMore": {
-        "publisher": "La Jornada",
-        "url": "https://www.jornada.com.mx/noticia/2026/12/02/politica/emite-eu-alerta-de-seguridad-por-bloqueos-y-quema-de-vehiculos-en-nayarit"
+        "publisher": "AP",
+        "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+      }
+    },
+    {
+      "id": "2026-12-03-12-q8",
+      "category": "Politics and elections",
+      "story": "",
+      "question": "Ethiopia's parliament voted to change the nation's governance structure from a parliamentary model to which type of system?",
+      "options": [
+        "Federal directory",
+        "Absolute monarchy",
+        "Presidential system",
+        "Semi-presidential system"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ethiopian lawmakers supported constitutional edits that switch the nation to a presidential system of government.",
+      "context": "The Ethiopian parliament approves constitutional amendments to shift the country from a parliamentary system to a presidential system. Incumbent prime minister Abiy Ahmed plans to become president in April 2027.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+      "readMore": {
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
       }
     }
   ]
