@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T08:18:57.379Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:27:04.288Z",
   "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,69 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-03-selected-10-q12",
-      "category": "Music",
+      "id": "2026-12-04-event-67-q11",
+      "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1968, NBC aired Singer Presents... Elvis, marking Elvis Presley's first live musical performance in how many years?",
-      "options": ["Seven", "Ten", "Twelve", "Five"],
-      "answerIndex": 0,
-      "explanation": "The 1968 NBC television special was Elvis Presley's first live show in seven years.",
-      "context": "On this day in 1968: American singer Elvis Presley's first television special and first live performance in seven years, Singer Presents ... Elvis, was broadcast by NBC.\nElvis Presley (American singer and actor (1935–1977)): Elvis Aaron Presley was an American singer and actor.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Elvis_Presley"
+      "question": "On this day in 1154, who was chosen as Pope, becoming the only English-born head of the Catholic Church in history?",
+      "options": ["Leo VIII", "Anastasius IV", "Paul III", "Adrian IV"],
+      "answerIndex": 3,
+      "explanation": "Nicholas Breakspear, taking the papal name Adrian IV, remains the sole Englishman to ever lead the Roman Catholic Church.",
+      "context": "On this day in 1154: Election of pope Adrian IV following the death of pope Anastasius IV the day prior. Adrian IV is the only English pope.\nPope Adrian IV (Head of the Catholic Church from 1154 to 1159): Pope Adrian IV was head of the Catholic Church and ruler of the Papal States from 4 December 1154 until his death in 1159. He is the only pope to have been born in England and the first of two from an English-speaking country, alongside Pope Leo XIV.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Adrian_IV"
     },
     {
-      "id": "2026-12-03-popular-14-q3",
+      "id": "2026-12-04-popular-23-q4",
       "category": "Film",
       "story": "Most read",
-      "question": "Which legendary Hollywood actor, famous for his roles in classic Westerns, was born Marion Robert Morrison and nicknamed 'Duke'?",
-      "options": ["Bernard Kay", "Michael Caine", "Chi McBride", "John Wayne"],
+      "question": "Which American actress, model, and activist received widespread public attention in 2016 for challenging a North Carolina state law regarding public facility access for transgender individuals?",
+      "options": [
+        "Kang Mi-na",
+        "Amanda Seyfried",
+        "Susan Alice Buffett",
+        "Hunter Schafer"
+      ],
       "answerIndex": 3,
-      "explanation": "John Wayne's real name was Marion Robert Morrison, and he was affectionately known to fans and colleagues as Duke.",
-      "context": "John Wayne (American actor (1907–1979)): Marion Robert Morrison, known professionally as John Wayne, was an American actor. Nicknamed \"Duke\", he became a popular icon through his starring roles in films which were produced during Hollywood's Golden Age, especially in Western and war films. His career flourished from the silent film era of the 1920s to the American New Wave in the 1970s, as he appeared in a total of 179 film and television productions.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/John_Wayne"
+      "explanation": "Hunter Schafer gained public prominence through her legal challenge against North Carolina's controversial bathroom legislation.",
+      "context": "Hunter Schafer (American actress and model (born 1998)): Hunter Schafer is an American actress, model, and activist. Born in New Jersey and raised in North Carolina, she came to public attention after joining a 2016 lawsuit against North Carolina's Public Facilities Privacy & Security Act, a later-repealed \"bathroom bill\" which prevented transgender people such as herself from using public bathrooms corresponding to their gender identity. For her activism, she was named in Teen Vogue's \"21 Under 21\" list in 2017.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hunter_Schafer"
     },
     {
-      "id": "2026-12-03-popular-5-q2",
+      "id": "2026-12-04-popular-31-q6",
+      "category": "Science",
+      "story": "Most read",
+      "question": "Which term describes the practice of voluntarily abstaining from all consumption of alcoholic drinks?",
+      "options": [
+        "Temperate living",
+        "Soberness",
+        "Teetotalism",
+        "Prohibitionism"
+      ],
+      "answerIndex": 2,
+      "explanation": "Teetotalism refers to the personal decision to refrain entirely from drinking alcoholic beverages.",
+      "context": "Teetotalism (Avoidance of the consumption of alcohol): Teetotalism is the practice of voluntarily abstaining from the consumption of alcohol. A person who practices teetotalism is known as a teetotaler and is said to be teetotal. Globally, in 2016, 57% of adults did not drink alcohol in the past year, and 44.5% had never consumed alcohol. A number of temperance organisations have been founded to promote teetotalism and provide spaces for nondrinkers to socialise.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Teetotalism"
+    },
+    {
+      "id": "2026-12-04-popular-10-q2",
       "category": "History",
       "story": "Most read",
-      "question": "In 1965, Warren Buffett and Charlie Munger began transforming which Nebraska-based former textile manufacturer into a global conglomerate?",
+      "question": "Which American investor served as the right-hand man to Warren Buffett and held the post of vice chairman at Berkshire Hathaway from 1978 until his death in 2023?",
       "options": [
-        "Theranos",
-        "Berkshire Hathaway",
-        "Sema Group",
-        "XCOR Aerospace"
-      ],
-      "answerIndex": 1,
-      "explanation": "Berkshire Hathaway was originally a textile company before Warren Buffett took management and turned it into a massive multinational holding company.",
-      "context": "Berkshire Hathaway (American multinational conglomerate holding company): Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska. Originally a textile manufacturer, the company transitioned into a conglomerate starting in 1965 under the management of chairman and CEO Warren Buffett and vice chairman Charlie Munger. Greg Abel succeeded Buffett as CEO at the beginning of 2026.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
-    },
-    {
-      "id": "2026-12-03-popular-28-q8",
-      "category": "TV",
-      "story": "Most read",
-      "question": "Before starting his career in stand-up comedy and appearing on Live at the Apollo, what trade did Jack Skipper work in?",
-      "options": ["Test engineer", "Farmer", "Journalist", "Carpet fitter"],
-      "answerIndex": 3,
-      "explanation": "Jack Skipper was employed as a carpet fitter before transitioning to full-time stand-up comedy.",
-      "context": "Jack Skipper (English stand-up comedian (born 1988)): Jack Laurence Skipper is an English stand-up comedian, social media personality and actor. After beginning his career as a carpet fitter, he went on to embark on comedy and has fronted the tours Skint (2024–2026) and Nothing Heavy (2027). He has also made appearances on The Stand Up Sketch Show, Live at the Apollo and appears as a contestant on the twenty-sixth series of I'm a Celebrity...Get Me Out of Here! (2026).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jack_Skipper"
-    },
-    {
-      "id": "2026-12-03-popular-25-q6",
-      "category": "Literature",
-      "story": "Most read",
-      "question": "Author Donella Meadows served as the primary writer for which landmark 1972 report on environmental and economic sustainability?",
-      "options": [
-        "The Limits to Growth",
-        "Thinking In Systems",
-        "The Working Poor",
-        "Arab and Jew"
+        "Charlie Munger",
+        "Benjamin Graham",
+        "Peter Buffett",
+        "Howard Buffett"
       ],
       "answerIndex": 0,
-      "explanation": "Donella Meadows was the lead author of the influential 1972 report The Limits to Growth.",
-      "context": "Thinking In Systems: A Primer (Textbook by Donella Meadows): Thinking in Systems provides an introduction to systems thinking by Donella Meadows, the main author of the 1972 report The Limits to Growth, and describes some of the ideas behind the analysis used in that report.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Thinking_In_Systems%3A_A_Primer"
+      "explanation": "Charlie Munger was Warren Buffett's longtime business partner and held the position of vice chair at Berkshire Hathaway for several decades.",
+      "context": "Charlie Munger (American businessman (1924–2023)): Charles Thomas Munger was an American business person, investor, and philanthropist. He was the vice chair of Berkshire Hathaway, the conglomerate controlled by Warren Buffett, from 1978 until his death in 2023. Buffett described Munger as his closest partner and right-hand man, and credited him with being the \"architect\" of modern Berkshire Hathaway's business philosophy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Munger"
+    },
+    {
+      "id": "2026-12-04-popular-3-q1",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Which English actress, known for her wide-ranging work on television, was married to fellow actor Michael Caine between 1954 and 1958?",
+      "options": [
+        "Glenda Jackson",
+        "Hunter Schafer",
+        "Patricia Haines",
+        "Amanda Seyfried"
+      ],
+      "answerIndex": 2,
+      "explanation": "Patricia Haines was an English actress known for her TV roles who was married to Michael Caine during the 1950s.",
+      "context": "Patricia Haines (British actress (1932–1977)): Patricia Haines was an English actress, best known for her television work. She was married to Michael Caine from 1954 to 1958.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Patricia_Haines"
     }
   ]
 }
