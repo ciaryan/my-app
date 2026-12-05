@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:27:04.288Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:21:41.189Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-04-event-67-q11",
-      "category": "Royalty",
+      "id": "2026-12-05-birth-22-q12",
+      "category": "Music",
       "story": "On this day",
-      "question": "On this day in 1154, who was chosen as Pope, becoming the only English-born head of the Catholic Church in history?",
-      "options": ["Leo VIII", "Anastasius IV", "Paul III", "Adrian IV"],
-      "answerIndex": 3,
-      "explanation": "Nicholas Breakspear, taking the papal name Adrian IV, remains the sole Englishman to ever lead the Roman Catholic Church.",
-      "context": "On this day in 1154: Election of pope Adrian IV following the death of pope Anastasius IV the day prior. Adrian IV is the only English pope.\nPope Adrian IV (Head of the Catholic Church from 1154 to 1159): Pope Adrian IV was head of the Catholic Church and ruler of the Papal States from 4 December 1154 until his death in 1159. He is the only pope to have been born in England and the first of two from an English-speaking country, alongside Pope Leo XIV.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Adrian_IV"
+      "question": "Born on this day in 1989, singer and actress Kwon Yu-ri rose to prominence as a member of which best-selling South Korean girl group?",
+      "options": ["2NE1", "Kara", "Girls' Generation", "Wonder Girls"],
+      "answerIndex": 2,
+      "explanation": "Kwon Yu-ri made her musical debut in August 2007 as a member of Girls' Generation.",
+      "context": "On this day in 1989: Kwon Yu-ri, South Korean singer-songwriter and actress\nKwon Yu-ri (South Korean singer and actress (born 1989)): Kwon Yu-ri, known mononymously as Yuri, is a South Korean singer, actress, and songwriter. She debuted as a member of girl group Girls' Generation in August 2007, which went on to become one of the best-selling artists in South Korea and one of South Korea's most widely known girl groups worldwide.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kwon_Yu-ri"
     },
     {
-      "id": "2026-12-04-popular-23-q4",
+      "id": "2026-12-05-popular-32-q2",
       "category": "Film",
       "story": "Most read",
-      "question": "Which American actress, model, and activist received widespread public attention in 2016 for challenging a North Carolina state law regarding public facility access for transgender individuals?",
+      "question": "Who directed the 2026 science fiction film Dune: Part Three, based on Frank Herbert's classic novels?",
       "options": [
-        "Kang Mi-na",
-        "Amanda Seyfried",
-        "Susan Alice Buffett",
-        "Hunter Schafer"
-      ],
-      "answerIndex": 3,
-      "explanation": "Hunter Schafer gained public prominence through her legal challenge against North Carolina's controversial bathroom legislation.",
-      "context": "Hunter Schafer (American actress and model (born 1998)): Hunter Schafer is an American actress, model, and activist. Born in New Jersey and raised in North Carolina, she came to public attention after joining a 2016 lawsuit against North Carolina's Public Facilities Privacy & Security Act, a later-repealed \"bathroom bill\" which prevented transgender people such as herself from using public bathrooms corresponding to their gender identity. For her activism, she was named in Teen Vogue's \"21 Under 21\" list in 2017.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Hunter_Schafer"
-    },
-    {
-      "id": "2026-12-04-popular-31-q6",
-      "category": "Science",
-      "story": "Most read",
-      "question": "Which term describes the practice of voluntarily abstaining from all consumption of alcoholic drinks?",
-      "options": [
-        "Temperate living",
-        "Soberness",
-        "Teetotalism",
-        "Prohibitionism"
-      ],
-      "answerIndex": 2,
-      "explanation": "Teetotalism refers to the personal decision to refrain entirely from drinking alcoholic beverages.",
-      "context": "Teetotalism (Avoidance of the consumption of alcohol): Teetotalism is the practice of voluntarily abstaining from the consumption of alcohol. A person who practices teetotalism is known as a teetotaler and is said to be teetotal. Globally, in 2016, 57% of adults did not drink alcohol in the past year, and 44.5% had never consumed alcohol. A number of temperance organisations have been founded to promote teetotalism and provide spaces for nondrinkers to socialise.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Teetotalism"
-    },
-    {
-      "id": "2026-12-04-popular-10-q2",
-      "category": "History",
-      "story": "Most read",
-      "question": "Which American investor served as the right-hand man to Warren Buffett and held the post of vice chairman at Berkshire Hathaway from 1978 until his death in 2023?",
-      "options": [
-        "Charlie Munger",
-        "Benjamin Graham",
-        "Peter Buffett",
-        "Howard Buffett"
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Ridley Scott",
+        "George Miller"
       ],
       "answerIndex": 0,
-      "explanation": "Charlie Munger was Warren Buffett's longtime business partner and held the position of vice chair at Berkshire Hathaway for several decades.",
-      "context": "Charlie Munger (American businessman (1924–2023)): Charles Thomas Munger was an American business person, investor, and philanthropist. He was the vice chair of Berkshire Hathaway, the conglomerate controlled by Warren Buffett, from 1978 until his death in 2023. Buffett described Munger as his closest partner and right-hand man, and credited him with being the \"architect\" of modern Berkshire Hathaway's business philosophy.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Munger"
+      "explanation": "Denis Villeneuve directed Dune: Part Three, writing the screenplay with Brian K. Vaughan to complete his cinematic trilogy.",
+      "context": "Dune: Part Three (2026 film by Denis Villeneuve): Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter, and Joseph M. Caracciolo Jr.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
     },
     {
-      "id": "2026-12-04-popular-3-q1",
+      "id": "2026-12-05-popular-15-q3",
       "category": "TV",
       "story": "Most read",
-      "question": "Which English actress, known for her wide-ranging work on television, was married to fellow actor Michael Caine between 1954 and 1958?",
+      "question": "Which British comedic actor provided the voices for both titular cartoon characters in Danger Mouse and Count Duckula?",
       "options": [
-        "Glenda Jackson",
-        "Hunter Schafer",
-        "Patricia Haines",
-        "Amanda Seyfried"
+        "Ronnie Barker",
+        "Rowan Atkinson",
+        "David Jason",
+        "John Cleese"
       ],
       "answerIndex": 2,
-      "explanation": "Patricia Haines was an English actress known for her TV roles who was married to Michael Caine during the 1950s.",
-      "context": "Patricia Haines (British actress (1932–1977)): Patricia Haines was an English actress, best known for her television work. She was married to Michael Caine from 1954 to 1958.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Patricia_Haines"
+      "explanation": "David Jason voiced animated leads including Danger Mouse and Count Duckula, alongside playing Del Boy in Only Fools and Horses.",
+      "context": "David Jason (British actor (born 1940)): Sir David John White, known professionally as David Jason, is a British actor. He has played Derek \"Del Boy\" Trotter in the sitcom Only Fools and Horses, Detective Inspector Jack Frost in the drama series A Touch of Frost, Granville in the sitcoms Open All Hours and Still Open All Hours, and Pop Larkin in the comedy drama series The Darling Buds of May, as well as voicing several cartoon characters, including the title characters of Danger Mouse and Count Duckula, Mr.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/David_Jason"
+    },
+    {
+      "id": "2026-12-05-popular-30-q7",
+      "category": "History",
+      "story": "Most read",
+      "question": "Before taking a seat in the US Senate representing Massachusetts in 2013, what was Elizabeth Warren's former profession?",
+      "options": [
+        "Investment banker",
+        "Law professor",
+        "Medical doctor",
+        "High school principal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Prior to serving in the Senate, progressive politician Elizabeth Warren worked as a law professor.",
+      "context": "Elizabeth Warren (American politician (born 1949)): Elizabeth Ann Warren is an American politician and former law professor serving as the senior United States senator from Massachusetts, a seat she has held since 2013. A member of the Democratic Party and regarded as a progressive, Warren has focused on consumer protection, equitable economic opportunity, and the social safety net while in the Senate. Warren was also a candidate in the 2020 Democratic Party presidential primaries, ultimately finishing third after Joe Biden and Bernie Sanders.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Warren"
+    },
+    {
+      "id": "2026-12-05-popular-17-q5",
+      "category": "Sport",
+      "story": "Most read",
+      "question": "Which NFL franchise signed placekicker Justin Tucker as an undrafted free agent in 2012, keeping him on their roster for 13 seasons?",
+      "options": [
+        "Dallas Cowboys",
+        "Pittsburgh Steelers",
+        "Kansas City Chiefs",
+        "Baltimore Ravens"
+      ],
+      "answerIndex": 3,
+      "explanation": "Justin Tucker entered the NFL with the Baltimore Ravens in 2012 as an undrafted free agent, spending 13 seasons with the team.",
+      "context": "Justin Tucker (American football player (born 1989)): Justin Paul Tucker is an American professional football placekicker for the Kansas City Chiefs of the National Football League (NFL). He played college football for the Texas Longhorns and signed with the Baltimore Ravens as an undrafted free agent in 2012, spending 13 seasons with the team. Regarded as one of the greatest placekickers ever, Tucker previously held the NFL record for longest field goal at 66 yards and is second in career field goal percentage at 89.1%.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justin_Tucker"
     }
   ]
 }
