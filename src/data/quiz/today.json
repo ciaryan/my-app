@@ -1,98 +1,107 @@
 {
   "version": 1,
-  "date": "2026-12-04",
-  "newsDate": "2026-12-03",
-  "generatedAt": "2026-12-04T01:15:49.687Z",
-  "model": "gemini-3.5-flash, gemini-3.6-flash",
+  "date": "2026-12-05",
+  "newsDate": "2026-12-04",
+  "generatedAt": "2026-12-05T07:51:13.677Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
-    "revisionIds": [1389489709, 1389486000],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+    "revisionIds": [1389689085],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-03-11-q7",
-      "category": "Politics and elections",
-      "story": "Venezuelan crisis",
-      "question": "Opposition figure Edmundo González has announced plans to return from exile in Spain to which home nation?",
-      "options": ["Bolivia", "Nicaragua", "Cuba", "Venezuela"],
+      "id": "2026-12-04-12-q10",
+      "category": "Sports",
+      "story": "International cricket in 2026–27",
+      "question": "At just 20 years old, Lhuan-dre Pretorius became the youngest male cricketer to score centuries across all three international formats. Which national team does he represent?",
+      "options": ["New Zealand", "England", "Australia", "South Africa"],
       "answerIndex": 3,
-      "explanation": "Edmundo González revealed he will end his exile in Spain and return to Venezuela.",
-      "context": "Venezuelan crisis: Venezuelan opposition leader and disputed president of Venezuela Edmundo González announces he is returning to Venezuela from exile in Spain.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
-      "topicUrl": "https://en.wikipedia.org/wiki/Venezuelan_crisis",
+      "explanation": "Pretorius set a world record for South Africa after scoring 124 runs during a One Day International against Bangladesh.",
+      "context": "International cricket in 2026–27: In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "topicUrl": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327",
       "readMore": {
-        "publisher": "The Straits Times",
-        "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain"
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
       }
     },
     {
-      "id": "2026-12-03-5-q1",
-      "category": "International relations",
-      "story": "France–Haiti relations > Haitian independence debt, Haitian crisis",
-      "question": "Which country's parliament has voted to set up a joint committee to consider financial restitution for the independence indemnity it extracted in 1825?",
-      "options": ["The Netherlands", "France", "The United Kingdom", "Spain"],
+      "id": "2026-12-04-3-q2",
+      "category": "Armed conflicts and attacks",
+      "story": "Cuban crisis",
+      "question": "Authorities scrambled fighter jets over Havana after an unidentified light aircraft dropped what over the Cuban capital?",
+      "options": [
+        "Protest banners",
+        "Anti-government leaflets",
+        "Contraband radios",
+        "Counterfeit banknotes"
+      ],
       "answerIndex": 1,
-      "explanation": "France's National Assembly approved a proposal to form a joint committee alongside Haiti to review the historical debt levied on the nation after its independence.",
-      "context": "France–Haiti relations > Haitian independence debt, Haitian crisis: France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
-      "topicUrl": "https://en.wikipedia.org/wiki/Haitian_independence_debt",
+      "explanation": "Cuban military jets were deployed to respond to a airspace breach involving a small airplane scattering political pamphlets.",
+      "context": "Cuban crisis: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba",
       "readMore": {
-        "publisher": "The Haitian Times",
-        "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/"
+        "publisher": "AP",
+        "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
       }
     },
     {
-      "id": "2026-12-03-9-q5",
+      "id": "2026-12-04-10-q8",
       "category": "Law and crime",
       "story": "",
-      "question": "A joint international police operation involving Germany, the Czech Republic, the US and local forces led to the arrest of two crypto-laundering suspects in which nation?",
-      "options": ["Romania", "Poland", "Serbia", "Hungary"],
-      "answerIndex": 2,
-      "explanation": "Serbian police collaborated with international partners to arrest two Russian nationals suspected of operating an illegal cryptocurrency laundering ring.",
-      "context": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around $21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c"
-      }
-    },
-    {
-      "id": "2026-12-03-1-q9",
-      "category": "Armed conflicts and attacks",
-      "story": "Middle Eastern crisis > Houthi–Saudi conflict, Yemeni civil war > Saudi Arabia–Syria relations",
-      "question": "Military officials from Syria were killed in a strike on a naval facility located in which country?",
-      "options": ["Jordan", "Oman", "Yemen", "Saudi Arabia"],
-      "answerIndex": 3,
-      "explanation": "Four Syrian naval officers lost their lives following a Houthi attack on a military base inside Saudi Arabia.",
-      "context": "Middle Eastern crisis > Houthi–Saudi conflict, Yemeni civil war > Saudi Arabia–Syria relations: Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others are injured in a Houthi attack at a naval base in Saudi Arabia. The Syrian defense ministry's acknowledgement of the deaths is the first official confirmation that Syrian soldiers were stationed in Saudi Arabia.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
-      "topicUrl": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Syria_relations",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
-      }
-    },
-    {
-      "id": "2026-12-03-12-q8",
-      "category": "Politics and elections",
-      "story": "",
-      "question": "Ethiopia's parliament voted to change the nation's governance structure from a parliamentary model to which type of system?",
+      "question": "John Bolton, a former national security adviser under Donald Trump, was sentenced to six months in prison for which offence?",
       "options": [
-        "Federal directory",
-        "Absolute monarchy",
-        "Presidential system",
-        "Semi-presidential system"
+        "Tax fraud",
+        "Perjury",
+        "Leaking classified information",
+        "Contempt of Congress"
       ],
       "answerIndex": 2,
-      "explanation": "Ethiopian lawmakers supported constitutional edits that switch the nation to a presidential system of government.",
-      "context": "The Ethiopian parliament approves constitutional amendments to shift the country from a parliamentary system to a presidential system. Incumbent prime minister Abiy Ahmed plans to become president in April 2027.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+      "explanation": "The former US security adviser was given a six-month custodial sentence after disclosing restricted official data.",
+      "context": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison"
+      }
+    },
+    {
+      "id": "2026-12-04-11-q9",
+      "category": "Politics and elections",
+      "story": "",
+      "question": "Saida Mirziyoyeva was chosen to lead Uzbekistan's ruling party, which has now rebranded itself as what?",
+      "options": [
+        "Forward Uzbekistan",
+        "Democratic Alliance",
+        "Uzbek Union Party",
+        "New Uzbekistan Party"
+      ],
+      "answerIndex": 3,
+      "explanation": "The ruling Liberal Democratic Party in Uzbekistan voted to update its name to the New Uzbekistan Party alongside appointing a new leader.",
+      "context": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "readMore": {
+        "publisher": "AFP via RFI",
+        "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader"
+      }
+    },
+    {
+      "id": "2026-12-04-8-q6",
+      "category": "Law and crime",
+      "story": "",
+      "question": "Citing security threats from Russia, which European nation announced it will extend compulsory male military service from six months to nine months?",
+      "options": ["Sweden", "Austria", "Switzerland", "Finland"],
+      "answerIndex": 1,
+      "explanation": "Starting in 2027, Austrian men will face nine months of mandatory army conscription rather than six.",
+      "context": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
       "readMore": {
         "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
+        "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
       }
     }
   ]
