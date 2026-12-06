@@ -1,107 +1,98 @@
 {
   "version": 1,
-  "date": "2026-12-05",
-  "newsDate": "2026-12-04",
-  "generatedAt": "2026-12-05T07:51:13.677Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-06",
+  "newsDate": "2026-12-05",
+  "generatedAt": "2026-12-06T07:38:32.081Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
-    "revisionIds": [1389689085],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+    "revisionIds": [1389866908, 1389856738],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-04-12-q10",
+      "id": "2026-12-05-9-q4",
       "category": "Sports",
-      "story": "International cricket in 2026–27",
-      "question": "At just 20 years old, Lhuan-dre Pretorius became the youngest male cricketer to score centuries across all three international formats. Which national team does he represent?",
-      "options": ["New Zealand", "England", "Australia", "South Africa"],
-      "answerIndex": 3,
-      "explanation": "Pretorius set a world record for South Africa after scoring 124 runs during a One Day International against Bangladesh.",
-      "context": "International cricket in 2026–27: In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
-      "topicUrl": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327",
+      "story": "2026 Formula One World Championship > 2026 Abu Dhabi Grand Prix",
+      "question": "Which Red Bull Racing driver secured the first Formula One pole position of his career at the 2026 Abu Dhabi Grand Prix?",
+      "options": ["Liam Lawson", "Ayumu Iwasa", "Isack Hadjar", "Yuki Tsunoda"],
+      "answerIndex": 2,
+      "explanation": "Isack Hadjar achieved his maiden F1 pole position behind the wheel for Red Bull Racing at the season-ending race in Abu Dhabi.",
+      "context": "2026 Formula One World Championship > 2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
       "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
+        "publisher": "Road and Track",
+        "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
       }
     },
     {
-      "id": "2026-12-04-3-q2",
-      "category": "Armed conflicts and attacks",
-      "story": "Cuban crisis",
-      "question": "Authorities scrambled fighter jets over Havana after an unidentified light aircraft dropped what over the Cuban capital?",
-      "options": [
-        "Protest banners",
-        "Anti-government leaflets",
-        "Contraband radios",
-        "Counterfeit banknotes"
-      ],
-      "answerIndex": 1,
-      "explanation": "Cuban military jets were deployed to respond to a airspace breach involving a small airplane scattering political pamphlets.",
-      "context": "Cuban crisis: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba",
+      "id": "2026-12-05-8-q3",
+      "category": "Politics and elections",
+      "story": "2026 Gambian presidential election",
+      "question": "Adama Barrow campaigned to retain the presidency during a national election held in which African country?",
+      "options": ["The Gambia", "Senegal", "Liberia", "Sierra Leone"],
+      "answerIndex": 0,
+      "explanation": "Incumbent leader Adama Barrow stood for re-election as Gambian voters headed to the polls amid economic difficulties.",
+      "context": "2026 Gambian presidential election: Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
       "readMore": {
         "publisher": "AP",
-        "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
+        "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
       }
     },
     {
-      "id": "2026-12-04-10-q8",
+      "id": "2026-12-04-12-q7",
       "category": "Law and crime",
       "story": "",
-      "question": "John Bolton, a former national security adviser under Donald Trump, was sentenced to six months in prison for which offence?",
+      "question": "Demonstrators marched in Myanmar to voice their opposition to a ruling by which international judicial body regarding the Rohingya?",
       "options": [
-        "Tax fraud",
-        "Perjury",
-        "Leaking classified information",
-        "Contempt of Congress"
+        "International Criminal Court",
+        "International Court of Justice",
+        "European Court of Human Rights",
+        "Permanent Court of Arbitration"
       ],
-      "answerIndex": 2,
-      "explanation": "The former US security adviser was given a six-month custodial sentence after disclosing restricted official data.",
-      "context": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
-      "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison"
-      }
-    },
-    {
-      "id": "2026-12-04-11-q9",
-      "category": "Politics and elections",
-      "story": "",
-      "question": "Saida Mirziyoyeva was chosen to lead Uzbekistan's ruling party, which has now rebranded itself as what?",
-      "options": [
-        "Forward Uzbekistan",
-        "Democratic Alliance",
-        "Uzbek Union Party",
-        "New Uzbekistan Party"
-      ],
-      "answerIndex": 3,
-      "explanation": "The ruling Liberal Democratic Party in Uzbekistan voted to update its name to the New Uzbekistan Party alongside appointing a new leader.",
-      "context": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
-      "readMore": {
-        "publisher": "AFP via RFI",
-        "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader"
-      }
-    },
-    {
-      "id": "2026-12-04-8-q6",
-      "category": "Law and crime",
-      "story": "",
-      "question": "Citing security threats from Russia, which European nation announced it will extend compulsory male military service from six months to nine months?",
-      "options": ["Sweden", "Austria", "Switzerland", "Finland"],
       "answerIndex": 1,
-      "explanation": "Starting in 2027, Austrian men will face nine months of mandatory army conscription rather than six.",
-      "context": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+      "explanation": "Protests led by monastic and nationalist groups occurred in Yangon and Mandalay targeting the ICJ's decision on the Rohingya genocide case.",
+      "context": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
       "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
+      }
+    },
+    {
+      "id": "2026-12-05-2-q11",
+      "category": "Armed conflicts and attacks",
+      "story": "2009 Fort Hood shooting",
+      "question": "Nidal Hasan was executed by military firing squad for his fatal 2009 attack at which US Army installation?",
+      "options": ["Fort Campbell", "Fort Hood", "Fort Benning", "Fort Bragg"],
+      "answerIndex": 1,
+      "explanation": "Hasan was executed for carrying out the deadly mass shooting at the Texas military post of Fort Hood.",
+      "context": "2009 Fort Hood shooting: Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+      "topicUrl": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
+      "readMore": {
+        "publisher": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
+      }
+    },
+    {
+      "id": "2026-12-05-3-q1",
+      "category": "Arts and culture",
+      "story": "",
+      "question": "The remains of six Indigenous people who died in the late 19th century following their display in a human zoo were repatriated from Paris and buried in which territory?",
+      "options": ["Martinique", "French Guiana", "Guadeloupe", "Réunion"],
+      "answerIndex": 1,
+      "explanation": "The remains of six Kalina and Arawak people were returned from the Musée de l'Homme in Paris to be laid to rest in Iracoubo, French Guiana.",
+      "context": "The remains of six Amerindians of the Kalina and Arawak peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+      "readMore": {
+        "publisher": "AP",
+        "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14"
       }
     }
   ]
