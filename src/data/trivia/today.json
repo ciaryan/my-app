@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T08:21:41.189Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:03:22.389Z",
   "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,79 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-05-birth-22-q12",
-      "category": "Music",
+      "id": "2026-12-06-selected-18-q12",
+      "category": "Art",
       "story": "On this day",
-      "question": "Born on this day in 1989, singer and actress Kwon Yu-ri rose to prominence as a member of which best-selling South Korean girl group?",
-      "options": ["2NE1", "Kara", "Girls' Generation", "Wonder Girls"],
-      "answerIndex": 2,
-      "explanation": "Kwon Yu-ri made her musical debut in August 2007 as a member of Girls' Generation.",
-      "context": "On this day in 1989: Kwon Yu-ri, South Korean singer-songwriter and actress\nKwon Yu-ri (South Korean singer and actress (born 1989)): Kwon Yu-ri, known mononymously as Yuri, is a South Korean singer, actress, and songwriter. She debuted as a member of girl group Girls' Generation in August 2007, which went on to become one of the best-selling artists in South Korea and one of South Korea's most widely known girl groups worldwide.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kwon_Yu-ri"
-    },
-    {
-      "id": "2026-12-05-popular-32-q2",
-      "category": "Film",
-      "story": "Most read",
-      "question": "Who directed the 2026 science fiction film Dune: Part Three, based on Frank Herbert's classic novels?",
-      "options": [
-        "Denis Villeneuve",
-        "Christopher Nolan",
-        "Ridley Scott",
-        "George Miller"
-      ],
+      "question": "On this day in 1912, the famous painted limestone bust of Queen Nefertiti was unearthed at which ancient Egyptian site before being transported to Germany?",
+      "options": ["Amarna", "Saqqara", "Thebes", "Giza"],
       "answerIndex": 0,
-      "explanation": "Denis Villeneuve directed Dune: Part Three, writing the screenplay with Brian K. Vaughan to complete his cinematic trilogy.",
-      "context": "Dune: Part Three (2026 film by Denis Villeneuve): Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter, and Joseph M. Caracciolo Jr.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      "explanation": "The ancient bust of Nefertiti was found at Amarna in 1912 before being placed in Berlin's Neues Museum.",
+      "context": "On this day in 1912: The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.\nNefertiti Bust (Ancient sculpture from Egypt): The Nefertiti Bust is a painted stucco-coated limestone bust of Nefertiti, the Great Royal Wife of Egyptian pharaoh Akhenaten. It is on display in the Neues Museum of Berlin.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
     },
     {
-      "id": "2026-12-05-popular-15-q3",
-      "category": "TV",
+      "id": "2026-12-06-popular-18-q3",
+      "category": "Music",
       "story": "Most read",
-      "question": "Which British comedic actor provided the voices for both titular cartoon characters in Danger Mouse and Count Duckula?",
+      "question": "Which celebrated jazz singer was affectionately dubbed 'Lady Day' by her collaborator Lester Young?",
       "options": [
-        "Ronnie Barker",
-        "Rowan Atkinson",
-        "David Jason",
-        "John Cleese"
-      ],
-      "answerIndex": 2,
-      "explanation": "David Jason voiced animated leads including Danger Mouse and Count Duckula, alongside playing Del Boy in Only Fools and Horses.",
-      "context": "David Jason (British actor (born 1940)): Sir David John White, known professionally as David Jason, is a British actor. He has played Derek \"Del Boy\" Trotter in the sitcom Only Fools and Horses, Detective Inspector Jack Frost in the drama series A Touch of Frost, Granville in the sitcoms Open All Hours and Still Open All Hours, and Pop Larkin in the comedy drama series The Darling Buds of May, as well as voicing several cartoon characters, including the title characters of Danger Mouse and Count Duckula, Mr.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/David_Jason"
-    },
-    {
-      "id": "2026-12-05-popular-30-q7",
-      "category": "History",
-      "story": "Most read",
-      "question": "Before taking a seat in the US Senate representing Massachusetts in 2013, what was Elizabeth Warren's former profession?",
-      "options": [
-        "Investment banker",
-        "Law professor",
-        "Medical doctor",
-        "High school principal"
+        "Nina Simone",
+        "Billie Holiday",
+        "Ella Fitzgerald",
+        "Sarah Vaughan"
       ],
       "answerIndex": 1,
-      "explanation": "Prior to serving in the Senate, progressive politician Elizabeth Warren worked as a law professor.",
-      "context": "Elizabeth Warren (American politician (born 1949)): Elizabeth Ann Warren is an American politician and former law professor serving as the senior United States senator from Massachusetts, a seat she has held since 2013. A member of the Democratic Party and regarded as a progressive, Warren has focused on consumer protection, equitable economic opportunity, and the social safety net while in the Senate. Warren was also a candidate in the 2020 Democratic Party presidential primaries, ultimately finishing third after Joe Biden and Bernie Sanders.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Warren"
+      "explanation": "Billie Holiday gained the famous moniker Lady Day from her close friend and musical partner Lester Young.",
+      "context": "Billie Holiday (American jazz singer (1915–1959)): Billie Holiday was an American jazz and swing music singer. Nicknamed \"Lady Day\" by her friend and music partner, Lester Young, Holiday made significant contributions to jazz music and pop singing. Her vocal style, strongly influenced by jazz instrumentalists, inspired a new way of manipulating phrasing and tempo. Holiday was known for her vocal delivery and improvisational skills.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Holiday"
     },
     {
-      "id": "2026-12-05-popular-17-q5",
+      "id": "2026-12-06-popular-22-q2",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Which actor starred as Arthur Curry, also known as Aquaman, in The CW series Smallville?",
+      "options": [
+        "Alan Ritchson",
+        "Justin Hartley",
+        "Michael Rosenbaum",
+        "Tom Welling"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alan Ritchson made his screen debut portraying Aquaman across several seasons of Smallville.",
+      "context": "Alan Ritchson (American actor (born 1982)):  Alan Michael Ritchson is an American actor. He made his acting debut as Arthur Curry / Aquaman on The CW superhero series Smallville (2005–10), where he appeared as a guest star between the fifth and tenth seasons. He subsequently had a starring role in the Spike TV sitcom Blue Mountain State (2010–2011), a role he reprised in the 2016 film sequel.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alan_Ritchson"
+    },
+    {
+      "id": "2026-12-06-popular-19-q5",
       "category": "Sport",
       "story": "Most read",
-      "question": "Which NFL franchise signed placekicker Justin Tucker as an undrafted free agent in 2012, keeping him on their roster for 13 seasons?",
+      "question": "Which mixed martial artist held the UFC Middleweight Championship twice and also challenged for the Glory Middleweight Championship in kickboxing?",
       "options": [
-        "Dallas Cowboys",
-        "Pittsburgh Steelers",
-        "Kansas City Chiefs",
-        "Baltimore Ravens"
+        "Kamaru Usman",
+        "Alex Pereira",
+        "Alexander Volkanovski",
+        "Israel Adesanya"
       ],
       "answerIndex": 3,
-      "explanation": "Justin Tucker entered the NFL with the Baltimore Ravens in 2012 as an undrafted free agent, spending 13 seasons with the team.",
-      "context": "Justin Tucker (American football player (born 1989)): Justin Paul Tucker is an American professional football placekicker for the Kansas City Chiefs of the National Football League (NFL). He played college football for the Texas Longhorns and signed with the Baltimore Ravens as an undrafted free agent in 2012, spending 13 seasons with the team. Regarded as one of the greatest placekickers ever, Tucker previously held the NFL record for longest field goal at 66 yards and is second in career field goal percentage at 89.1%.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Justin_Tucker"
+      "explanation": "Israel Adesanya is a two-time UFC middleweight champion who also challenged for the Glory kickboxing belt.",
+      "context": "Israel Adesanya (Nigerian and New Zealand mixed martial artist (born 1989)): Israel Mobolaji Temitayo Odunayo Oluwafemi Owolabi Adesanya is a Nigerian-New Zealander professional mixed martial artist, former kickboxer, and boxer. As a mixed martial artist, he currently competes in the Middleweight division of the Ultimate Fighting Championship (UFC), where he is a former two-time UFC Middleweight Champion. In kickboxing, he is a former Glory Middleweight Championship title challenger. As of 21 November 2026, he is #11 in the Meta UFC middleweight rankings.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Israel_Adesanya"
+    },
+    {
+      "id": "2026-12-06-popular-8-q7",
+      "category": "History",
+      "story": "Most read",
+      "question": "Which British intelligence service appointed its first female chief, Blaise Metreweli, after Sir Richard Moore stepped down?",
+      "options": ["GCHQ", "Special Branch", "MI5", "MI6"],
+      "answerIndex": 3,
+      "explanation": "Blaise Metreweli was named Chief of the Secret Intelligence Service, commonly known as MI6.",
+      "context": "Blaise Metreweli (British civil servant and intelligence officer (born 1977)): Blaise Florence Metreweli is a British intelligence officer and civil servant, currently Chief of the Secret Intelligence Service (MI6), following the retirement of Sir Richard Moore. She is the first female chief of MI6.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Blaise_Metreweli"
     }
   ]
 }
