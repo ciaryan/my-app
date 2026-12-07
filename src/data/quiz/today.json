@@ -1,98 +1,114 @@
 {
   "version": 1,
-  "date": "2026-12-06",
-  "newsDate": "2026-12-05",
-  "generatedAt": "2026-12-06T07:38:32.081Z",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-07",
+  "newsDate": "2026-12-06",
+  "generatedAt": "2026-12-07T08:18:45.161Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
-    "revisionIds": [1389866908, 1389856738],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+    "revisionIds": [1390058100],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-05-9-q4",
+      "id": "2026-12-06-14-q5",
       "category": "Sports",
       "story": "2026 Formula One World Championship > 2026 Abu Dhabi Grand Prix",
-      "question": "Which Red Bull Racing driver secured the first Formula One pole position of his career at the 2026 Abu Dhabi Grand Prix?",
-      "options": ["Liam Lawson", "Ayumu Iwasa", "Isack Hadjar", "Yuki Tsunoda"],
+      "question": "Which driver set a record by winning the Abu Dhabi Grand Prix for a sixth time?",
+      "options": [
+        "Charles Leclerc",
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Lando Norris"
+      ],
       "answerIndex": 2,
-      "explanation": "Isack Hadjar achieved his maiden F1 pole position behind the wheel for Red Bull Racing at the season-ending race in Abu Dhabi.",
-      "context": "2026 Formula One World Championship > 2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+      "explanation": "Red Bull's Max Verstappen surpassed Lewis Hamilton's previous total of five victories at the Yas Marina Circuit.",
+      "context": "2026 Formula One World Championship > 2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi, United Arab Emirates.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
       "topicUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
       "readMore": {
-        "publisher": "Road and Track",
-        "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
+        "publisher": "ESPN",
+        "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
       }
     },
     {
-      "id": "2026-12-05-8-q3",
+      "id": "2026-12-06-10-q1",
+      "category": "Law and crime",
+      "story": "",
+      "question": "Which country's police arrested over 100 foreign nationals during a raid on a suspected online scam centre in its commercial capital?",
+      "options": ["Sri Lanka", "Indonesia", "Malaysia", "Thailand"],
+      "answerIndex": 0,
+      "explanation": "Authorities in Sri Lanka detained 120 foreign citizens, primarily from Vietnam and China, in a major operation targeting fraudulent call centres.",
+      "context": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+      "readMore": {
+        "publisher": "AFP via Arab News",
+        "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406"
+      }
+    },
+    {
+      "id": "2026-12-06-11-q2",
       "category": "Politics and elections",
       "story": "2026 Gambian presidential election",
-      "question": "Adama Barrow campaigned to retain the presidency during a national election held in which African country?",
-      "options": ["The Gambia", "Senegal", "Liberia", "Sierra Leone"],
-      "answerIndex": 0,
-      "explanation": "Incumbent leader Adama Barrow stood for re-election as Gambian voters headed to the polls amid economic difficulties.",
-      "context": "2026 Gambian presidential election: Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+      "question": "Which West African leader secured a third term in office following a recent presidential election?",
+      "options": [
+        "Macky Sall",
+        "Ousainou Darboe",
+        "Adama Barrow",
+        "Nana Akufo-Addo"
+      ],
+      "answerIndex": 2,
+      "explanation": "Adama Barrow of the National People's Party was officially declared the winner of the presidential vote in the Gambia.",
+      "context": "2026 Gambian presidential election: The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
       "topicUrl": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
       "readMore": {
         "publisher": "AP",
-        "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
+        "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
       }
     },
     {
-      "id": "2026-12-04-12-q7",
-      "category": "Law and crime",
-      "story": "",
-      "question": "Demonstrators marched in Myanmar to voice their opposition to a ruling by which international judicial body regarding the Rohingya?",
+      "id": "2026-12-06-2-q12",
+      "category": "Armed conflicts and attacks",
+      "story": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear",
+      "question": "The US military conducted an airstrike against a vessel suspected of drug trafficking in which body of water?",
       "options": [
-        "International Criminal Court",
-        "International Court of Justice",
-        "European Court of Human Rights",
-        "Permanent Court of Arbitration"
+        "Sargasso Sea",
+        "Caribbean Sea",
+        "Pacific Ocean",
+        "Gulf of Mexico"
       ],
       "answerIndex": 1,
-      "explanation": "Protests led by monastic and nationalist groups occurred in Yangon and Mandalay targeting the ICJ's decision on the Rohingya genocide case.",
-      "context": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "explanation": "American military forces targeted a boat in the Caribbean as part of a maritime operation directed at drug smuggling.",
+      "context": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear: The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+      "topicUrl": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
       "readMore": {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
+        "publisher": "DW",
+        "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
       }
     },
     {
-      "id": "2026-12-05-2-q11",
-      "category": "Armed conflicts and attacks",
-      "story": "2009 Fort Hood shooting",
-      "question": "Nidal Hasan was executed by military firing squad for his fatal 2009 attack at which US Army installation?",
-      "options": ["Fort Campbell", "Fort Hood", "Fort Benning", "Fort Bragg"],
-      "answerIndex": 1,
-      "explanation": "Hasan was executed for carrying out the deadly mass shooting at the Texas military post of Fort Hood.",
-      "context": "2009 Fort Hood shooting: Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
-      "topicUrl": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting",
+      "id": "2026-12-06-13-q4",
+      "category": "Politics and elections",
+      "story": "2026 Northern Cypriot parliamentary election",
+      "question": "Why were early elections called for the regional assembly in Northern Cyprus?",
+      "options": [
+        "A dispute over economic reforms",
+        "A landmark constitutional change",
+        "Coalition instability following a maritime disaster",
+        "The resignation of the president"
+      ],
+      "answerIndex": 2,
+      "explanation": "Voters headed to the polls early to elect 50 assembly members after political turmoil sparked by the sinking of a vessel disrupted the ruling coalition.",
+      "context": "2026 Northern Cypriot parliamentary election: Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
       "readMore": {
-        "publisher": "BBC News",
-        "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
-      }
-    },
-    {
-      "id": "2026-12-05-3-q1",
-      "category": "Arts and culture",
-      "story": "",
-      "question": "The remains of six Indigenous people who died in the late 19th century following their display in a human zoo were repatriated from Paris and buried in which territory?",
-      "options": ["Martinique", "French Guiana", "Guadeloupe", "Réunion"],
-      "answerIndex": 1,
-      "explanation": "The remains of six Kalina and Arawak people were returned from the Musée de l'Homme in Paris to be laid to rest in Iracoubo, French Guiana.",
-      "context": "The remains of six Amerindians of the Kalina and Arawak peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in Iracoubo, French Guiana.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14"
+        "publisher": "Ilkha",
+        "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337"
       }
     }
   ]
