@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T08:03:22.389Z",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T12:05:28.593Z",
+  "model": "gemini-3.5-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,74 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-06-selected-18-q12",
-      "category": "Art",
-      "story": "On this day",
-      "question": "On this day in 1912, the famous painted limestone bust of Queen Nefertiti was unearthed at which ancient Egyptian site before being transported to Germany?",
-      "options": ["Amarna", "Saqqara", "Thebes", "Giza"],
-      "answerIndex": 0,
-      "explanation": "The ancient bust of Nefertiti was found at Amarna in 1912 before being placed in Berlin's Neues Museum.",
-      "context": "On this day in 1912: The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.\nNefertiti Bust (Ancient sculpture from Egypt): The Nefertiti Bust is a painted stucco-coated limestone bust of Nefertiti, the Great Royal Wife of Egyptian pharaoh Akhenaten. It is on display in the Neues Museum of Berlin.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
-    },
-    {
-      "id": "2026-12-06-popular-18-q3",
+      "id": "2026-12-07-birth-173-q12",
       "category": "Music",
-      "story": "Most read",
-      "question": "Which celebrated jazz singer was affectionately dubbed 'Lady Day' by her collaborator Lester Young?",
+      "story": "On this day",
+      "question": "Born on this day in 1863, which Italian composer launched the Verismo movement in opera with his famous 1890 masterpiece Cavalleria rusticana?",
       "options": [
-        "Nina Simone",
-        "Billie Holiday",
-        "Ella Fitzgerald",
-        "Sarah Vaughan"
+        "Ruggero Leoncavallo",
+        "Giacomo Puccini",
+        "Giuseppe Verdi",
+        "Pietro Mascagni"
       ],
-      "answerIndex": 1,
-      "explanation": "Billie Holiday gained the famous moniker Lady Day from her close friend and musical partner Lester Young.",
-      "context": "Billie Holiday (American jazz singer (1915–1959)): Billie Holiday was an American jazz and swing music singer. Nicknamed \"Lady Day\" by her friend and music partner, Lester Young, Holiday made significant contributions to jazz music and pop singing. Her vocal style, strongly influenced by jazz instrumentalists, inspired a new way of manipulating phrasing and tempo. Holiday was known for her vocal delivery and improvisational skills.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Billie_Holiday"
+      "answerIndex": 3,
+      "explanation": "Pietro Mascagni gained international fame following the 1890 premiere of Cavalleria rusticana, which spearheaded the Italian Verismo style.",
+      "context": "On this day in 1863: Pietro Mascagni, Italian composer and conductor (died 1945)\nPietro Mascagni (Italian composer (1863–1945)): Pietro Mascagni was an Italian composer primarily known for his operas. His 1890 masterpiece Cavalleria rusticana caused one of the greatest sensations in opera history and single-handedly ushered in the Verismo movement in Italian dramatic music.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pietro_Mascagni"
     },
     {
-      "id": "2026-12-06-popular-22-q2",
-      "category": "TV",
+      "id": "2026-12-07-popular-34-q2",
+      "category": "Film",
       "story": "Most read",
-      "question": "Which actor starred as Arthur Curry, also known as Aquaman, in The CW series Smallville?",
+      "question": "In the 2026 festive comedy film The Man with the Bag, which actor portrays Santa Claus?",
       "options": [
         "Alan Ritchson",
-        "Justin Hartley",
-        "Michael Rosenbaum",
-        "Tom Welling"
+        "Michael Cyril Creighton",
+        "Ken Jeong",
+        "Arnold Schwarzenegger"
       ],
-      "answerIndex": 0,
-      "explanation": "Alan Ritchson made his screen debut portraying Aquaman across several seasons of Smallville.",
-      "context": "Alan Ritchson (American actor (born 1982)):  Alan Michael Ritchson is an American actor. He made his acting debut as Arthur Curry / Aquaman on The CW superhero series Smallville (2005–10), where he appeared as a guest star between the fifth and tenth seasons. He subsequently had a starring role in the Spike TV sitcom Blue Mountain State (2010–2011), a role he reprised in the 2016 film sequel.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Alan_Ritchson"
+      "answerIndex": 3,
+      "explanation": "Arnold Schwarzenegger stars as Santa Claus, who teams up with a local thief after his sack of gifts is stolen by a rogue elf.",
+      "context": "The Man with the Bag (film) (2026 American Christmas film): The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice. It stars Arnold Schwarzenegger, Alan Ritchson, Berkeley James, Michael Cyril Creighton, Liza Koshy, Kyle Mooney, Jane Krakowski, Ken Jeong, and Awkwafina. In the film, Santa Claus (Schwarzenegger) enlists the help of local criminal Vance (Ritchson) after his sack of presents is stolen by a rogue and disgruntled elf, Swizzle (Awkwafina), who is obsessed with shiny things.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_(film)"
     },
     {
-      "id": "2026-12-06-popular-19-q5",
+      "id": "2026-12-07-popular-21-q5",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Which television creator behind Line of Duty developed the 2026 Netflix thriller series Trinity?",
+      "options": [
+        "Russell T Davies",
+        "Jed Mercurio",
+        "Chris Chibnall",
+        "Steven Moffat"
+      ],
+      "answerIndex": 1,
+      "explanation": "Trinity is a thriller television series created by Jed Mercurio and released on Netflix in December 2026.",
+      "context": "Trinity (2026 TV series) (Thriller television series): Trinity is a thriller television series from Jed Mercurio, starring Richard Madden and Gugu Mbatha-Raw. It was released on Netflix on December 1, 2026 and received mixed reviews from critics.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Trinity_(2026_TV_series)"
+    },
+    {
+      "id": "2026-12-07-popular-32-q7",
       "category": "Sport",
       "story": "Most read",
-      "question": "Which mixed martial artist held the UFC Middleweight Championship twice and also challenged for the Glory Middleweight Championship in kickboxing?",
-      "options": [
-        "Kamaru Usman",
-        "Alex Pereira",
-        "Alexander Volkanovski",
-        "Israel Adesanya"
-      ],
+      "question": "How many consecutive Formula One World Drivers' Championship titles did Max Verstappen secure between 2021 and 2024?",
+      "options": ["Two", "Five", "Three", "Four"],
       "answerIndex": 3,
-      "explanation": "Israel Adesanya is a two-time UFC middleweight champion who also challenged for the Glory kickboxing belt.",
-      "context": "Israel Adesanya (Nigerian and New Zealand mixed martial artist (born 1989)): Israel Mobolaji Temitayo Odunayo Oluwafemi Owolabi Adesanya is a Nigerian-New Zealander professional mixed martial artist, former kickboxer, and boxer. As a mixed martial artist, he currently competes in the Middleweight division of the Ultimate Fighting Championship (UFC), where he is a former two-time UFC Middleweight Champion. In kickboxing, he is a former Glory Middleweight Championship title challenger. As of 21 November 2026, he is #11 in the Meta UFC middleweight rankings.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Israel_Adesanya"
+      "explanation": "Driving for Red Bull Racing, Max Verstappen claimed four straight World Drivers' Championship victories from 2021 through 2024.",
+      "context": "Max Verstappen (Dutch and Belgian racing driver (born 1997)): Max Emilian Verstappen is a Dutch and Belgian racing driver who competes under the Dutch flag in Formula One for Red Bull Racing. Verstappen has won four Formula One World Drivers' Championship titles, which he won consecutively from 2021 to 2024 with Red Bull, and has won 76 Grands Prix across 12 seasons.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Verstappen"
     },
     {
-      "id": "2026-12-06-popular-8-q7",
+      "id": "2026-12-07-popular-28-q10",
       "category": "History",
       "story": "Most read",
-      "question": "Which British intelligence service appointed its first female chief, Blaise Metreweli, after Sir Richard Moore stepped down?",
-      "options": ["GCHQ", "Special Branch", "MI5", "MI6"],
-      "answerIndex": 3,
-      "explanation": "Blaise Metreweli was named Chief of the Secret Intelligence Service, commonly known as MI6.",
-      "context": "Blaise Metreweli (British civil servant and intelligence officer (born 1977)): Blaise Florence Metreweli is a British intelligence officer and civil servant, currently Chief of the Secret Intelligence Service (MI6), following the retirement of Sir Richard Moore. She is the first female chief of MI6.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Blaise_Metreweli"
+      "question": "Which Israeli politician and former general led the Yashar party as the principal challenger to Prime Minister Benjamin Netanyahu in the 2026 election?",
+      "options": [
+        "Naftali Bennett",
+        "Gadi Eisenkot",
+        "Benny Gantz",
+        "Yair Lapid"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gadi Eisenkot served as the party leader of Yashar, confronting Benjamin Netanyahu in the 2026 legislative campaign.",
+      "context": "Gadi Eisenkot (Israeli general and politician (born 1960)): Gadi Eisenkot is an Israeli military officer and politician serving as a member of the Knesset for Yashar. He has also served as the party's leader since its September 2025 founding. He led Yashar in the 2026 Israeli legislative election as the main challenger to Prime Minister Benjamin Netanyahu. From 2023 to 2024, he served as a minister without portfolio in Israel's unity government.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
     }
   ]
 }
