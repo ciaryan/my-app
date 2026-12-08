@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T12:05:28.593Z",
-  "model": "gemini-3.5-flash, gemini-3.6-flash",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T11:13:17.359Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-07-birth-173-q12",
-      "category": "Music",
+      "id": "2026-12-08-event-26-q12",
+      "category": "History",
       "story": "On this day",
-      "question": "Born on this day in 1863, which Italian composer launched the Verismo movement in opera with his famous 1890 masterpiece Cavalleria rusticana?",
+      "question": "On this day in 1955, the navy blue flag with twelve golden stars was officially adopted by which European organization?",
       "options": [
-        "Ruggero Leoncavallo",
-        "Giacomo Puccini",
-        "Giuseppe Verdi",
-        "Pietro Mascagni"
+        "Western European Union",
+        "NATO",
+        "European Coal and Steel Community",
+        "Council of Europe"
       ],
       "answerIndex": 3,
-      "explanation": "Pietro Mascagni gained international fame following the 1890 premiere of Cavalleria rusticana, which spearheaded the Italian Verismo style.",
-      "context": "On this day in 1863: Pietro Mascagni, Italian composer and conductor (died 1945)\nPietro Mascagni (Italian composer (1863–1945)): Pietro Mascagni was an Italian composer primarily known for his operas. His 1890 masterpiece Cavalleria rusticana caused one of the greatest sensations in opera history and single-handedly ushered in the Verismo movement in Italian dramatic music.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Pietro_Mascagni"
+      "explanation": "The Flag of Europe was formally chosen by the Council of Europe in December 1955 to serve as a unified symbol for the continent.",
+      "context": "On this day in 1955: The Flag of Europe is adopted by Council of Europe.\nFlag of Europe: The flag of Europe or European flag consists of a navy blue flag with twelve golden stars in a circle. It was adopted in 1955 by the Council of Europe (CoE) as a symbol for the whole of Europe after an open design process, and chosen from a list of finalists by the Council.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Flag_of_Europe"
     },
     {
-      "id": "2026-12-07-popular-34-q2",
+      "id": "2026-12-08-popular-1-q1",
       "category": "Film",
       "story": "Most read",
-      "question": "In the 2026 festive comedy film The Man with the Bag, which actor portrays Santa Claus?",
+      "question": "Which actress stars in the title role of the 2026 biographical film Eetha as the folk artist Vithabai Bhau Mang Narayangaonkar?",
       "options": [
-        "Alan Ritchson",
-        "Michael Cyril Creighton",
-        "Ken Jeong",
-        "Arnold Schwarzenegger"
+        "Deepika Padukone",
+        "Nazriya Nazim",
+        "Shraddha Kapoor",
+        "Chitrangada Singh"
       ],
-      "answerIndex": 3,
-      "explanation": "Arnold Schwarzenegger stars as Santa Claus, who teams up with a local thief after his sack of gifts is stolen by a rogue elf.",
-      "context": "The Man with the Bag (film) (2026 American Christmas film): The Man with the Bag is a 2026 American Christmas adventure comedy film directed by Adam Shankman and written by Allan Rice. It stars Arnold Schwarzenegger, Alan Ritchson, Berkeley James, Michael Cyril Creighton, Liza Koshy, Kyle Mooney, Jane Krakowski, Ken Jeong, and Awkwafina. In the film, Santa Claus (Schwarzenegger) enlists the help of local criminal Vance (Ritchson) after his sack of presents is stolen by a rogue and disgruntled elf, Swizzle (Awkwafina), who is obsessed with shiny things.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_(film)"
+      "answerIndex": 2,
+      "explanation": "Shraddha Kapoor plays the title character in the biographical dance movie Eetha, directed by Laxman Utekar.",
+      "context": "Eetha (2026 Indian film by Laxman Utekar): Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha Kapoor in the titular role as the Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar, alongside Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan and Anant Joshi.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eetha"
     },
     {
-      "id": "2026-12-07-popular-21-q5",
+      "id": "2026-12-08-popular-29-q8",
+      "category": "Music",
+      "story": "Most read",
+      "question": "The English art rock band 10cc was formed in 1972 after its founding members worked together at Strawberry Studios in which town near Manchester?",
+      "options": ["Rochdale", "Stockport", "Bolton", "Oldham"],
+      "answerIndex": 1,
+      "explanation": "10cc was established by musicians who had been collaborating and recording at Strawberry Studios in Stockport since 1968.",
+      "context": "10cc (English art rock band): 10cc are an English rock band formed in 1972 by four musicians who had written and recorded together at their own studio, Strawberry Studios, in Stockport near Manchester since 1968. The group initially consisted of Graham Gouldman, Eric Stewart, Kevin Godley, and Lol Creme. The four members contributed to songwriting, working together in various permutations. Godley and Creme’s songwriting has been said to be inspired by art and cinema.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/10cc"
+    },
+    {
+      "id": "2026-12-08-popular-12-q3",
       "category": "TV",
       "story": "Most read",
-      "question": "Which television creator behind Line of Duty developed the 2026 Netflix thriller series Trinity?",
-      "options": [
-        "Russell T Davies",
-        "Jed Mercurio",
-        "Chris Chibnall",
-        "Steven Moffat"
-      ],
-      "answerIndex": 1,
-      "explanation": "Trinity is a thriller television series created by Jed Mercurio and released on Netflix in December 2026.",
-      "context": "Trinity (2026 TV series) (Thriller television series): Trinity is a thriller television series from Jed Mercurio, starring Richard Madden and Gugu Mbatha-Raw. It was released on Netflix on December 1, 2026 and received mixed reviews from critics.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Trinity_(2026_TV_series)"
-    },
-    {
-      "id": "2026-12-07-popular-32-q7",
-      "category": "Sport",
-      "story": "Most read",
-      "question": "How many consecutive Formula One World Drivers' Championship titles did Max Verstappen secure between 2021 and 2024?",
-      "options": ["Two", "Five", "Three", "Four"],
+      "question": "English comedian Leigh Francis is best known for creating and playing which television character?",
+      "options": ["Alan Partridge", "Borat", "Mr Bean", "Keith Lemon"],
       "answerIndex": 3,
-      "explanation": "Driving for Red Bull Racing, Max Verstappen claimed four straight World Drivers' Championship victories from 2021 through 2024.",
-      "context": "Max Verstappen (Dutch and Belgian racing driver (born 1997)): Max Emilian Verstappen is a Dutch and Belgian racing driver who competes under the Dutch flag in Formula One for Red Bull Racing. Verstappen has won four Formula One World Drivers' Championship titles, which he won consecutively from 2021 to 2024 with Red Bull, and has won 76 Grands Prix across 12 seasons.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Max_Verstappen"
+      "explanation": "Leigh Francis achieved widespread fame by performing as the comedic alter ego Keith Lemon on shows like Celebrity Juice.",
+      "context": "Leigh Francis (English actor and comedian (born 1973)): Leigh Izaak Francis is an English comedian, television presenter, actor, and writer. He is best known for creating and portraying the character Keith Lemon. Francis created and starred in Channel 4's sketch comedy show Bo' Selecta! (2002–2009) and presented the ITV shows Celebrity Juice (2008–2022) and Through the Keyhole (2013–2019).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Leigh_Francis"
     },
     {
-      "id": "2026-12-07-popular-28-q10",
-      "category": "History",
+      "id": "2026-12-08-popular-25-q6",
+      "category": "Art",
       "story": "Most read",
-      "question": "Which Israeli politician and former general led the Yashar party as the principal challenger to Prime Minister Benjamin Netanyahu in the 2026 election?",
+      "question": "The Terracotta Army was constructed in the late 3rd century BCE to protect the tomb of which Chinese emperor?",
       "options": [
-        "Naftali Bennett",
-        "Gadi Eisenkot",
-        "Benny Gantz",
-        "Yair Lapid"
+        "Emperor Taizong of Tang",
+        "Qin Shi Huang",
+        "Emperor Wu of Han",
+        "Kublai Khan"
       ],
       "answerIndex": 1,
-      "explanation": "Gadi Eisenkot served as the party leader of Yashar, confronting Benjamin Netanyahu in the 2026 legislative campaign.",
-      "context": "Gadi Eisenkot (Israeli general and politician (born 1960)): Gadi Eisenkot is an Israeli military officer and politician serving as a member of the Knesset for Yashar. He has also served as the party's leader since its September 2025 founding. He led Yashar in the 2026 Israeli legislative election as the main challenger to Prime Minister Benjamin Netanyahu. From 2023 to 2024, he served as a minister without portfolio in Israel's unity government.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+      "explanation": "The thousands of life-sized terracotta figures were created as funerary art to guard Qin Shi Huang, China's first emperor, in the afterlife.",
+      "context": "Terracotta Army (Collection of ancient Chinese military statues): The Terracotta Army is a collection of terracotta sculptures depicting the armies of Qin Shi Huang, the first emperor of China. It is a form of funerary art buried with the emperor in 210–209 BCE in his mausoleum with the purpose of protecting him in his afterlife.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Terracotta_Army"
     }
   ]
 }
