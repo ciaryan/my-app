@@ -1,114 +1,103 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "newsDate": "2026-12-06",
-  "generatedAt": "2026-12-07T08:18:45.161Z",
+  "date": "2026-12-08",
+  "newsDate": "2026-12-07",
+  "generatedAt": "2026-12-08T11:01:33.093Z",
   "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
-    "revisionIds": [1390058100],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+    "revisionIds": [1390251413, 1390224572],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-06-14-q5",
+      "id": "2026-12-06-18-q5",
       "category": "Sports",
-      "story": "2026 Formula One World Championship > 2026 Abu Dhabi Grand Prix",
-      "question": "Which driver set a record by winning the Abu Dhabi Grand Prix for a sixth time?",
+      "story": "2026 Formula One World Championship",
+      "question": "Which young driver secured the Formula One World Drivers' Championship title for Mercedes, becoming the first Italian champion in over 70 years?",
       "options": [
+        "Lando Norris",
+        "Kimi Antonelli",
         "Charles Leclerc",
-        "Lewis Hamilton",
-        "Max Verstappen",
-        "Lando Norris"
-      ],
-      "answerIndex": 2,
-      "explanation": "Red Bull's Max Verstappen surpassed Lewis Hamilton's previous total of five victories at the Yas Marina Circuit.",
-      "context": "2026 Formula One World Championship > 2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in Yas Island, Abu Dhabi, United Arab Emirates.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
-      "readMore": {
-        "publisher": "ESPN",
-        "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
-      }
-    },
-    {
-      "id": "2026-12-06-10-q1",
-      "category": "Law and crime",
-      "story": "",
-      "question": "Which country's police arrested over 100 foreign nationals during a raid on a suspected online scam centre in its commercial capital?",
-      "options": ["Sri Lanka", "Indonesia", "Malaysia", "Thailand"],
-      "answerIndex": 0,
-      "explanation": "Authorities in Sri Lanka detained 120 foreign citizens, primarily from Vietnam and China, in a major operation targeting fraudulent call centres.",
-      "context": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
-      "readMore": {
-        "publisher": "AFP via Arab News",
-        "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406"
-      }
-    },
-    {
-      "id": "2026-12-06-11-q2",
-      "category": "Politics and elections",
-      "story": "2026 Gambian presidential election",
-      "question": "Which West African leader secured a third term in office following a recent presidential election?",
-      "options": [
-        "Macky Sall",
-        "Ousainou Darboe",
-        "Adama Barrow",
-        "Nana Akufo-Addo"
-      ],
-      "answerIndex": 2,
-      "explanation": "Adama Barrow of the National People's Party was officially declared the winner of the presidential vote in the Gambia.",
-      "context": "2026 Gambian presidential election: The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
-      }
-    },
-    {
-      "id": "2026-12-06-2-q12",
-      "category": "Armed conflicts and attacks",
-      "story": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear",
-      "question": "The US military conducted an airstrike against a vessel suspected of drug trafficking in which body of water?",
-      "options": [
-        "Sargasso Sea",
-        "Caribbean Sea",
-        "Pacific Ocean",
-        "Gulf of Mexico"
+        "George Russell"
       ],
       "answerIndex": 1,
-      "explanation": "American military forces targeted a boat in the Caribbean as part of a maritime operation directed at drug smuggling.",
-      "context": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear: The U.S. military launches an airstrike on a boat allegedly linked to drug smuggling in the Caribbean, killing the two people on board.",
+      "explanation": "Kimi Antonelli wrapped up the F1 Drivers' Championship for Mercedes, becoming Italy's first title winner since Alberto Ascari in 1953.",
+      "context": "2026 Formula One World Championship: The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in 1953. Mercedes also wins the World Constructors' Championship, with Ferrari placing second, and Red Bull Racing in third.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
-      "topicUrl": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
       "readMore": {
-        "publisher": "DW",
-        "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239"
+        "publisher": "Sky Sports",
+        "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty"
       }
     },
     {
-      "id": "2026-12-06-13-q4",
-      "category": "Politics and elections",
-      "story": "2026 Northern Cypriot parliamentary election",
-      "question": "Why were early elections called for the regional assembly in Northern Cyprus?",
-      "options": [
-        "A dispute over economic reforms",
-        "A landmark constitutional change",
-        "Coalition instability following a maritime disaster",
-        "The resignation of the president"
-      ],
+      "id": "2026-12-07-14-q3",
+      "category": "Science and technology",
+      "story": "",
+      "question": "Scientists in South America have identified what they believe to be the world's largest tropical marine forest off the coast of which nation?",
+      "options": ["Argentina", "Peru", "Brazil", "Colombia"],
       "answerIndex": 2,
-      "explanation": "Voters headed to the polls early to elect 50 assembly members after political turmoil sparked by the sinking of a vessel disrupted the ruling coalition.",
-      "context": "2026 Northern Cypriot parliamentary election: Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+      "explanation": "Researchers revealed the discovery of an enormous underwater ecosystem spanning over 14,500 square kilometres off the Brazilian coast.",
+      "context": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
       "readMore": {
-        "publisher": "Ilkha",
-        "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/"
+      }
+    },
+    {
+      "id": "2026-12-07-6-q1",
+      "category": "Business and economy",
+      "story": "",
+      "question": "Which major media company has struck a deal to acquire the film cataloguing site Letterboxd for $330 million?",
+      "options": [
+        "News Corp",
+        "The New York Times",
+        "The Guardian",
+        "The Washington Post"
+      ],
+      "answerIndex": 1,
+      "explanation": "The New York Times Company has agreed a $330m takeover of the social film platform Letterboxd, based in New Zealand.",
+      "context": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million"
+      }
+    },
+    {
+      "id": "2026-12-07-10-q2",
+      "category": "Health and environment",
+      "story": "2026 Ebola epidemic, Ebola in Nigeria",
+      "question": "Which West African nation has officially declared itself free of Ebola following the evacuation of its sole patient?",
+      "options": ["Senegal", "Ivory Coast", "Nigeria", "Ghana"],
+      "answerIndex": 2,
+      "explanation": "Nigeria has announced it is now Ebola-free after its single confirmed patient was flown to Switzerland for medical care.",
+      "context": "2026 Ebola epidemic, Ebola in Nigeria: The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic",
+      "readMore": {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
+      }
+    },
+    {
+      "id": "2026-12-07-5-q8",
+      "category": "Armed conflicts and attacks",
+      "story": "Sudanese civil war",
+      "question": "Human Rights Watch reported that the United Arab Emirates provided training and instructions to forces involved in the civil war in which country?",
+      "options": ["Yemen", "Sudan", "Libya", "Syria"],
+      "answerIndex": 1,
+      "explanation": "A report by Human Rights Watch claims the UAE trained foreign mercenaries and paramilitaries fighting in the Sudanese conflict.",
+      "context": "Sudanese civil war: Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+      "topicUrl": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
+      "readMore": {
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/"
       }
     }
   ]
