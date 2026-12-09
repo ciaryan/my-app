@@ -1,103 +1,97 @@
 {
   "version": 1,
-  "date": "2026-12-08",
-  "newsDate": "2026-12-07",
-  "generatedAt": "2026-12-08T11:01:33.093Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-09",
+  "newsDate": "2026-12-08",
+  "generatedAt": "2026-12-09T11:28:59.077Z",
+  "model": "gemini-3.8-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
-    "revisionIds": [1390251413, 1390224572],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+    "revisionIds": [1390433231, 1390437951],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-06-18-q5",
-      "category": "Sports",
-      "story": "2026 Formula One World Championship",
-      "question": "Which young driver secured the Formula One World Drivers' Championship title for Mercedes, becoming the first Italian champion in over 70 years?",
+      "id": "2026-12-08-6-q3",
+      "category": "Law and crime",
+      "story": "",
+      "question": "In which country was the Itamaraty Palace evacuated after a man threatened to blow up a vehicle outside the foreign ministry?",
+      "options": ["Argentina", "Colombia", "Brazil", "Chile"],
+      "answerIndex": 2,
+      "explanation": "Police in Brasília arrested a suspect who threatened to detonate his vehicle near the foreign ministry, causing disruptions along the Monumental Axis.",
+      "context": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+      "readMore": {
+        "publisher": "AFP via CNA",
+        "url": "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"
+      }
+    },
+    {
+      "id": "2026-12-08-12-q11",
+      "category": "Politics and elections",
+      "story": "",
+      "question": "Which political party does Ulrich Siegmund represent following his election as Minister-President in Germany?",
       "options": [
-        "Lando Norris",
-        "Kimi Antonelli",
-        "Charles Leclerc",
-        "George Russell"
+        "Free Democratic Party",
+        "Alternative for Germany",
+        "Christian Democratic Union",
+        "Social Democratic Party"
       ],
       "answerIndex": 1,
-      "explanation": "Kimi Antonelli wrapped up the F1 Drivers' Championship for Mercedes, becoming Italy's first title winner since Alberto Ascari in 1953.",
-      "context": "2026 Formula One World Championship: The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in 1953. Mercedes also wins the World Constructors' Championship, with Ferrari placing second, and Red Bull Racing in third.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "explanation": "Siegmund became the first far-right state premier since the Second World War as a member of the Alternative for Germany (AfD).",
+      "context": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first far-right politician to lead a German state since World War II.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
       "readMore": {
-        "publisher": "Sky Sports",
-        "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty"
+        "publisher": "CNN",
+        "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
       }
     },
     {
-      "id": "2026-12-07-14-q3",
-      "category": "Science and technology",
-      "story": "",
-      "question": "Scientists in South America have identified what they believe to be the world's largest tropical marine forest off the coast of which nation?",
-      "options": ["Argentina", "Peru", "Brazil", "Colombia"],
-      "answerIndex": 2,
-      "explanation": "Researchers revealed the discovery of an enormous underwater ecosystem spanning over 14,500 square kilometres off the Brazilian coast.",
-      "context": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
-      "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/"
-      }
-    },
-    {
-      "id": "2026-12-07-6-q1",
-      "category": "Business and economy",
-      "story": "",
-      "question": "Which major media company has struck a deal to acquire the film cataloguing site Letterboxd for $330 million?",
-      "options": [
-        "News Corp",
-        "The New York Times",
-        "The Guardian",
-        "The Washington Post"
-      ],
-      "answerIndex": 1,
-      "explanation": "The New York Times Company has agreed a $330m takeover of the social film platform Letterboxd, based in New Zealand.",
-      "context": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
-      "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million"
-      }
-    },
-    {
-      "id": "2026-12-07-10-q2",
-      "category": "Health and environment",
-      "story": "2026 Ebola epidemic, Ebola in Nigeria",
-      "question": "Which West African nation has officially declared itself free of Ebola following the evacuation of its sole patient?",
-      "options": ["Senegal", "Ivory Coast", "Nigeria", "Ghana"],
-      "answerIndex": 2,
-      "explanation": "Nigeria has announced it is now Ebola-free after its single confirmed patient was flown to Switzerland for medical care.",
-      "context": "2026 Ebola epidemic, Ebola in Nigeria: The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic",
-      "readMore": {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
-      }
-    },
-    {
-      "id": "2026-12-07-5-q8",
+      "id": "2026-12-08-1-q10",
       "category": "Armed conflicts and attacks",
-      "story": "Sudanese civil war",
-      "question": "Human Rights Watch reported that the United Arab Emirates provided training and instructions to forces involved in the civil war in which country?",
-      "options": ["Yemen", "Sudan", "Libya", "Syria"],
-      "answerIndex": 1,
-      "explanation": "A report by Human Rights Watch claims the UAE trained foreign mercenaries and paramilitaries fighting in the Sudanese conflict.",
-      "context": "Sudanese civil war: Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
-      "topicUrl": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
+      "story": "2026 Bangladesh political violence",
+      "question": "In which country did Awami League members and Bangladesh Nationalist Party supporters clash in Jamalpur?",
+      "options": ["Sri Lanka", "Maldives", "Bangladesh", "India"],
+      "answerIndex": 2,
+      "explanation": "Violence erupted in Jamalpur after false robbery warnings were broadcast, prompting security forces to use crowd-control measures against demonstrators.",
+      "context": "2026 Bangladesh political violence: Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
       "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/"
+        "publisher": "The Daily Star",
+        "url": "https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656"
+      }
+    },
+    {
+      "id": "2026-12-08-5-q2",
+      "category": "Law and crime",
+      "story": "",
+      "question": "Which major Australian supermarket chain suffered two cyberattacks in a single week, compromising millions of customer records?",
+      "options": ["Coles", "Woolworths", "Aldi", "IGA"],
+      "answerIndex": 1,
+      "explanation": "Woolworths faced its second security breach in one week, knocking out its website and mobile app while exposing data belonging to customers and staff.",
+      "context": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app. Five million customers' and 335,000 employees' details have been leaked.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+      "readMore": {
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+      }
+    },
+    {
+      "id": "2026-12-08-9-q6",
+      "category": "Politics and elections",
+      "story": "2025–2026 Iranian protests",
+      "question": "Students at Amirkabir University of Technology held an anti-government demonstration during an official visit in which country?",
+      "options": ["Iran", "Iraq", "Lebanon", "Egypt"],
+      "answerIndex": 0,
+      "explanation": "Protests took place on the campus in Tehran while government spokesperson Fatemeh Mohajerani was visiting the university.",
+      "context": "2025–2026 Iranian protests: Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+      "topicUrl": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests",
+      "readMore": {
+        "publisher": "AFP via France 24",
+        "url": "https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports"
       }
     }
   ]
