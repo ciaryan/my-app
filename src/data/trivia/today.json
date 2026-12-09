@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T11:13:17.359Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T11:55:08.073Z",
   "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,74 +11,69 @@
   },
   "questions": [
     {
-      "id": "2026-12-08-event-26-q12",
-      "category": "History",
+      "id": "2026-12-09-selected-13-q11",
+      "category": "TV",
       "story": "On this day",
-      "question": "On this day in 1955, the navy blue flag with twelve golden stars was officially adopted by which European organization?",
-      "options": [
-        "Western European Union",
-        "NATO",
-        "European Coal and Steel Community",
-        "Council of Europe"
-      ],
-      "answerIndex": 3,
-      "explanation": "The Flag of Europe was formally chosen by the Council of Europe in December 1955 to serve as a unified symbol for the continent.",
-      "context": "On this day in 1955: The Flag of Europe is adopted by Council of Europe.\nFlag of Europe: The flag of Europe or European flag consists of a navy blue flag with twelve golden stars in a circle. It was adopted in 1955 by the Council of Europe (CoE) as a symbol for the whole of Europe after an open design process, and chosen from a list of finalists by the Council.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Flag_of_Europe"
+      "question": "On this day in 1960, which long-running television soap opera made its broadcasting debut on ITV?",
+      "options": ["Emmerdale", "EastEnders", "Coronation Street", "Hollyoaks"],
+      "answerIndex": 2,
+      "explanation": "Created by Granada Television, Coronation Street launched on ITV on 9 December 1960 and went on to become Britain's longest-running soap opera.",
+      "context": "On this day in 1960: Coronation Street, the longest-running television soap opera in the United Kingdom, was first broadcast on ITV.\nCoronation Street (British television soap opera (1960–present)): Coronation Street is a British television soap opera created by Granada Television and shown on ITV since 9 December 1960. The programme centres on a cobbled, terraced street in the fictional town of Weatherfield in Greater Manchester.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Coronation_Street"
     },
     {
-      "id": "2026-12-08-popular-1-q1",
+      "id": "2026-12-09-popular-5-q4",
       "category": "Film",
       "story": "Most read",
-      "question": "Which actress stars in the title role of the 2026 biographical film Eetha as the folk artist Vithabai Bhau Mang Narayangaonkar?",
-      "options": [
-        "Deepika Padukone",
-        "Nazriya Nazim",
-        "Shraddha Kapoor",
-        "Chitrangada Singh"
-      ],
-      "answerIndex": 2,
-      "explanation": "Shraddha Kapoor plays the title character in the biographical dance movie Eetha, directed by Laxman Utekar.",
-      "context": "Eetha (2026 Indian film by Laxman Utekar): Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha Kapoor in the titular role as the Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar, alongside Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan and Anant Joshi.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Eetha"
-    },
-    {
-      "id": "2026-12-08-popular-29-q8",
-      "category": "Music",
-      "story": "Most read",
-      "question": "The English art rock band 10cc was formed in 1972 after its founding members worked together at Strawberry Studios in which town near Manchester?",
-      "options": ["Rochdale", "Stockport", "Bolton", "Oldham"],
-      "answerIndex": 1,
-      "explanation": "10cc was established by musicians who had been collaborating and recording at Strawberry Studios in Stockport since 1968.",
-      "context": "10cc (English art rock band): 10cc are an English rock band formed in 1972 by four musicians who had written and recorded together at their own studio, Strawberry Studios, in Stockport near Manchester since 1968. The group initially consisted of Graham Gouldman, Eric Stewart, Kevin Godley, and Lol Creme. The four members contributed to songwriting, working together in various permutations. Godley and Creme’s songwriting has been said to be inspired by art and cinema.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/10cc"
-    },
-    {
-      "id": "2026-12-08-popular-12-q3",
-      "category": "TV",
-      "story": "Most read",
-      "question": "English comedian Leigh Francis is best known for creating and playing which television character?",
-      "options": ["Alan Partridge", "Borat", "Mr Bean", "Keith Lemon"],
+      "question": "Which actor stars in the lead role of the 2026 Indian war film Maatrubhumi: May War Rest in Peace?",
+      "options": ["Naslen", "Suriya", "Yash", "Salman Khan"],
       "answerIndex": 3,
-      "explanation": "Leigh Francis achieved widespread fame by performing as the comedic alter ego Keith Lemon on shows like Celebrity Juice.",
-      "context": "Leigh Francis (English actor and comedian (born 1973)): Leigh Izaak Francis is an English comedian, television presenter, actor, and writer. He is best known for creating and portraying the character Keith Lemon. Francis created and starred in Channel 4's sketch comedy show Bo' Selecta! (2002–2009) and presented the ITV shows Celebrity Juice (2008–2022) and Through the Keyhole (2013–2019).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Leigh_Francis"
+      "explanation": "Salman Khan plays the lead role in Maatrubhumi: May War Rest in Peace, which was also produced under his Salman Khan Films banner.",
+      "context": "Maatrubhumi: May War Rest in Peace (2026 Indian film by Apoorva Lakhia): Maatrubhumi: May War Rest in Peace,, is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw and Prashant Tamang in his final film appearance following his death in January 2026.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
     },
     {
-      "id": "2026-12-08-popular-25-q6",
-      "category": "Art",
+      "id": "2026-12-09-popular-7-q1",
+      "category": "History",
       "story": "Most read",
-      "question": "The Terracotta Army was constructed in the late 3rd century BCE to protect the tomb of which Chinese emperor?",
+      "question": "Which political organisation did German politician Ulrich Siegmund represent when he became Minister-President of Saxony-Anhalt in 2026?",
       "options": [
-        "Emperor Taizong of Tang",
-        "Qin Shi Huang",
-        "Emperor Wu of Han",
-        "Kublai Khan"
+        "Christian Democratic Union",
+        "Alternative for Germany",
+        "Social Democratic Party",
+        "Free Democratic Party"
       ],
       "answerIndex": 1,
-      "explanation": "The thousands of life-sized terracotta figures were created as funerary art to guard Qin Shi Huang, China's first emperor, in the afterlife.",
-      "context": "Terracotta Army (Collection of ancient Chinese military statues): The Terracotta Army is a collection of terracotta sculptures depicting the armies of Qin Shi Huang, the first emperor of China. It is a form of funerary art buried with the emperor in 210–209 BCE in his mausoleum with the purpose of protecting him in his afterlife.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Terracotta_Army"
+      "explanation": "Ulrich Siegmund was elected Minister-President of Saxony-Anhalt in December 2026 as a member of the Alternative for Germany party.",
+      "context": "Ulrich Siegmund (German politician (born 1990)): Markus Ulrich Siegmund is a German politician of the Alternative for Germany who has served as Minister-President of Saxony-Anhalt since 8 December 2026. He is the first minister-president of a German state from the Alternative for Germany, as well as the first from a far-right party since May 1945.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
+    },
+    {
+      "id": "2026-12-09-popular-1-q2",
+      "category": "Literature",
+      "story": "Most read",
+      "question": "In Karl Marx's Das Kapital, which historical shift is described as the core mechanism of primitive accumulation?",
+      "options": [
+        "Divorcing the producer from the means of production",
+        "Abolishing state taxes on urban market transactions",
+        "Transitioning from metal coinage to paper currency",
+        "Replacing merchant guilds with international trade alliances"
+      ],
+      "answerIndex": 0,
+      "explanation": "Karl Marx outlined primitive accumulation in chapter 26 of Das Kapital's first volume, defining it as the process that separates producers from their means of production.",
+      "context": "Primitive accumulation (Marxist theory of the origin of capitalism): In Marxist theory, primitive accumulation is the process by which precapitalist modes of production, such as feudalism and subsistence agriculture, are transformed into the capitalist mode of production. The concept was first articulated in its modern form by Karl Marx in chapter 26 of the first volume of Das Kapital. Marx described primitive accumulation as the historical process of divorcing the producer from the means of production.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+      "id": "2026-12-09-popular-15-q7",
+      "category": "Geography",
+      "story": "Most read",
+      "question": "What is the capital city of the German state of Saxony-Anhalt?",
+      "options": ["Erfurt", "Leipzig", "Dresden", "Magdeburg"],
+      "answerIndex": 3,
+      "explanation": "Magdeburg serves as the capital of Saxony-Anhalt, an inland state located in central Germany.",
+      "context": "Saxony-Anhalt (State in Germany): Saxony-Anhalt is a landlocked state of Germany. It covers an area of 20,555 square kilometres (7,936 sq mi)\nand has a population of about 2.14 million inhabitants, making it the 8th-largest state in Germany by area and the 11th-largest by population. Saxony-Anhalt borders the states of Brandenburg, Saxony, Thuringia and Lower Saxony. Its capital is Magdeburg.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Saxony-Anhalt"
     }
   ]
 }
