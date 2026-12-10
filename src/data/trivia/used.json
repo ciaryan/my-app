@@ -1589,6 +1589,36 @@
       "date": "2026-12-09",
       "question": "What is the capital city of the German state of Saxony-Anhalt?",
       "answer": "Magdeburg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f",
+      "date": "2026-12-10",
+      "question": "On this day in 1909, who became the first female author to receive the Nobel Prize in Literature?",
+      "answer": "Selma Lagerlöf"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Emma_Corrin",
+      "date": "2026-12-10",
+      "question": "Emma Corrin achieved wide critical recognition and won a Golden Globe Award for depicting which member of the royal family in Netflix's The Crown?",
+      "answer": "Diana, Princess of Wales"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/I%2C_Robot_(film)",
+      "date": "2026-12-10",
+      "question": "Whose collection of short stories, published in 1950, provided the title and robotic principles for the 2004 science-fiction film starring Will Smith?",
+      "answer": "Isaac Asimov"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alan_Jackson",
+      "date": "2026-12-10",
+      "question": "Which country music performer, celebrated for playing neotraditional country, has accumulated worldwide album sales surpassing 75 million records?",
+      "answer": "Alan Jackson"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+      "date": "2026-12-10",
+      "question": "Between 2017 and 2021, which British boxer held the unified heavyweight championship twice?",
+      "answer": "Anthony Joshua"
     }
   ]
 }

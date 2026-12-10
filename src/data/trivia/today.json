@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:55:08.073Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T20:12:37.770Z",
+  "model": "gemini-3.8-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,69 +11,84 @@
   },
   "questions": [
     {
-      "id": "2026-12-09-selected-13-q11",
-      "category": "TV",
+      "id": "2026-12-10-event-33-q11",
+      "category": "Literature",
       "story": "On this day",
-      "question": "On this day in 1960, which long-running television soap opera made its broadcasting debut on ITV?",
-      "options": ["Emmerdale", "EastEnders", "Coronation Street", "Hollyoaks"],
-      "answerIndex": 2,
-      "explanation": "Created by Granada Television, Coronation Street launched on ITV on 9 December 1960 and went on to become Britain's longest-running soap opera.",
-      "context": "On this day in 1960: Coronation Street, the longest-running television soap opera in the United Kingdom, was first broadcast on ITV.\nCoronation Street (British television soap opera (1960–present)): Coronation Street is a British television soap opera created by Granada Television and shown on ITV since 9 December 1960. The programme centres on a cobbled, terraced street in the fictional town of Weatherfield in Greater Manchester.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Coronation_Street"
-    },
-    {
-      "id": "2026-12-09-popular-5-q4",
-      "category": "Film",
-      "story": "Most read",
-      "question": "Which actor stars in the lead role of the 2026 Indian war film Maatrubhumi: May War Rest in Peace?",
-      "options": ["Naslen", "Suriya", "Yash", "Salman Khan"],
-      "answerIndex": 3,
-      "explanation": "Salman Khan plays the lead role in Maatrubhumi: May War Rest in Peace, which was also produced under his Salman Khan Films banner.",
-      "context": "Maatrubhumi: May War Rest in Peace (2026 Indian film by Apoorva Lakhia): Maatrubhumi: May War Rest in Peace,, is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw and Prashant Tamang in his final film appearance following his death in January 2026.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
-    },
-    {
-      "id": "2026-12-09-popular-7-q1",
-      "category": "History",
-      "story": "Most read",
-      "question": "Which political organisation did German politician Ulrich Siegmund represent when he became Minister-President of Saxony-Anhalt in 2026?",
+      "question": "On this day in 1909, who became the first female author to receive the Nobel Prize in Literature?",
       "options": [
-        "Christian Democratic Union",
-        "Alternative for Germany",
-        "Social Democratic Party",
-        "Free Democratic Party"
+        "Sigrid Undset",
+        "Pearl S. Buck",
+        "Selma Lagerlöf",
+        "Grazia Deledda"
+      ],
+      "answerIndex": 2,
+      "explanation": "Swedish novelist Selma Lagerlöf was honoured with the literature Nobel in 1909 and joined the Swedish Academy five years later.",
+      "context": "On this day in 1909: Selma Lagerlöf becomes the first female writer to receive the Nobel Prize in Literature.\nSelma Lagerlöf (Swedish author (1858–1940)): Selma Ottilia Lovisa Lagerlöf was a Swedish writer. She published her first novel, Gösta Berling's Saga, at the age of 33. She was the first woman to win the Nobel Prize in Literature, which she was awarded in 1909. In 1914, she was the first woman to be granted a membership of the Swedish Academy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f"
+    },
+    {
+      "id": "2026-12-10-popular-22-q3",
+      "category": "Royalty",
+      "story": "Most read",
+      "question": "Emma Corrin achieved wide critical recognition and won a Golden Globe Award for depicting which member of the royal family in Netflix's The Crown?",
+      "options": [
+        "Queen Elizabeth II",
+        "Diana, Princess of Wales",
+        "Princess Margaret",
+        "Anne, Princess Royal"
       ],
       "answerIndex": 1,
-      "explanation": "Ulrich Siegmund was elected Minister-President of Saxony-Anhalt in December 2026 as a member of the Alternative for Germany party.",
-      "context": "Ulrich Siegmund (German politician (born 1990)): Markus Ulrich Siegmund is a German politician of the Alternative for Germany who has served as Minister-President of Saxony-Anhalt since 8 December 2026. He is the first minister-president of a German state from the Alternative for Germany, as well as the first from a far-right party since May 1945.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
+      "explanation": "Corrin portrayed Princess Diana during the fourth series of The Crown, earning an Emmy nomination alongside their Golden Globe win.",
+      "context": "Emma Corrin (English actor (born 1995)): Emma Louise Corrin is an English actor who has worked on stage and screen. They gained international recognition for portraying Diana, Princess of Wales, in the fourth season of the Netflix historical drama The Crown (2020), for which they won a Golden Globe and a Critics' Choice Award, and received Primetime Emmy and Actor Awards nominations.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Emma_Corrin"
     },
     {
-      "id": "2026-12-09-popular-1-q2",
-      "category": "Literature",
+      "id": "2026-12-10-popular-30-q4",
+      "category": "Film",
       "story": "Most read",
-      "question": "In Karl Marx's Das Kapital, which historical shift is described as the core mechanism of primitive accumulation?",
+      "question": "Whose collection of short stories, published in 1950, provided the title and robotic principles for the 2004 science-fiction film starring Will Smith?",
       "options": [
-        "Divorcing the producer from the means of production",
-        "Abolishing state taxes on urban market transactions",
-        "Transitioning from metal coinage to paper currency",
-        "Replacing merchant guilds with international trade alliances"
+        "Philip K. Dick",
+        "Isaac Asimov",
+        "Robert A. Heinlein",
+        "Arthur C. Clarke"
       ],
-      "answerIndex": 0,
-      "explanation": "Karl Marx outlined primitive accumulation in chapter 26 of Das Kapital's first volume, defining it as the process that separates producers from their means of production.",
-      "context": "Primitive accumulation (Marxist theory of the origin of capitalism): In Marxist theory, primitive accumulation is the process by which precapitalist modes of production, such as feudalism and subsistence agriculture, are transformed into the capitalist mode of production. The concept was first articulated in its modern form by Karl Marx in chapter 26 of the first volume of Das Kapital. Marx described primitive accumulation as the historical process of divorcing the producer from the means of production.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+      "answerIndex": 1,
+      "explanation": "I, Robot drew its title, characters, and Three Laws of Robotics from Isaac Asimov's celebrated 1950 story collection.",
+      "context": "I, Robot (film) (2004 film by Alex Proyas): I, Robot is a 2004 American science fiction action film directed by Alex Proyas, from a screenplay by Jeff Vintar and Akiva Goldsman. It stars Will Smith, Bridget Moynahan, Bruce Greenwood, James Cromwell, Chi McBride, and Alan Tudyk. The film is named after Isaac Asimov's 1950 short-story collection and incorporates Asimov's Three Laws of Robotics and several characters, though it is not a direct adaptation.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/I%2C_Robot_(film)"
     },
     {
-      "id": "2026-12-09-popular-15-q7",
-      "category": "Geography",
+      "id": "2026-12-10-popular-1-q2",
+      "category": "Music",
       "story": "Most read",
-      "question": "What is the capital city of the German state of Saxony-Anhalt?",
-      "options": ["Erfurt", "Leipzig", "Dresden", "Magdeburg"],
-      "answerIndex": 3,
-      "explanation": "Magdeburg serves as the capital of Saxony-Anhalt, an inland state located in central Germany.",
-      "context": "Saxony-Anhalt (State in Germany): Saxony-Anhalt is a landlocked state of Germany. It covers an area of 20,555 square kilometres (7,936 sq mi)\nand has a population of about 2.14 million inhabitants, making it the 8th-largest state in Germany by area and the 11th-largest by population. Saxony-Anhalt borders the states of Brandenburg, Saxony, Thuringia and Lower Saxony. Its capital is Magdeburg.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Saxony-Anhalt"
+      "question": "Which country music performer, celebrated for playing neotraditional country, has accumulated worldwide album sales surpassing 75 million records?",
+      "options": [
+        "Garth Brooks",
+        "Alan Jackson",
+        "Clint Black",
+        "George Strait"
+      ],
+      "answerIndex": 1,
+      "explanation": "Alan Jackson has released twenty-one studio albums and sold more than 44 million copies in the United States alone.",
+      "context": "Alan Jackson (American singer and songwriter (born 1958)): Alan Eugene Jackson is an American retired country singer-songwriter. He is known for performing a style widely regarded as \"neotraditional country\", as well as writing many of his own songs. Jackson has recorded twenty-one studio albums, including two Christmas albums and two gospel albums, and has released three greatest-hits albums. Jackson is one of the best-selling music artists of all time, having sold over 75 million records worldwide, with 44 million sold in the United States alone.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alan_Jackson"
+    },
+    {
+      "id": "2026-12-10-popular-33-q7",
+      "category": "Sport",
+      "story": "Most read",
+      "question": "Between 2017 and 2021, which British boxer held the unified heavyweight championship twice?",
+      "options": [
+        "Tyson Fury",
+        "David Haye",
+        "Anthony Joshua",
+        "Dillian Whyte"
+      ],
+      "answerIndex": 2,
+      "explanation": "Anthony Joshua secured the unified heavyweight titles twice during this period, alongside the IBO championship belt.",
+      "context": "Anthony Joshua (British boxer (born 1989)): Anthony Oluwafemi Olaseni \"AJ\" Joshua is a British professional boxer. He held the unified heavyweight championship twice between 2017 and 2021. He also held the International Boxing Organization (IBO) title during his reigns as champion. At regional level, he held the British and Commonwealth heavyweight titles from 2015 to 2016.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anthony_Joshua"
     }
   ]
 }
