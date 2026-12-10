@@ -1,97 +1,104 @@
 {
   "version": 1,
-  "date": "2026-12-09",
-  "newsDate": "2026-12-08",
-  "generatedAt": "2026-12-09T11:28:59.077Z",
+  "date": "2026-12-10",
+  "newsDate": "2026-12-09",
+  "generatedAt": "2026-12-10T17:01:03.121Z",
   "model": "gemini-3.8-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
-    "revisionIds": [1390433231, 1390437951],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+    "revisionIds": [1390713569, 1390539856],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-08-6-q3",
+      "id": "2026-12-09-10-q5",
       "category": "Law and crime",
       "story": "",
-      "question": "In which country was the Itamaraty Palace evacuated after a man threatened to blow up a vehicle outside the foreign ministry?",
-      "options": ["Argentina", "Colombia", "Brazil", "Chile"],
-      "answerIndex": 2,
-      "explanation": "Police in Brasília arrested a suspect who threatened to detonate his vehicle near the foreign ministry, causing disruptions along the Monumental Axis.",
-      "context": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
-      "readMore": {
-        "publisher": "AFP via CNA",
-        "url": "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"
-      }
-    },
-    {
-      "id": "2026-12-08-12-q11",
-      "category": "Politics and elections",
-      "story": "",
-      "question": "Which political party does Ulrich Siegmund represent following his election as Minister-President in Germany?",
+      "question": "The United States Department of Education stripped which long-standing organisation of its federal role in accrediting American law schools?",
       "options": [
-        "Free Democratic Party",
-        "Alternative for Germany",
-        "Christian Democratic Union",
-        "Social Democratic Party"
+        "National Lawyers Guild",
+        "Association of American Law Schools",
+        "American Bar Association",
+        "Federal Bar Association"
       ],
-      "answerIndex": 1,
-      "explanation": "Siegmund became the first far-right state premier since the Second World War as a member of the Alternative for Germany (AfD).",
-      "context": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first far-right politician to lead a German state since World War II.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
-      "readMore": {
-        "publisher": "CNN",
-        "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
-      }
-    },
-    {
-      "id": "2026-12-08-1-q10",
-      "category": "Armed conflicts and attacks",
-      "story": "2026 Bangladesh political violence",
-      "question": "In which country did Awami League members and Bangladesh Nationalist Party supporters clash in Jamalpur?",
-      "options": ["Sri Lanka", "Maldives", "Bangladesh", "India"],
       "answerIndex": 2,
-      "explanation": "Violence erupted in Jamalpur after false robbery warnings were broadcast, prompting security forces to use crowd-control measures against demonstrators.",
-      "context": "2026 Bangladesh political violence: Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
+      "explanation": "Federal authorities in the US removed the American Bar Association's official designation as the nation's recognized accreditor for law schools.",
+      "context": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
       "readMore": {
-        "publisher": "The Daily Star",
-        "url": "https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
       }
     },
     {
-      "id": "2026-12-08-5-q2",
-      "category": "Law and crime",
-      "story": "",
-      "question": "Which major Australian supermarket chain suffered two cyberattacks in a single week, compromising millions of customer records?",
-      "options": ["Coles", "Woolworths", "Aldi", "IGA"],
+      "id": "2026-12-09-2-q9",
+      "category": "Armed conflicts and attacks",
+      "story": "Colombian conflict",
+      "question": "President Abelardo de la Espriella escaped unharmed after his helicopter was targeted by a drone in which country?",
+      "options": ["Ecuador", "Colombia", "Venezuela", "Peru"],
       "answerIndex": 1,
-      "explanation": "Woolworths faced its second security breach in one week, knocking out its website and mobile app while exposing data belonging to customers and staff.",
-      "context": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app. Five million customers' and 335,000 employees' details have been leaked.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+      "explanation": "Colombian head of state Abelardo de la Espriella emerged uninjured following a drone attack directed at his aircraft in Pasto.",
+      "context": "Colombian conflict: One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+      "topicUrl": "https://en.wikipedia.org/wiki/Colombian_conflict",
       "readMore": {
-        "publisher": "The Guardian",
-        "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09"
       }
     },
     {
-      "id": "2026-12-08-9-q6",
-      "category": "Politics and elections",
-      "story": "2025–2026 Iranian protests",
-      "question": "Students at Amirkabir University of Technology held an anti-government demonstration during an official visit in which country?",
-      "options": ["Iran", "Iraq", "Lebanon", "Egypt"],
+      "id": "2026-12-09-4-q1",
+      "category": "Business and economy",
+      "story": "AI boom",
+      "question": "Which tech giant announced a record-breaking $14.5 billion acquisition of US-based cooling firm Modexus Solutions to bolster its artificial intelligence infrastructure?",
+      "options": ["Samsung Electronics", "TSMC", "Sony", "LG Electronics"],
       "answerIndex": 0,
-      "explanation": "Protests took place on the campus in Tehran while government spokesperson Fatemeh Mohajerani was visiting the university.",
-      "context": "2025–2026 Iranian protests: Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
-      "topicUrl": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests",
+      "explanation": "Samsung Electronics reached an agreement to buy Modexus Solutions for $14.5 billion, marking the largest foreign takeover ever carried out by a South Korean business.",
+      "context": "AI boom: Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+      "topicUrl": "https://en.wikipedia.org/wiki/AI_boom",
       "readMore": {
-        "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports"
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/samsung-buy-modexus-solutions-145-bln-ai-data-centre-push"
+      }
+    },
+    {
+      "id": "2026-12-09-11-q7",
+      "category": "Politics and elections",
+      "story": "2026 Swiss Federal Council election",
+      "question": "Marco Chiesa was chosen by the Swiss United Federal Assembly to fill a vacancy on which national executive body?",
+      "options": [
+        "Federal Supreme Court",
+        "Council of States",
+        "Federal Council",
+        "National Council"
+      ],
+      "answerIndex": 2,
+      "explanation": "Lawmakers in Switzerland selected Marco Chiesa to join the country's seven-member Federal Council.",
+      "context": "2026 Swiss Federal Council election: The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election",
+      "readMore": {
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/"
+      }
+    },
+    {
+      "id": "2026-12-09-9-q8",
+      "category": "Law and crime",
+      "story": "Palestinians in Israeli custody",
+      "question": "Palestinian politician Khalida Jarrar was rearrested in the West Bank by forces from which country?",
+      "options": ["Jordan", "Lebanon", "Egypt", "Israel"],
+      "answerIndex": 3,
+      "explanation": "Israeli security forces rearrested Palestinian legislator Khalida Jarrar in the West Bank city of Ramallah.",
+      "context": "Palestinians in Israeli custody: Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+      "topicUrl": "https://en.wikipedia.org/wiki/Palestinians_in_Israeli_custody",
+      "readMore": {
+        "publisher": "AFP via RFI",
+        "url": "https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic"
       }
     }
   ]
