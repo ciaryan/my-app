@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T20:12:37.770Z",
-  "model": "gemini-3.8-flash, gemini-3.6-flash",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T15:43:09.732Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,84 +11,69 @@
   },
   "questions": [
     {
-      "id": "2026-12-10-event-33-q11",
-      "category": "Literature",
+      "id": "2026-12-11-birth-84-q13",
+      "category": "Music",
       "story": "On this day",
-      "question": "On this day in 1909, who became the first female author to receive the Nobel Prize in Literature?",
-      "options": [
-        "Sigrid Undset",
-        "Pearl S. Buck",
-        "Selma Lagerlöf",
-        "Grazia Deledda"
-      ],
-      "answerIndex": 2,
-      "explanation": "Swedish novelist Selma Lagerlöf was honoured with the literature Nobel in 1909 and joined the Swedish Academy five years later.",
-      "context": "On this day in 1909: Selma Lagerlöf becomes the first female writer to receive the Nobel Prize in Literature.\nSelma Lagerlöf (Swedish author (1858–1940)): Selma Ottilia Lovisa Lagerlöf was a Swedish writer. She published her first novel, Gösta Berling's Saga, at the age of 33. She was the first woman to win the Nobel Prize in Literature, which she was awarded in 1909. In 1914, she was the first woman to be granted a membership of the Swedish Academy.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Selma_Lagerl%C3%B6f"
+      "question": "Born on this day in 1958, bassist Nikki Sixx is best known as the primary songwriter and co-founder of which heavy metal band?",
+      "options": ["Mötley Crüe", "Def Leppard", "Poison", "Guns N' Roses"],
+      "answerIndex": 0,
+      "explanation": "Nikki Sixx formed Mötley Crüe in 1981 and has served as the rock group's primary lyricist and bass player ever since.",
+      "context": "On this day in 1958: Nikki Sixx, American bass player, songwriter, and producer\nNikki Sixx (American musician (born 1958)): Nikki Sixx is an American musician, songwriter, record producer, author, photographer, and radio personality, best known as the co-founder, bassist, primary songwriter, and only constant member of the heavy metal band Mötley Crüe.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nikki_Sixx"
     },
     {
-      "id": "2026-12-10-popular-22-q3",
-      "category": "Royalty",
-      "story": "Most read",
-      "question": "Emma Corrin achieved wide critical recognition and won a Golden Globe Award for depicting which member of the royal family in Netflix's The Crown?",
-      "options": [
-        "Queen Elizabeth II",
-        "Diana, Princess of Wales",
-        "Princess Margaret",
-        "Anne, Princess Royal"
-      ],
-      "answerIndex": 1,
-      "explanation": "Corrin portrayed Princess Diana during the fourth series of The Crown, earning an Emmy nomination alongside their Golden Globe win.",
-      "context": "Emma Corrin (English actor (born 1995)): Emma Louise Corrin is an English actor who has worked on stage and screen. They gained international recognition for portraying Diana, Princess of Wales, in the fourth season of the Netflix historical drama The Crown (2020), for which they won a Golden Globe and a Critics' Choice Award, and received Primetime Emmy and Actor Awards nominations.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Emma_Corrin"
-    },
-    {
-      "id": "2026-12-10-popular-30-q4",
+      "id": "2026-12-11-popular-18-q5",
       "category": "Film",
       "story": "Most read",
-      "question": "Whose collection of short stories, published in 1950, provided the title and robotic principles for the 2004 science-fiction film starring Will Smith?",
-      "options": [
-        "Philip K. Dick",
-        "Isaac Asimov",
-        "Robert A. Heinlein",
-        "Arthur C. Clarke"
-      ],
-      "answerIndex": 1,
-      "explanation": "I, Robot drew its title, characters, and Three Laws of Robotics from Isaac Asimov's celebrated 1950 story collection.",
-      "context": "I, Robot (film) (2004 film by Alex Proyas): I, Robot is a 2004 American science fiction action film directed by Alex Proyas, from a screenplay by Jeff Vintar and Akiva Goldsman. It stars Will Smith, Bridget Moynahan, Bruce Greenwood, James Cromwell, Chi McBride, and Alan Tudyk. The film is named after Isaac Asimov's 1950 short-story collection and incorporates Asimov's Three Laws of Robotics and several characters, though it is not a direct adaptation.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/I%2C_Robot_(film)"
+      "question": "Known for directing cinematic parodies, which legendary entertainer received a Kennedy Center Honor in 2009 and a BAFTA Fellowship in 2017?",
+      "options": ["Carl Reiner", "Gene Wilder", "Woody Allen", "Mel Brooks"],
+      "answerIndex": 3,
+      "explanation": "Mel Brooks is an EGOT-winning filmmaker whose career spans nine decades of accolades, including a BAFTA Fellowship and Kennedy Center Honor.",
+      "context": "Mel Brooks (American filmmaker, actor and comedian (born 1926)): Mel Brooks is an American actor, comedian, filmmaker, songwriter and playwright. With a career spanning nine decades, he is known for a variety of successful farces and parodies. A recipient of numerous accolades, he is one of the few people to win the EGOT awards. He received a Kennedy Center Honor in 2009, a Hollywood Walk of Fame star in 2010, the AFI Life Achievement Award in 2013, a British Film Institute Fellowship in 2015, a National Medal of Arts in 2016 and a BAFTA Fellowship in 2017.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mel_Brooks"
     },
     {
-      "id": "2026-12-10-popular-1-q2",
-      "category": "Music",
+      "id": "2026-12-11-popular-20-q7",
+      "category": "TV",
       "story": "Most read",
-      "question": "Which country music performer, celebrated for playing neotraditional country, has accumulated worldwide album sales surpassing 75 million records?",
-      "options": [
-        "Garth Brooks",
-        "Alan Jackson",
-        "Clint Black",
-        "George Strait"
-      ],
+      "question": "Kelsey Grammer famously portrayed psychiatrist Dr Frasier Crane across more than two decades, beginning on which NBC sitcom?",
+      "options": ["Taxi", "Cheers", "Wings", "Night Court"],
       "answerIndex": 1,
-      "explanation": "Alan Jackson has released twenty-one studio albums and sold more than 44 million copies in the United States alone.",
-      "context": "Alan Jackson (American singer and songwriter (born 1958)): Alan Eugene Jackson is an American retired country singer-songwriter. He is known for performing a style widely regarded as \"neotraditional country\", as well as writing many of his own songs. Jackson has recorded twenty-one studio albums, including two Christmas albums and two gospel albums, and has released three greatest-hits albums. Jackson is one of the best-selling music artists of all time, having sold over 75 million records worldwide, with 44 million sold in the United States alone.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Alan_Jackson"
+      "explanation": "Kelsey Grammer debuted the character of Frasier Crane on Cheers in 1984 before starring in the spin-off series Frasier.",
+      "context": "Kelsey Grammer (American actor (born 1955)): Allen Kelsey Grammer \nis an American actor and comedian. He gained fame for his role as the Harvard-educated Boston psychiatrist Dr. Frasier Crane on the NBC sitcom Cheers (1984–1993) and its spin-off Frasier. With more than 20 years on air, this is one of the longest-running roles played by a single live-action actor in primetime television history.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
     },
     {
-      "id": "2026-12-10-popular-33-q7",
-      "category": "Sport",
+      "id": "2026-12-11-popular-10-q2",
+      "category": "Literature",
       "story": "Most read",
-      "question": "Between 2017 and 2021, which British boxer held the unified heavyweight championship twice?",
+      "question": "Which political thriller author published the 1989 bestseller Clear and Present Danger, featuring the character Jack Ryan?",
       "options": [
-        "Tyson Fury",
-        "David Haye",
-        "Anthony Joshua",
-        "Dillian Whyte"
+        "Tom Clancy",
+        "John le Carré",
+        "Frederick Forsyth",
+        "Robert Ludlum"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tom Clancy wrote the 1989 CIA thriller Clear and Present Danger as a follow-up to The Cardinal of the Kremlin.",
+      "context": "Clear and Present Danger (1989 novel by Tom Clancy): Clear and Present Danger is a political thriller novel, written by Tom Clancy and published on August 17, 1989. A sequel to The Cardinal of the Kremlin (1988), character Jack Ryan becomes acting deputy director of Intelligence at the Central Intelligence Agency (CIA) and discovers that he is being kept in the dark by his colleagues who are conducting a covert war against a drug cartel based in Colombia. It debuted at number one on The New York Times Best Seller list.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Clear_and_Present_Danger"
+    },
+    {
+      "id": "2026-12-11-popular-17-q4",
+      "category": "History",
+      "story": "Most read",
+      "question": "Which active US politician made headlines in 2018 after defeating 10-term incumbent Joe Crowley in a Democratic primary election?",
+      "options": [
+        "Ilhan Omar",
+        "Ayanna Pressley",
+        "Alexandria Ocasio-Cortez",
+        "Rashida Tlaib"
       ],
       "answerIndex": 2,
-      "explanation": "Anthony Joshua secured the unified heavyweight titles twice during this period, alongside the IBO championship belt.",
-      "context": "Anthony Joshua (British boxer (born 1989)): Anthony Oluwafemi Olaseni \"AJ\" Joshua is a British professional boxer. He held the unified heavyweight championship twice between 2017 and 2021. He also held the International Boxing Organization (IBO) title during his reigns as champion. At regional level, he held the British and Commonwealth heavyweight titles from 2015 to 2016.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Anthony_Joshua"
+      "explanation": "Alexandria Ocasio-Cortez gained national prominence when she ousted high-ranking incumbent Joe Crowley in the 2018 primary.",
+      "context": "Alexandria Ocasio-Cortez (American politician and activist (born 1989)): Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
     }
   ]
 }
