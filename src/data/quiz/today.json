@@ -1,104 +1,110 @@
 {
   "version": 1,
-  "date": "2026-12-10",
-  "newsDate": "2026-12-09",
-  "generatedAt": "2026-12-10T17:01:03.121Z",
-  "model": "gemini-3.8-flash, gemini-3.6-flash",
+  "date": "2026-12-11",
+  "newsDate": "2026-12-10",
+  "generatedAt": "2026-12-11T15:11:55.340Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
-    "revisionIds": [1390713569, 1390539856],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+    "revisionIds": [1390835271, 1390837440],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-09-10-q5",
-      "category": "Law and crime",
-      "story": "",
-      "question": "The United States Department of Education stripped which long-standing organisation of its federal role in accrediting American law schools?",
+      "id": "2026-12-10-8-q2",
+      "category": "Sports",
+      "story": "World Chess Championship 2026",
+      "question": "Who defeated Gukesh Dommaraju to be crowned the 19th undisputed World Chess Champion?",
       "options": [
-        "National Lawyers Guild",
-        "Association of American Law Schools",
-        "American Bar Association",
-        "Federal Bar Association"
+        "Praggnanandhaa Rameshbabu",
+        "Nodirbek Abdusattorov",
+        "Javokhir Sindarov",
+        "Alireza Firouzja"
       ],
       "answerIndex": 2,
-      "explanation": "Federal authorities in the US removed the American Bar Association's official designation as the nation's recognized accreditor for law schools.",
-      "context": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+      "explanation": "Sindarov claimed the world title after securing a 7½-5½ victory over Dommaraju.",
+      "context": "World Chess Championship 2026: Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+      "topicUrl": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
       "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-dethroned-javokhir-sindarov-seals-world-championship-crown-with-draw/articleshow/136635465.cms"
       }
     },
     {
-      "id": "2026-12-09-2-q9",
-      "category": "Armed conflicts and attacks",
-      "story": "Colombian conflict",
-      "question": "President Abelardo de la Espriella escaped unharmed after his helicopter was targeted by a drone in which country?",
-      "options": ["Ecuador", "Colombia", "Venezuela", "Peru"],
-      "answerIndex": 1,
-      "explanation": "Colombian head of state Abelardo de la Espriella emerged uninjured following a drone attack directed at his aircraft in Pasto.",
-      "context": "Colombian conflict: One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
-      "topicUrl": "https://en.wikipedia.org/wiki/Colombian_conflict",
-      "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09"
-      }
-    },
-    {
-      "id": "2026-12-09-4-q1",
-      "category": "Business and economy",
-      "story": "AI boom",
-      "question": "Which tech giant announced a record-breaking $14.5 billion acquisition of US-based cooling firm Modexus Solutions to bolster its artificial intelligence infrastructure?",
-      "options": ["Samsung Electronics", "TSMC", "Sony", "LG Electronics"],
+      "id": "2026-12-10-2-q1",
+      "category": "Arts and culture",
+      "story": "The Game Awards 2026",
+      "question": "Which long-awaited video game dominated The Game Awards in Los Angeles, picking up eight trophies including Game of the Year?",
+      "options": [
+        "Grand Theft Auto VI",
+        "The Elder Scrolls VI",
+        "Cyberpunk 2077: Phantom Liberty",
+        "Death Stranding 2"
+      ],
       "answerIndex": 0,
-      "explanation": "Samsung Electronics reached an agreement to buy Modexus Solutions for $14.5 billion, marking the largest foreign takeover ever carried out by a South Korean business.",
-      "context": "AI boom: Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
+      "explanation": "Rockstar Games took home eight honours at the ceremony, including the prestigious Game of the Year title.",
+      "context": "The Game Awards 2026: The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+      "topicUrl": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "readMore": {
+        "publisher": "Variety",
+        "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+      }
+    },
+    {
+      "id": "2026-12-10-5-q4",
+      "category": "Politics and elections",
+      "story": "2026 Israeli legislative election",
+      "question": "Who became the new prime minister of Israel following a tight Knesset vote that unseated Benjamin Netanyahu?",
+      "options": [
+        "Yair Lapid",
+        "Benny Gantz",
+        "Naftali Bennett",
+        "Gadi Eisenkot"
+      ],
+      "answerIndex": 3,
+      "explanation": "Eisenkot succeeded Netanyahu as prime minister after winning a close parliamentary vote.",
+      "context": "2026 Israeli legislative election: Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election",
+      "readMore": {
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/"
+      }
+    },
+    {
+      "id": "2026-12-09-8-q9",
+      "category": "Law and crime",
+      "story": "Australia–United States relations, Prosecution of Daniel Duggan",
+      "question": "Australian courts cleared the way for the extradition of former US Marine pilot Daniel Duggan to the United States on allegations of training military pilots from which nation?",
+      "options": ["North Korea", "China", "Russia", "Iran"],
+      "answerIndex": 1,
+      "explanation": "A court injunction was removed, permitting Duggan's transfer over claims he instructed Chinese military aviators without authorisation.",
+      "context": "Australia–United States relations, Prosecution of Daniel Duggan: The Federal Court of Australia lifts an injunction blocking the extradition of Australian citizen and former United States Marine Corps pilot Daniel Duggan to the United States over allegations of providing unauthorized training to Chinese military pilots.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
-      "topicUrl": "https://en.wikipedia.org/wiki/AI_boom",
+      "topicUrl": "https://en.wikipedia.org/wiki/Australia%E2%80%93United_States_relations",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/samsung-buy-modexus-solutions-145-bln-ai-data-centre-push"
+        "url": "https://www.afp.com/en/australian-court-clears-way-extradition-ex-us-marines-pilot"
       }
     },
     {
-      "id": "2026-12-09-11-q7",
-      "category": "Politics and elections",
-      "story": "2026 Swiss Federal Council election",
-      "question": "Marco Chiesa was chosen by the Swiss United Federal Assembly to fill a vacancy on which national executive body?",
-      "options": [
-        "Federal Supreme Court",
-        "Council of States",
-        "Federal Council",
-        "National Council"
-      ],
-      "answerIndex": 2,
-      "explanation": "Lawmakers in Switzerland selected Marco Chiesa to join the country's seven-member Federal Council.",
-      "context": "2026 Swiss Federal Council election: The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
+      "id": "2026-12-09-3-q12",
+      "category": "Armed conflicts and attacks",
+      "story": "Houthi–Saudi conflict, Yemeni civil war",
+      "question": "Authorities in Saudi Arabia reported damage to a landmark skyscraper following a missile strike launched by which group?",
+      "options": ["Houthis", "Al-Qaeda", "Hamas", "Hezbollah"],
+      "answerIndex": 0,
+      "explanation": "A missile fired by Houthi forces struck the Kingdom Centre tower in Riyadh, injuring thirteen people.",
+      "context": "Houthi–Saudi conflict, Yemeni civil war: The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election",
+      "topicUrl": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict",
       "readMore": {
         "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/"
-      }
-    },
-    {
-      "id": "2026-12-09-9-q8",
-      "category": "Law and crime",
-      "story": "Palestinians in Israeli custody",
-      "question": "Palestinian politician Khalida Jarrar was rearrested in the West Bank by forces from which country?",
-      "options": ["Jordan", "Lebanon", "Egypt", "Israel"],
-      "answerIndex": 3,
-      "explanation": "Israeli security forces rearrested Palestinian legislator Khalida Jarrar in the West Bank city of Ramallah.",
-      "context": "Palestinians in Israeli custody: Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
-      "topicUrl": "https://en.wikipedia.org/wiki/Palestinians_in_Israeli_custody",
-      "readMore": {
-        "publisher": "AFP via RFI",
-        "url": "https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic"
+        "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
       }
     }
   ]
