@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T15:43:09.732Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T15:03:22.930Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,69 +11,69 @@
   },
   "questions": [
     {
-      "id": "2026-12-11-birth-84-q13",
-      "category": "Music",
+      "id": "2026-12-12-birth-118-q12",
+      "category": "Literature",
       "story": "On this day",
-      "question": "Born on this day in 1958, bassist Nikki Sixx is best known as the primary songwriter and co-founder of which heavy metal band?",
-      "options": ["Mötley Crüe", "Def Leppard", "Poison", "Guns N' Roses"],
-      "answerIndex": 0,
-      "explanation": "Nikki Sixx formed Mötley Crüe in 1981 and has served as the rock group's primary lyricist and bass player ever since.",
-      "context": "On this day in 1958: Nikki Sixx, American bass player, songwriter, and producer\nNikki Sixx (American musician (born 1958)): Nikki Sixx is an American musician, songwriter, record producer, author, photographer, and radio personality, best known as the co-founder, bassist, primary songwriter, and only constant member of the heavy metal band Mötley Crüe.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Nikki_Sixx"
+      "question": "Born on this day in 1914, English novelist Patrick O'Brian gained international renown for creating which classic naval historical fiction book series?",
+      "options": ["Horatio Hornblower", "Bolitho", "Sharpe", "Aubrey–Maturin"],
+      "answerIndex": 3,
+      "explanation": "Born on 12 December 1914, Patrick O'Brian was best known for authoring the Aubrey–Maturin seafaring novels.",
+      "context": "On this day in 1914: Patrick O'Brian, English author (died 2000)\nPatrick O'Brian (English novelist (1914–2000)): Patrick O'Brian, born Richard Patrick Russ, was an English novelist and translator, best known for his Aubrey–Maturin series.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Patrick_O'Brian"
     },
     {
-      "id": "2026-12-11-popular-18-q5",
+      "id": "2026-12-12-popular-25-q2",
       "category": "Film",
       "story": "Most read",
-      "question": "Known for directing cinematic parodies, which legendary entertainer received a Kennedy Center Honor in 2009 and a BAFTA Fellowship in 2017?",
-      "options": ["Carl Reiner", "Gene Wilder", "Woody Allen", "Mel Brooks"],
+      "question": "Which filmmaker directed the upcoming gothic horror film Werwulf, co-writing its screenplay alongside the Icelandic author Sjón?",
+      "options": [
+        "Guillermo del Toro",
+        "Ari Aster",
+        "David Lowery",
+        "Robert Eggers"
+      ],
       "answerIndex": 3,
-      "explanation": "Mel Brooks is an EGOT-winning filmmaker whose career spans nine decades of accolades, including a BAFTA Fellowship and Kennedy Center Honor.",
-      "context": "Mel Brooks (American filmmaker, actor and comedian (born 1926)): Mel Brooks is an American actor, comedian, filmmaker, songwriter and playwright. With a career spanning nine decades, he is known for a variety of successful farces and parodies. A recipient of numerous accolades, he is one of the few people to win the EGOT awards. He received a Kennedy Center Honor in 2009, a Hollywood Walk of Fame star in 2010, the AFI Life Achievement Award in 2013, a British Film Institute Fellowship in 2015, a National Medal of Arts in 2016 and a BAFTA Fellowship in 2017.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mel_Brooks"
+      "explanation": "Werwulf is an upcoming period horror film directed by Robert Eggers, who developed the script with Sjón.",
+      "context": "Werwulf (Upcoming film by Robert Eggers): Werwulf is an upcoming period gothic folk horror film directed by Robert Eggers, who co-wrote the script with Sjón. The film stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in 14th-century England, the film follows a town haunted by a beast that threatens the safety of a man and his family.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Werwulf"
     },
     {
-      "id": "2026-12-11-popular-20-q7",
+      "id": "2026-12-12-popular-14-q1",
+      "category": "Music",
+      "story": "Most read",
+      "question": "Which American singer-songwriter released the hit 1971 rock song \"American Pie\", famed for its allegorical lyrics depicting societal changes in the 1950s and 1960s?",
+      "options": ["Jim Croce", "Don McLean", "Bob Dylan", "James Taylor"],
+      "answerIndex": 1,
+      "explanation": "\"American Pie\" was composed and performed by American musician Don McLean, becoming a celebrated cultural landmark.",
+      "context": "American Pie (song) (1971 single by Don McLean): \"American Pie\" is a song by American singer and songwriter Don McLean. Considered to be one of the greatest American rock songs of all time, it was a commercial success and cultural touchstone, notable for its extensive and ambiguous lyrics about America's changing society in the 1950s and 1960s.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Pie_(song)"
+    },
+    {
+      "id": "2026-12-12-popular-31-q8",
       "category": "TV",
       "story": "Most read",
-      "question": "Kelsey Grammer famously portrayed psychiatrist Dr Frasier Crane across more than two decades, beginning on which NBC sitcom?",
-      "options": ["Taxi", "Cheers", "Wings", "Night Court"],
-      "answerIndex": 1,
-      "explanation": "Kelsey Grammer debuted the character of Frasier Crane on Cheers in 1984 before starring in the spin-off series Frasier.",
-      "context": "Kelsey Grammer (American actor (born 1955)): Allen Kelsey Grammer \nis an American actor and comedian. He gained fame for his role as the Harvard-educated Boston psychiatrist Dr. Frasier Crane on the NBC sitcom Cheers (1984–1993) and its spin-off Frasier. With more than 20 years on air, this is one of the longest-running roles played by a single live-action actor in primetime television history.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
-    },
-    {
-      "id": "2026-12-11-popular-10-q2",
-      "category": "Literature",
-      "story": "Most read",
-      "question": "Which political thriller author published the 1989 bestseller Clear and Present Danger, featuring the character Jack Ryan?",
+      "question": "Radical Entertainment developed which 2003 action-adventure video game, marking the 22nd game adapted from the famous animated sitcom?",
       "options": [
-        "Tom Clancy",
-        "John le Carré",
-        "Frederick Forsyth",
-        "Robert Ludlum"
-      ],
-      "answerIndex": 0,
-      "explanation": "Tom Clancy wrote the 1989 CIA thriller Clear and Present Danger as a follow-up to The Cardinal of the Kremlin.",
-      "context": "Clear and Present Danger (1989 novel by Tom Clancy): Clear and Present Danger is a political thriller novel, written by Tom Clancy and published on August 17, 1989. A sequel to The Cardinal of the Kremlin (1988), character Jack Ryan becomes acting deputy director of Intelligence at the Central Intelligence Agency (CIA) and discovers that he is being kept in the dark by his colleagues who are conducting a covert war against a drug cartel based in Colombia. It debuted at number one on The New York Times Best Seller list.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Clear_and_Present_Danger"
-    },
-    {
-      "id": "2026-12-11-popular-17-q4",
-      "category": "History",
-      "story": "Most read",
-      "question": "Which active US politician made headlines in 2018 after defeating 10-term incumbent Joe Crowley in a Democratic primary election?",
-      "options": [
-        "Ilhan Omar",
-        "Ayanna Pressley",
-        "Alexandria Ocasio-Cortez",
-        "Rashida Tlaib"
+        "The Simpsons: Bart vs. the Space Mutants",
+        "The Simpsons: Road Rage",
+        "The Simpsons: Hit & Run",
+        "The Simpsons Skateboarding"
       ],
       "answerIndex": 2,
-      "explanation": "Alexandria Ocasio-Cortez gained national prominence when she ousted high-ranking incumbent Joe Crowley in the 2018 primary.",
-      "context": "Alexandria Ocasio-Cortez (American politician and activist (born 1989)): Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+      "explanation": "Published by Vivendi Universal Games, The Simpsons: Hit & Run was released in 2003 as an adaptation of the beloved animated comedy.",
+      "context": "The Simpsons: Hit & Run (2003 action-adventure game): The Simpsons: Hit & Run is a 2003 action-adventure game developed by Radical Entertainment and published by Vivendi Universal Games. It is the 22nd video game based on the American animated television series The Simpsons.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Simpsons%3A_Hit_%26_Run"
+    },
+    {
+      "id": "2026-12-12-popular-26-q3",
+      "category": "Sport",
+      "story": "Most read",
+      "question": "Which nation won their first title in 2023 and will enter the 2027 FIFA Women's World Cup as reigning champions?",
+      "options": ["Spain", "Germany", "England", "United States"],
+      "answerIndex": 0,
+      "explanation": "Spain will defend their crown at the 2027 edition after securing their maiden title in 2023.",
+      "context": "2027 FIFA Women's World Cup (International football competition): The 2027 FIFA Women's World Cup is scheduled to be the 10th edition of the FIFA Women's World Cup, the quadrennial international women's football championship contested by the women's national teams of the member associations of FIFA. The tournament will include 32 teams for the second time after FIFA announced the expansion of the tournament in July 2019. Spain are the defending champions, having won their first title in 2023.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2027_FIFA_Women's_World_Cup"
     }
   ]
 }
