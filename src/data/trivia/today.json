@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T15:03:22.930Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T13:49:29.737Z",
   "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,69 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-12-birth-118-q12",
-      "category": "Literature",
+      "id": "2026-12-13-birth-84-q11",
+      "category": "Royalty",
       "story": "On this day",
-      "question": "Born on this day in 1914, English novelist Patrick O'Brian gained international renown for creating which classic naval historical fiction book series?",
-      "options": ["Horatio Hornblower", "Bolitho", "Sharpe", "Aubrey–Maturin"],
-      "answerIndex": 3,
-      "explanation": "Born on 12 December 1914, Patrick O'Brian was best known for authoring the Aubrey–Maturin seafaring novels.",
-      "context": "On this day in 1914: Patrick O'Brian, English author (died 2000)\nPatrick O'Brian (English novelist (1914–2000)): Patrick O'Brian, born Richard Patrick Russ, was an English novelist and translator, best known for his Aubrey–Maturin series.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Patrick_O'Brian"
+      "question": "Born on this day in 1906, Princess Marina held titles in Greece and Denmark by birth, and later became Duchess of which British royal dukedom?",
+      "options": ["Sussex", "Gloucester", "Kent", "York"],
+      "answerIndex": 2,
+      "explanation": "Princess Marina of Greece and Denmark took the title Duchess of Kent following her royal marriage.",
+      "context": "On this day in 1906: Princess Marina of Greece and Denmark (died 1968)\nPrincess Marina of Greece and Denmark (Duchess of Kent (1906–1968)): Princess Marina of Greece and Denmark, later Duchess of Kent, was a Greek and Danish princess by birth and a British princess by marriage.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Princess_Marina_of_Greece_and_Denmark"
     },
     {
-      "id": "2026-12-12-popular-25-q2",
+      "id": "2026-12-13-popular-15-q6",
       "category": "Film",
       "story": "Most read",
-      "question": "Which filmmaker directed the upcoming gothic horror film Werwulf, co-writing its screenplay alongside the Icelandic author Sjón?",
+      "question": "Which American actress received the Best Performance accolade at the Game Awards 2026 for playing Lucia Caminos in Grand Theft Auto VI?",
       "options": [
-        "Guillermo del Toro",
-        "Ari Aster",
-        "David Lowery",
-        "Robert Eggers"
+        "Rosie Huntington-Whiteley",
+        "Manni L. Perez",
+        "Cameron Diaz",
+        "Laura Bailey"
       ],
-      "answerIndex": 3,
-      "explanation": "Werwulf is an upcoming period horror film directed by Robert Eggers, who developed the script with Sjón.",
-      "context": "Werwulf (Upcoming film by Robert Eggers): Werwulf is an upcoming period gothic folk horror film directed by Robert Eggers, who co-wrote the script with Sjón. The film stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in 14th-century England, the film follows a town haunted by a beast that threatens the safety of a man and his family.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Werwulf"
+      "answerIndex": 1,
+      "explanation": "Manni L. Perez won Best Performance at the 2026 ceremony for voicing and portraying Lucia Caminos.",
+      "context": "Manni L. Perez (American actress (born 1992)): Manni L. Perez is an American actress. She is best known for her role as Lucia Caminos in the video game Grand Theft Auto VI, for which she won Best Performance at the Game Awards 2026.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Manni_L._Perez"
     },
     {
-      "id": "2026-12-12-popular-14-q1",
+      "id": "2026-12-13-popular-16-q3",
       "category": "Music",
       "story": "Most read",
-      "question": "Which American singer-songwriter released the hit 1971 rock song \"American Pie\", famed for its allegorical lyrics depicting societal changes in the 1950s and 1960s?",
-      "options": ["Jim Croce", "Don McLean", "Bob Dylan", "James Taylor"],
-      "answerIndex": 1,
-      "explanation": "\"American Pie\" was composed and performed by American musician Don McLean, becoming a celebrated cultural landmark.",
-      "context": "American Pie (song) (1971 single by Don McLean): \"American Pie\" is a song by American singer and songwriter Don McLean. Considered to be one of the greatest American rock songs of all time, it was a commercial success and cultural touchstone, notable for its extensive and ambiguous lyrics about America's changing society in the 1950s and 1960s.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/American_Pie_(song)"
-    },
-    {
-      "id": "2026-12-12-popular-31-q8",
-      "category": "TV",
-      "story": "Most read",
-      "question": "Radical Entertainment developed which 2003 action-adventure video game, marking the 22nd game adapted from the famous animated sitcom?",
+      "question": "Which British pop icon was recognised by the Radio Academy as the artist played most frequently on UK radio between 1984 and 2004?",
       "options": [
-        "The Simpsons: Bart vs. the Space Mutants",
-        "The Simpsons: Road Rage",
-        "The Simpsons: Hit & Run",
-        "The Simpsons Skateboarding"
+        "David Bowie",
+        "George Michael",
+        "Elton John",
+        "Phil Collins"
       ],
-      "answerIndex": 2,
-      "explanation": "Published by Vivendi Universal Games, The Simpsons: Hit & Run was released in 2003 as an adaptation of the beloved animated comedy.",
-      "context": "The Simpsons: Hit & Run (2003 action-adventure game): The Simpsons: Hit & Run is a 2003 action-adventure game developed by Radical Entertainment and published by Vivendi Universal Games. It is the 22nd video game based on the American animated television series The Simpsons.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Simpsons%3A_Hit_%26_Run"
+      "answerIndex": 1,
+      "explanation": "George Michael earned the title of the most played musician on British airwaves across that twenty-year period.",
+      "context": "George Michael (English singer-songwriter (1963–2016)): George Michael was an English singer-songwriter and record producer. Regarded as a pop culture icon, he is one of the best-selling recording artists of all time. Michael has been widely recognised as a creative force in songwriting, vocal performance, and visual presentation. He was inducted into the Rock and Roll Hall of Fame in 2023. The Radio Academy named him the most played artist on British radio during the period 1984–2004.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George_Michael"
     },
     {
-      "id": "2026-12-12-popular-26-q3",
+      "id": "2026-12-13-popular-19-q2",
+      "category": "Science",
+      "story": "Most read",
+      "question": "Which company serves as both developer and publisher of the action-adventure video game Grand Theft Auto VI?",
+      "options": [
+        "Electronic Arts",
+        "Rockstar Games",
+        "Ubisoft",
+        "Bethesda Softworks"
+      ],
+      "answerIndex": 1,
+      "explanation": "Grand Theft Auto VI was developed and published by Rockstar Games.",
+      "context": "Grand Theft Auto VI (2026 video game): Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Florida, the story follows Jason Duval and Lucia Caminos as they lead a life of crime to secure a better future for themselves and their son, Tomás.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+      "id": "2026-12-13-popular-14-q5",
       "category": "Sport",
       "story": "Most read",
-      "question": "Which nation won their first title in 2023 and will enter the 2027 FIFA Women's World Cup as reigning champions?",
-      "options": ["Spain", "Germany", "England", "United States"],
-      "answerIndex": 0,
-      "explanation": "Spain will defend their crown at the 2027 edition after securing their maiden title in 2023.",
-      "context": "2027 FIFA Women's World Cup (International football competition): The 2027 FIFA Women's World Cup is scheduled to be the 10th edition of the FIFA Women's World Cup, the quadrennial international women's football championship contested by the women's national teams of the member associations of FIFA. The tournament will include 32 teams for the second time after FIFA announced the expansion of the tournament in July 2019. Spain are the defending champions, having won their first title in 2023.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2027_FIFA_Women's_World_Cup"
+      "question": "Which heavyweight world title did Daniel Dubois hold from 2024 to 2025 before capturing the WBO belt in 2026?",
+      "options": ["WBC", "IBO", "WBA", "IBF"],
+      "answerIndex": 3,
+      "explanation": "Daniel Dubois was the IBF heavyweight world champion across 2024 and 2025.",
+      "context": "Daniel Dubois (British boxer (born 1997)): Daniel Dubois is a British professional boxer. He is a two-time heavyweight world champion, having held the World Boxing Organization (WBO) title since May 2026, and previously the International Boxing Federation (IBF) title from 2024 to 2025. He also previously held the World Boxing Association (WBA) heavyweight title from 2022 to 2023. At regional level, he has held multiple heavyweight championships, including the British and Commonwealth titles from 2019 to 2020.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_Dubois"
     }
   ]
 }
