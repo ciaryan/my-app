@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T13:49:29.737Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T14:54:18.559Z",
   "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,74 +11,84 @@
   },
   "questions": [
     {
-      "id": "2026-12-13-birth-84-q11",
+      "id": "2026-12-14-event-50-q13",
       "category": "Royalty",
       "story": "On this day",
-      "question": "Born on this day in 1906, Princess Marina held titles in Greece and Denmark by birth, and later became Duchess of which British royal dukedom?",
-      "options": ["Sussex", "Gloucester", "Kent", "York"],
-      "answerIndex": 2,
-      "explanation": "Princess Marina of Greece and Denmark took the title Duchess of Kent following her royal marriage.",
-      "context": "On this day in 1906: Princess Marina of Greece and Denmark (died 1968)\nPrincess Marina of Greece and Denmark (Duchess of Kent (1906–1968)): Princess Marina of Greece and Denmark, later Duchess of Kent, was a Greek and Danish princess by birth and a British princess by marriage.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Princess_Marina_of_Greece_and_Denmark"
+      "question": "On this day in 1542, who ascended the Scottish throne as monarch at only six days old following the death of King James V?",
+      "options": [
+        "Lady Jane Grey",
+        "Margaret Tudor",
+        "Mary of Guise",
+        "Mary, Queen of Scots"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mary Stuart became Queen of Scots in December 1542 when she was barely an infant, ruling until her abdication in 1567.",
+      "context": "On this day in 1542: Princess Mary Stuart becomes Queen of Scots at the age of one week on the death of her father, King James V.\nMary, Queen of Scots (Queen of Scotland from 1542 to 1567): Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mary%2C_Queen_of_Scots"
     },
     {
-      "id": "2026-12-13-popular-15-q6",
+      "id": "2026-12-14-popular-4-q2",
       "category": "Film",
       "story": "Most read",
-      "question": "Which American actress received the Best Performance accolade at the Game Awards 2026 for playing Lucia Caminos in Grand Theft Auto VI?",
+      "question": "Which classic 1960s musical star was officially honoured as a Disney Legend in 1998?",
       "options": [
-        "Rosie Huntington-Whiteley",
-        "Manni L. Perez",
-        "Cameron Diaz",
-        "Laura Bailey"
+        "Dick Van Dyke",
+        "David Tomlinson",
+        "Julie Andrews",
+        "Dean Jones"
       ],
-      "answerIndex": 1,
-      "explanation": "Manni L. Perez won Best Performance at the 2026 ceremony for voicing and portraying Lucia Caminos.",
-      "context": "Manni L. Perez (American actress (born 1992)): Manni L. Perez is an American actress. She is best known for her role as Lucia Caminos in the video game Grand Theft Auto VI, for which she won Best Performance at the Game Awards 2026.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+      "answerIndex": 0,
+      "explanation": "Dick Van Dyke, the recipient of multiple Emmy awards, a Tony, and a Grammy, was made a Disney Legend in 1998.",
+      "context": "Dick Van Dyke (American actor and comedian (born 1925)): Richard Wayne Van Dyke is an American actor, comedian, singer, dancer and writer. His work spans screen and stage, and his awards include six Emmy Awards, a Grammy Award, and a Tony Award. He was inducted into the Hollywood Walk of Fame in 1993, and then the Television Hall of Fame in 1995. He was recognized as a Disney Legend in 1998. He has been honored with the Screen Actors Guild Life Achievement Award in 2013, and the Kennedy Center Honors in 2020.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
     },
     {
-      "id": "2026-12-13-popular-16-q3",
+      "id": "2026-12-14-popular-31-q7",
       "category": "Music",
       "story": "Most read",
-      "question": "Which British pop icon was recognised by the Radio Academy as the artist played most frequently on UK radio between 1984 and 2004?",
+      "question": "Which musical artist has earned the media moniker 'Prince of Pop' while regularly working with production heavyweights Timbaland and The Neptunes?",
       "options": [
-        "David Bowie",
-        "George Michael",
-        "Elton John",
-        "Phil Collins"
+        "Justin Timberlake",
+        "Justin Bieber",
+        "Bruno Mars",
+        "Robbie Williams"
       ],
-      "answerIndex": 1,
-      "explanation": "George Michael earned the title of the most played musician on British airwaves across that twenty-year period.",
-      "context": "George Michael (English singer-songwriter (1963–2016)): George Michael was an English singer-songwriter and record producer. Regarded as a pop culture icon, he is one of the best-selling recording artists of all time. Michael has been widely recognised as a creative force in songwriting, vocal performance, and visual presentation. He was inducted into the Rock and Roll Hall of Fame in 2023. The Radio Academy named him the most played artist on British radio during the period 1984–2004.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/George_Michael"
+      "answerIndex": 0,
+      "explanation": "Justin Timberlake was nicknamed the Prince of Pop for his vocal range, showmanship, and hit collaborations with The Neptunes and Timbaland.",
+      "context": "Justin Timberlake (American singer, songwriter, and actor (born 1981)): Justin Randall Timberlake is an American singer, songwriter, actor, and record producer. Dubbed the \"Prince of Pop\", he is known for his showmanship, tenor vocal range, versatility across the entertainment industry, and frequent collaborations with hip-hop producers such as The Neptunes and Timbaland.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justin_Timberlake"
     },
     {
-      "id": "2026-12-13-popular-19-q2",
-      "category": "Science",
+      "id": "2026-12-14-popular-5-q1",
+      "category": "TV",
       "story": "Most read",
-      "question": "Which company serves as both developer and publisher of the action-adventure video game Grand Theft Auto VI?",
+      "question": "Which television detective show's first season propelled Farrah Fawcett to worldwide fame?",
       "options": [
-        "Electronic Arts",
-        "Rockstar Games",
-        "Ubisoft",
-        "Bethesda Softworks"
+        "The Bionic Woman",
+        "Charlie's Angels",
+        "Police Woman",
+        "Wonder Woman"
       ],
       "answerIndex": 1,
-      "explanation": "Grand Theft Auto VI was developed and published by Rockstar Games.",
-      "context": "Grand Theft Auto VI (2026 video game): Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Florida, the story follows Jason Duval and Lucia Caminos as they lead a life of crime to secure a better future for themselves and their son, Tomás.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+      "explanation": "Farrah Fawcett achieved international stardom during the mid-1970s for her leading role in the debut season of Charlie's Angels.",
+      "context": "Farrah Fawcett (American actress (1947–2009)): Mary Ferrah Leni Fawcett was an American actress. A four-time Primetime Emmy Award nominee and six-time Golden Globe Award nominee, Fawcett rose to international fame when she played a starring role in the first season of the television series Charlie's Angels.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Farrah_Fawcett"
     },
     {
-      "id": "2026-12-13-popular-14-q5",
+      "id": "2026-12-14-popular-16-q5",
       "category": "Sport",
       "story": "Most read",
-      "question": "Which heavyweight world title did Daniel Dubois hold from 2024 to 2025 before capturing the WBO belt in 2026?",
-      "options": ["WBC", "IBO", "WBA", "IBF"],
+      "question": "In which iconic north London venue is the PDC World Darts Championship staged annually?",
+      "options": [
+        "Crystal Palace National Sports Centre",
+        "The O2 Arena",
+        "Wembley Arena",
+        "Alexandra Palace"
+      ],
       "answerIndex": 3,
-      "explanation": "Daniel Dubois was the IBF heavyweight world champion across 2024 and 2025.",
-      "context": "Daniel Dubois (British boxer (born 1997)): Daniel Dubois is a British professional boxer. He is a two-time heavyweight world champion, having held the World Boxing Organization (WBO) title since May 2026, and previously the International Boxing Federation (IBF) title from 2024 to 2025. He also previously held the World Boxing Association (WBA) heavyweight title from 2022 to 2023. At regional level, he has held multiple heavyweight championships, including the British and Commonwealth titles from 2019 to 2020.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Daniel_Dubois"
+      "explanation": "The PDC World Darts Championship is hosted at Alexandra Palace, having been staged there for its 20th tournament.",
+      "context": "2027 PDC World Darts Championship (Darts tournament): The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship organised by the Professional Darts Corporation (PDC), it is the 20th to be staged at Alexandra Palace, where it is being held in the venue's Great Hall for the first time ever. The tournament's total prize fund is £5,000,000, of which the winner will receive £1,000,000.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
     }
   ]
 }
