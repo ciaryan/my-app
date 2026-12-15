@@ -1,99 +1,109 @@
 {
   "version": 1,
-  "date": "2026-12-12",
-  "newsDate": "2026-12-11",
-  "generatedAt": "2026-12-12T14:52:26.737Z",
+  "date": "2026-12-15",
+  "newsDate": "2026-12-14",
+  "generatedAt": "2026-12-15T01:34:25.680Z",
   "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
-    "revisionIds": [1391104395],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+    "revisionIds": [1391554230, 1391520825],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-11-10-q4",
+      "id": "2026-12-13-9-q5",
       "category": "Sports",
-      "story": "2023 Indian wrestlers' protest",
-      "question": "Vinesh Phogat was handed a six-month suspension by the governing body of which sport in India?",
-      "options": ["Judo", "Boxing", "Wrestling", "Weightlifting"],
-      "answerIndex": 2,
-      "explanation": "The Wrestling Federation of India suspended Vinesh Phogat for six months citing disciplinary issues.",
-      "context": "2023 Indian wrestlers' protest: The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the 2024 Summer Olympics.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
-      "topicUrl": "https://en.wikipedia.org/wiki/2023_Indian_wrestlers%27_protest",
-      "readMore": {
-        "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
-      }
-    },
-    {
-      "id": "2026-12-11-8-q2",
-      "category": "Law and crime",
-      "story": "2026 Australian cyberattacks",
-      "question": "Which major Australian hardware retailer revealed that approximately 70,000 customer records had been compromised in a cyberattack?",
-      "options": ["Bunnings", "Home Timber & Hardware", "Stratco", "Mitre 10"],
-      "answerIndex": 0,
-      "explanation": "Australian retail chain Bunnings confirmed that tens of thousands of customer records were affected by a data breach.",
-      "context": "2026 Australian cyberattacks: Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks",
-      "readMore": {
-        "publisher": "The Guardian",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
-      }
-    },
-    {
-      "id": "2026-12-11-7-q1",
-      "category": "Health and environment",
-      "story": "",
-      "question": "Which South American nation announced plans to declare a public health emergency following a surge of over 150,000 cases of dengue?",
-      "options": ["Peru", "Colombia", "Chile", "Bolivia"],
-      "answerIndex": 0,
-      "explanation": "Peru's health ministry noted that dengue cases in 2026 had more than tripled compared to the previous year, prompting plans for an emergency declaration.",
-      "context": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures. The government plans to declare a public health emergency.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
+      "story": "2026 BWF World Tour Finals",
+      "question": "Danish badminton player Anders Antonsen secured the men's singles title at which major tournament held in Hangzhou, China?",
+      "options": [
+        "BWF World Championships",
+        "All England Open Badminton Championships",
+        "Thomas Cup",
+        "BWF World Tour Finals"
+      ],
+      "answerIndex": 3,
+      "explanation": "Anders Antonsen claimed his second career BWF World Tour Finals trophy by beating Alwi Farhan.",
+      "context": "2026 BWF World Tour Finals: In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou, China, defeating Indonesian player Alwi Farhan and Chinese player Chen Yufei.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
+        "url": "https://www.afp.com/en/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"
       }
     },
     {
-      "id": "2026-12-11-9-q3",
-      "category": "Politics and elections",
-      "story": "2026 Indonesian vice-presidential election",
-      "question": "Which country's People's Consultative Assembly chose its minister of agriculture, Andi Amran Sulaiman, to serve as vice president?",
-      "options": ["Malaysia", "Singapore", "Indonesia", "The Philippines"],
-      "answerIndex": 2,
-      "explanation": "Andi Amran Sulaiman was appointed as the new vice president of Indonesia by the country's legislative assembly.",
-      "context": "2026 Indonesian vice-presidential election: Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
-      }
-    },
-    {
-      "id": "2026-12-11-5-q6",
-      "category": "Armed attacks and conflicts",
-      "story": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear",
-      "question": "During Operation Southern Spear, the United States armed forces targeted a suspected drug-smuggling vessel located in which ocean?",
+      "id": "2026-12-14-2-q1",
+      "category": "Business and economy",
+      "story": "",
+      "question": "Which visual theme has been chosen by the European Central Bank to feature on the upcoming series of euro banknotes?",
       "options": [
-        "Indian Ocean",
-        "Pacific Ocean",
-        "Arctic Ocean",
-        "Atlantic Ocean"
+        "Castles and monuments",
+        "Bridges and arches",
+        "Mountains and forests",
+        "Rivers and birds"
       ],
-      "answerIndex": 1,
-      "explanation": "A military airstrike targeted a small boat suspected of involvement in narcotics trafficking in the Pacific Ocean.",
-      "context": "Operation Southern Spear > United States strikes on alleged drug traffickers during Operation Southern Spear: The United States military launches an airstrike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
-      "topicUrl": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
+      "answerIndex": 3,
+      "explanation": "Design proposal H, revolving around the concept of 'Rivers and birds: resilience in diversity', was selected for future euro notes.",
+      "context": "The European Central Bank announced that design proposal H, based on the theme Rivers and birds: resilience in diversity, has been selected for the next series of euro banknotes.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
+        "publisher": "Euronews",
+        "url": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+      }
+    },
+    {
+      "id": "2026-12-14-4-q2",
+      "category": "Health and environment",
+      "story": "2026–2027 El Niño event",
+      "question": "Which South American nation announced a 90-day health emergency due to a surge in dengue fever cases linked to El Niño?",
+      "options": ["Peru", "Bolivia", "Ecuador", "Chile"],
+      "answerIndex": 0,
+      "explanation": "Peru's health ministry introduced the nationwide emergency measure after recording tens of thousands of dengue infections.",
+      "context": "2026–2027 El Niño event: The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated with El Niño, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue"
+      }
+    },
+    {
+      "id": "2026-12-13-3-q7",
+      "category": "Disasters and accidents",
+      "story": "2026 Barič explosions",
+      "question": "Which country observed three days of national mourning following fatal explosions at the Prva Iskra munitions facility near Belgrade?",
+      "options": ["Serbia", "Croatia", "Bosnia and Herzegovina", "Montenegro"],
+      "answerIndex": 0,
+      "explanation": "Serbia held an official three-day mourning period to honour those who perished in the Barič industrial disaster.",
+      "context": "2026 Barič explosions: Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory in Barič, Belgrade.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
+      "readMore": {
+        "publisher": "AFP via Channels TV",
+        "url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/"
+      }
+    },
+    {
+      "id": "2026-12-13-8-q8",
+      "category": "Politics and elections",
+      "story": "2026 Transnistrian presidential election",
+      "question": "In the unrecognized region of Transnistria, who was the sole rival candidate running against Vitali Neagu in the presidential ballot?",
+      "options": [
+        "Vadim Krasnoselsky",
+        "Alexander Martynov",
+        "Igor Smirnov",
+        "Vadim Kravchuk"
+      ],
+      "answerIndex": 3,
+      "explanation": "Member of parliament Vadim Kravchuk was the only other approved candidate alongside deputy prime minister Vitali Neagu.",
+      "context": "2026 Transnistrian presidential election: Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
+      "readMore": {
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
       }
     }
   ]
