@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T14:54:18.559Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T02:38:14.766Z",
   "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,84 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-14-event-50-q13",
+      "id": "2026-12-15-selected-15-q12",
       "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1542, who ascended the Scottish throne as monarch at only six days old following the death of King James V?",
+      "question": "On this day in 1025, which Byzantine emperor finally assumed sole power over the empire, 63 years after first being named co-emperor?",
       "options": [
-        "Lady Jane Grey",
-        "Margaret Tudor",
-        "Mary of Guise",
-        "Mary, Queen of Scots"
+        "Constantine VIII",
+        "Romanos II",
+        "John I Tzimiskes",
+        "Basil II"
       ],
-      "answerIndex": 3,
-      "explanation": "Mary Stuart became Queen of Scots in December 1542 when she was barely an infant, ruling until her abdication in 1567.",
-      "context": "On this day in 1542: Princess Mary Stuart becomes Queen of Scots at the age of one week on the death of her father, King James V.\nMary, Queen of Scots (Queen of Scotland from 1542 to 1567): Mary, Queen of Scots, also known as Mary Stuart or Mary I of Scotland, was Queen of Scotland from 14 December 1542 until her forced abdication on 24 July 1567.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mary%2C_Queen_of_Scots"
+      "answerIndex": 0,
+      "explanation": "Constantine VIII became sole ruler of the Byzantine Empire on 15 December 1025 after having held nominal co-emperor status since 962.",
+      "context": "On this day in 1025: Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.\nConstantine VIII (Byzantine emperor from 962 to 1028): Constantine VIII was de jure Byzantine emperor from 962 until his death. He was the younger son of Emperor Romanos II and Empress Theophano. He was nominal co-emperor from 962, successively with his father; his stepfather, Nikephoros II Phokas; his uncle, John I Tzimiskes; and his brother, Basil II.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_VIII"
     },
     {
-      "id": "2026-12-14-popular-4-q2",
+      "id": "2026-12-15-popular-2-q5",
       "category": "Film",
       "story": "Most read",
-      "question": "Which classic 1960s musical star was officially honoured as a Disney Legend in 1998?",
+      "question": "Which two brothers directed the 2026 superhero ensemble film Avengers: Doomsday?",
       "options": [
-        "Dick Van Dyke",
-        "David Tomlinson",
-        "Julie Andrews",
-        "Dean Jones"
+        "Matt and Ross Duffer",
+        "Joel and Ethan Coen",
+        "Anthony and Joe Russo",
+        "Peter and Bobby Farrelly"
       ],
-      "answerIndex": 0,
-      "explanation": "Dick Van Dyke, the recipient of multiple Emmy awards, a Tony, and a Grammy, was made a Disney Legend in 1998.",
-      "context": "Dick Van Dyke (American actor and comedian (born 1925)): Richard Wayne Van Dyke is an American actor, comedian, singer, dancer and writer. His work spans screen and stage, and his awards include six Emmy Awards, a Grammy Award, and a Tony Award. He was inducted into the Hollywood Walk of Fame in 1993, and then the Television Hall of Fame in 1995. He was recognized as a Disney Legend in 1998. He has been honored with the Screen Actors Guild Life Achievement Award in 2013, and the Kennedy Center Honors in 2020.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
+      "answerIndex": 2,
+      "explanation": "Avengers: Doomsday was directed by the filmmaking duo Anthony and Joe Russo for Marvel Studios.",
+      "context": "Avengers: Doomsday (Upcoming Marvel Studios film): Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-      "id": "2026-12-14-popular-31-q7",
+      "id": "2026-12-15-popular-10-q3",
       "category": "Music",
       "story": "Most read",
-      "question": "Which musical artist has earned the media moniker 'Prince of Pop' while regularly working with production heavyweights Timbaland and The Neptunes?",
-      "options": [
-        "Justin Timberlake",
-        "Justin Bieber",
-        "Bruno Mars",
-        "Robbie Williams"
-      ],
-      "answerIndex": 0,
-      "explanation": "Justin Timberlake was nicknamed the Prince of Pop for his vocal range, showmanship, and hit collaborations with The Neptunes and Timbaland.",
-      "context": "Justin Timberlake (American singer, songwriter, and actor (born 1981)): Justin Randall Timberlake is an American singer, songwriter, actor, and record producer. Dubbed the \"Prince of Pop\", he is known for his showmanship, tenor vocal range, versatility across the entertainment industry, and frequent collaborations with hip-hop producers such as The Neptunes and Timbaland.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Justin_Timberlake"
+      "question": "American singer-songwriter Catherine Grace Garner, known for her electropop tracks and sex-positive themes, performs under which stage name?",
+      "options": ["Charli xcx", "Sky Ferreira", "Slayyyter", "Grimes"],
+      "answerIndex": 2,
+      "explanation": "Catherine Grace Garner performs professionally as Slayyyter, having initially gained attention by sharing tracks on SoundCloud.",
+      "context": "Slayyyter (American singer-songwriter (born 1996)): Catherine Grace Garner, known professionally as Slayyyter, is an American singer-songwriter. Known for her brash, sex-positive lyrics and electropop production, she began her career by releasing songs on SoundCloud.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Slayyyter"
     },
     {
-      "id": "2026-12-14-popular-5-q1",
-      "category": "TV",
-      "story": "Most read",
-      "question": "Which television detective show's first season propelled Farrah Fawcett to worldwide fame?",
-      "options": [
-        "The Bionic Woman",
-        "Charlie's Angels",
-        "Police Woman",
-        "Wonder Woman"
-      ],
-      "answerIndex": 1,
-      "explanation": "Farrah Fawcett achieved international stardom during the mid-1970s for her leading role in the debut season of Charlie's Angels.",
-      "context": "Farrah Fawcett (American actress (1947–2009)): Mary Ferrah Leni Fawcett was an American actress. A four-time Primetime Emmy Award nominee and six-time Golden Globe Award nominee, Fawcett rose to international fame when she played a starring role in the first season of the television series Charlie's Angels.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Farrah_Fawcett"
-    },
-    {
-      "id": "2026-12-14-popular-16-q5",
+      "id": "2026-12-15-popular-14-q4",
       "category": "Sport",
       "story": "Most read",
-      "question": "In which iconic north London venue is the PDC World Darts Championship staged annually?",
+      "question": "Which Indian international cricketer holds the record for the most centuries scored in One Day Internationals?",
       "options": [
-        "Crystal Palace National Sports Centre",
-        "The O2 Arena",
-        "Wembley Arena",
-        "Alexandra Palace"
+        "Virat Kohli",
+        "Rohit Sharma",
+        "MS Dhoni",
+        "Sachin Tendulkar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Virat Kohli leads cricket history with the highest number of centuries in One Day Internationals, as well as holding the all-time run record in the IPL.",
+      "context": "Virat Kohli (Indian cricketer (born 1988)): Virat Kohli is an Indian international cricketer and former all-format captain of the Indian national team. He is a right-handed batter and an occasional right-arm medium-pace bowler. Considered one of the greatest batters in cricket, he has been acclaimed for his batting skills and records. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 87 tons across all formats. He is also the leading run-scorer in the Indian Premier League.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Virat_Kohli"
+    },
+    {
+      "id": "2026-12-15-popular-30-q6",
+      "category": "Science",
+      "story": "Most read",
+      "question": "What is the name of the shadow library search platform founded in 2022 that aggregates files from repositories such as Sci-Hub and Z-Library?",
+      "options": [
+        "Internet Archive",
+        "Library Genesis",
+        "Project Gutenberg",
+        "Anna's Archive"
       ],
       "answerIndex": 3,
-      "explanation": "The PDC World Darts Championship is hosted at Alexandra Palace, having been staged there for its 20th tournament.",
-      "context": "2027 PDC World Darts Championship (Darts tournament): The 2027 PDC World Darts Championship is an ongoing professional darts tournament that is taking place from 11 December 2026 to 3 January 2027 at Alexandra Palace in London, England. The 34th World Darts Championship organised by the Professional Darts Corporation (PDC), it is the 20th to be staged at Alexandra Palace, where it is being held in the venue's Great Hall for the first time ever. The tournament's total prize fund is £5,000,000, of which the winner will receive £1,000,000.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+      "explanation": "Launched in 2022 by the pseudonymous Anna, Anna's Archive functions as an indexing search engine for materials on Z-Library, Sci-Hub, and Library Genesis.",
+      "context": "Anna's Archive (Shadow library search engine): Anna's Archive is a search engine for shadow libraries launched in 2022 by the pseudonymous Anna. It indexes records from Z-Library, Sci-Hub, and Library Genesis, and links users to third-party sources. The site has faced legal action and blocking measures over alleged copyright infringement.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anna's_Archive"
     }
   ]
 }
