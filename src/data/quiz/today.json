@@ -1,109 +1,93 @@
 {
   "version": 1,
-  "date": "2026-12-15",
-  "newsDate": "2026-12-14",
-  "generatedAt": "2026-12-15T01:34:25.680Z",
+  "date": "2026-12-16",
+  "newsDate": "2026-12-15",
+  "generatedAt": "2026-12-16T00:21:01.010Z",
   "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
-    "revisionIds": [1391554230, 1391520825],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
+    "revisionIds": [1391774260, 1391735591],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-13-9-q5",
-      "category": "Sports",
-      "story": "2026 BWF World Tour Finals",
-      "question": "Danish badminton player Anders Antonsen secured the men's singles title at which major tournament held in Hangzhou, China?",
-      "options": [
-        "BWF World Championships",
-        "All England Open Badminton Championships",
-        "Thomas Cup",
-        "BWF World Tour Finals"
-      ],
-      "answerIndex": 3,
-      "explanation": "Anders Antonsen claimed his second career BWF World Tour Finals trophy by beating Alwi Farhan.",
-      "context": "2026 BWF World Tour Finals: In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou, China, defeating Indonesian player Alwi Farhan and Chinese player Chen Yufei.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
-      "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles"
-      }
-    },
-    {
-      "id": "2026-12-14-2-q1",
-      "category": "Business and economy",
+      "id": "2026-12-14-1-q1",
+      "category": "Arts and culture",
       "story": "",
-      "question": "Which visual theme has been chosen by the European Central Bank to feature on the upcoming series of euro banknotes?",
-      "options": [
-        "Castles and monuments",
-        "Bridges and arches",
-        "Mountains and forests",
-        "Rivers and birds"
-      ],
+      "question": "Which term was chosen by the dictionary publisher Merriam-Webster as its Word of the Year for 2026?",
+      "options": ["Surreal", "Agency", "Gaslighting", "Authentic"],
+      "answerIndex": 1,
+      "explanation": "Merriam-Webster selected \"agency\" as their defining word of the year for 2026.",
+      "context": "Merriam-Webster declares the word \"agency\" their word of the year for 2026.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "readMore": {
+        "publisher": "AP",
+        "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
+      }
+    },
+    {
+      "id": "2026-12-14-8-q5",
+      "category": "International relations",
+      "story": "Israel–Morocco relations",
+      "question": "Six years after formal ties were established, King Mohammed VI named his country's first ambassador to Israel. Which nation does the king rule?",
+      "options": ["Bahrain", "Egypt", "Jordan", "Morocco"],
       "answerIndex": 3,
-      "explanation": "Design proposal H, revolving around the concept of 'Rivers and birds: resilience in diversity', was selected for future euro notes.",
-      "context": "The European Central Bank announced that design proposal H, based on the theme Rivers and birds: resilience in diversity, has been selected for the next series of euro banknotes.",
+      "explanation": "Moroccan monarch King Mohammed VI named career diplomat Zineb Bentahila as the nation's inaugural ambassador to Israel.",
+      "context": "Israel–Morocco relations: King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six years after bilateral relations normalized.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "topicUrl": "https://en.wikipedia.org/wiki/Israel%E2%80%93Morocco_relations",
       "readMore": {
-        "publisher": "Euronews",
-        "url": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/"
       }
     },
     {
-      "id": "2026-12-14-4-q2",
+      "id": "2026-12-14-9-q9",
+      "category": "Law and crime",
+      "story": "Luffy robberies",
+      "question": "A ringleader operating from an overseas detention centre in the Philippines received a death sentence from a district court in which country?",
+      "options": ["South Korea", "Malaysia", "Japan", "Singapore"],
+      "answerIndex": 2,
+      "explanation": "The Tokyo District Court handed down a death sentence to the leader behind the widely reported \"Luffy\" robbery ring.",
+      "context": "Luffy robberies: The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an immigration facility in the Philippines. The ruling is reportedly the first time the death penalty has been given for a robbery with a single fatality.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "topicUrl": "https://en.wikipedia.org/wiki/Luffy_robberies",
+      "readMore": {
+        "publisher": "BBC News",
+        "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro"
+      }
+    },
+    {
+      "id": "2026-12-14-7-q6",
       "category": "Health and environment",
-      "story": "2026–2027 El Niño event",
-      "question": "Which South American nation announced a 90-day health emergency due to a surge in dengue fever cases linked to El Niño?",
-      "options": ["Peru", "Bolivia", "Ecuador", "Chile"],
-      "answerIndex": 0,
-      "explanation": "Peru's health ministry introduced the nationwide emergency measure after recording tens of thousands of dengue infections.",
-      "context": "2026–2027 El Niño event: The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated with El Niño, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
+      "story": "",
+      "question": "Authorities in the Philippines reported a record mass die-off along the coast of Romblon involving at least 85 of which marine creatures?",
+      "options": ["Dolphins", "Manta rays", "Sea turtles", "Manatees"],
+      "answerIndex": 2,
+      "explanation": "Romblon provincial officials registered the country's worst mass mortality event for sea turtles after dozens were found washed up dead.",
+      "context": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's coastline between November 27 and December 13, marking the country's largest recorded mass mortality of sea turtles.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
       "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue"
+        "publisher": "AFP via France 24",
+        "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"
       }
     },
     {
-      "id": "2026-12-13-3-q7",
-      "category": "Disasters and accidents",
-      "story": "2026 Barič explosions",
-      "question": "Which country observed three days of national mourning following fatal explosions at the Prva Iskra munitions facility near Belgrade?",
-      "options": ["Serbia", "Croatia", "Bosnia and Herzegovina", "Montenegro"],
-      "answerIndex": 0,
-      "explanation": "Serbia held an official three-day mourning period to honour those who perished in the Barič industrial disaster.",
-      "context": "2026 Barič explosions: Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory in Barič, Belgrade.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
-      "readMore": {
-        "publisher": "AFP via Channels TV",
-        "url": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/"
-      }
-    },
-    {
-      "id": "2026-12-13-8-q8",
+      "id": "2026-12-14-10-q8",
       "category": "Politics and elections",
       "story": "2026 Transnistrian presidential election",
-      "question": "In the unrecognized region of Transnistria, who was the sole rival candidate running against Vitali Neagu in the presidential ballot?",
-      "options": [
-        "Vadim Krasnoselsky",
-        "Alexander Martynov",
-        "Igor Smirnov",
-        "Vadim Kravchuk"
-      ],
-      "answerIndex": 3,
-      "explanation": "Member of parliament Vadim Kravchuk was the only other approved candidate alongside deputy prime minister Vitali Neagu.",
-      "context": "2026 Transnistrian presidential election: Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+      "question": "In preliminary election results, Vitali Neagu was elected president of which unrecognized breakaway territory in Eastern Europe?",
+      "options": ["Transnistria", "Gagauzia", "South Ossetia", "Abkhazia"],
+      "answerIndex": 0,
+      "explanation": "Deputy prime minister Vitali Neagu won the presidential ballot in Transnistria, a separatist region of Moldova.",
+      "context": "2026 Transnistrian presidential election: In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
       "topicUrl": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
       "readMore": {
         "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/"
+        "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
       }
     }
   ]
