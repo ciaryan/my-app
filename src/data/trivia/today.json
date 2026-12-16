@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T02:38:14.766Z",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T00:41:44.634Z",
+  "model": "gemini-3.8-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-15-selected-15-q12",
-      "category": "Royalty",
-      "story": "On this day",
-      "question": "On this day in 1025, which Byzantine emperor finally assumed sole power over the empire, 63 years after first being named co-emperor?",
-      "options": [
-        "Constantine VIII",
-        "Romanos II",
-        "John I Tzimiskes",
-        "Basil II"
-      ],
-      "answerIndex": 0,
-      "explanation": "Constantine VIII became sole ruler of the Byzantine Empire on 15 December 1025 after having held nominal co-emperor status since 962.",
-      "context": "On this day in 1025: Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.\nConstantine VIII (Byzantine emperor from 962 to 1028): Constantine VIII was de jure Byzantine emperor from 962 until his death. He was the younger son of Emperor Romanos II and Empress Theophano. He was nominal co-emperor from 962, successively with his father; his stepfather, Nikephoros II Phokas; his uncle, John I Tzimiskes; and his brother, Basil II.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Constantine_VIII"
-    },
-    {
-      "id": "2026-12-15-popular-2-q5",
-      "category": "Film",
-      "story": "Most read",
-      "question": "Which two brothers directed the 2026 superhero ensemble film Avengers: Doomsday?",
-      "options": [
-        "Matt and Ross Duffer",
-        "Joel and Ethan Coen",
-        "Anthony and Joe Russo",
-        "Peter and Bobby Farrelly"
-      ],
-      "answerIndex": 2,
-      "explanation": "Avengers: Doomsday was directed by the filmmaking duo Anthony and Joe Russo for Marvel Studios.",
-      "context": "Avengers: Doomsday (Upcoming Marvel Studios film): Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-      "id": "2026-12-15-popular-10-q3",
-      "category": "Music",
-      "story": "Most read",
-      "question": "American singer-songwriter Catherine Grace Garner, known for her electropop tracks and sex-positive themes, performs under which stage name?",
-      "options": ["Charli xcx", "Sky Ferreira", "Slayyyter", "Grimes"],
-      "answerIndex": 2,
-      "explanation": "Catherine Grace Garner performs professionally as Slayyyter, having initially gained attention by sharing tracks on SoundCloud.",
-      "context": "Slayyyter (American singer-songwriter (born 1996)): Catherine Grace Garner, known professionally as Slayyyter, is an American singer-songwriter. Known for her brash, sex-positive lyrics and electropop production, she began her career by releasing songs on SoundCloud.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Slayyyter"
-    },
-    {
-      "id": "2026-12-15-popular-14-q4",
+      "id": "2026-12-16-birth-193-q12",
       "category": "Sport",
-      "story": "Most read",
-      "question": "Which Indian international cricketer holds the record for the most centuries scored in One Day Internationals?",
+      "story": "On this day",
+      "question": "Born on this day in 1882, which English cricketer, affectionately nicknamed \"The Master\", played 61 Test matches and represented Surrey for nearly three decades?",
       "options": [
-        "Virat Kohli",
-        "Rohit Sharma",
-        "MS Dhoni",
-        "Sachin Tendulkar"
-      ],
-      "answerIndex": 0,
-      "explanation": "Virat Kohli leads cricket history with the highest number of centuries in One Day Internationals, as well as holding the all-time run record in the IPL.",
-      "context": "Virat Kohli (Indian cricketer (born 1988)): Virat Kohli is an Indian international cricketer and former all-format captain of the Indian national team. He is a right-handed batter and an occasional right-arm medium-pace bowler. Considered one of the greatest batters in cricket, he has been acclaimed for his batting skills and records. Kohli has the most centuries in ODIs and the second-most centuries in international cricket with 87 tons across all formats. He is also the leading run-scorer in the Indian Premier League.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Virat_Kohli"
-    },
-    {
-      "id": "2026-12-15-popular-30-q6",
-      "category": "Science",
-      "story": "Most read",
-      "question": "What is the name of the shadow library search platform founded in 2022 that aggregates files from repositories such as Sci-Hub and Z-Library?",
-      "options": [
-        "Internet Archive",
-        "Library Genesis",
-        "Project Gutenberg",
-        "Anna's Archive"
+        "Wally Hammond",
+        "Herbert Sutcliffe",
+        "W. G. Grace",
+        "Jack Hobbs"
       ],
       "answerIndex": 3,
-      "explanation": "Launched in 2022 by the pseudonymous Anna, Anna's Archive functions as an indexing search engine for materials on Z-Library, Sci-Hub, and Library Genesis.",
-      "context": "Anna's Archive (Shadow library search engine): Anna's Archive is a search engine for shadow libraries launched in 2022 by the pseudonymous Anna. It indexes records from Z-Library, Sci-Hub, and Library Genesis, and links users to third-party sources. The site has faced legal action and blocking measures over alleged copyright infringement.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Anna's_Archive"
+      "explanation": "Sir Jack Hobbs, celebrated as one of cricket's supreme batsmen, was born on 16 December 1882.",
+      "context": "On this day in 1882: Jack Hobbs, English cricketer and journalist (died 1963)\nJack Hobbs (English cricketer (1882–1963)): Sir John Berry Hobbs was an English professional cricketer who played for Surrey from 1905 to 1934 and for England in 61 Test matches between 1908 and 1930. Known as \"The Master\", he is widely regarded as one of the greatest batsmen in the history of cricket.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jack_Hobbs"
+    },
+    {
+      "id": "2026-12-16-popular-29-q8",
+      "category": "Film",
+      "story": "Most read",
+      "question": "Which American actress, acclaimed for her romantic comedies in the 1990s and 2000s, was ranked as Hollywood's highest-paid actress over 40 in 2013?",
+      "options": [
+        "Cameron Diaz",
+        "Sandra Bullock",
+        "Renée Zellweger",
+        "Julia Roberts"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cameron Diaz achieved massive box-office success and became the top-earning actress over 40 in 2013.",
+      "context": "Cameron Diaz (American actress (born 1972)): Cameron Michelle Diaz is an American actress. Prolific in both comedy and drama, her films have grossed over $3 billion at the U.S. box-office. Her output of romantic comedies in the late 1990s and early 2000s established her as a prominent sex symbol and one of Hollywood's most bankable stars, and in 2013, Diaz was named the highest-paid actress over 40. She has received various accolades, including nominations for a British Academy Film Award and four Golden Globe Awards.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cameron_Diaz"
+    },
+    {
+      "id": "2026-12-16-popular-4-q2",
+      "category": "Geography",
+      "story": "Most read",
+      "question": "Besides 19 sovereign states and the European Union, which regional body forms the final constituent member of the G20?",
+      "options": [
+        "Association of Southeast Asian Nations",
+        "African Union",
+        "Arab League",
+        "Organization of American States"
+      ],
+      "answerIndex": 1,
+      "explanation": "The G20 forum is composed of 19 independent countries alongside the European Union and the African Union.",
+      "context": "G20 (Intergovernmental forum): The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/G20"
+    },
+    {
+      "id": "2026-12-16-popular-9-q4",
+      "category": "Science",
+      "story": "Most read",
+      "question": "Artificial intelligence firm Anthropic, co-founded by Dario Amodei, is best known for developing which large language model series?",
+      "options": ["Claude", "Llama", "Gemini", "ChatGPT"],
+      "answerIndex": 0,
+      "explanation": "Dario Amodei serves as CEO of Anthropic, the tech firm responsible for the Claude family of AI models.",
+      "context": "Dario Amodei (American businessman (born 1983)): Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI. As of November 2026, the Bloomberg Billionaires Index estimates his net worth to be US$21.6 billion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+      "id": "2026-12-16-popular-13-q10",
+      "category": "History",
+      "story": "Most read",
+      "question": "Before entering politics and later becoming Prime Minister of Israel in 2026, Gadi Eisenkot served from 2015 to 2019 in which major military role?",
+      "options": [
+        "Chief of General Staff of the IDF",
+        "Chief of Naval Operations",
+        "Commander of the Air Force",
+        "National Security Advisor"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gadi Eisenkot was the 21st Chief of General Staff of the Israel Defense Forces prior to launching his political career.",
+      "context": "Gadi Eisenkot (Prime Minister of Israel since 2026): Gad \"Gadi\" Eisenkot, is an Israeli politician and former military officer who has served as the prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
     }
   ]
 }
