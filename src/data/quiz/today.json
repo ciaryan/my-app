@@ -1,93 +1,109 @@
 {
   "version": 1,
-  "date": "2026-12-16",
-  "newsDate": "2026-12-15",
-  "generatedAt": "2026-12-16T00:21:01.010Z",
+  "date": "2026-12-17",
+  "newsDate": "2026-12-16",
+  "generatedAt": "2026-12-17T05:57:14.782Z",
   "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
-    "revisionIds": [1391774260, 1391735591],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+    "revisionIds": [1391990280],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-14-1-q1",
-      "category": "Arts and culture",
-      "story": "",
-      "question": "Which term was chosen by the dictionary publisher Merriam-Webster as its Word of the Year for 2026?",
-      "options": ["Surreal", "Agency", "Gaslighting", "Authentic"],
-      "answerIndex": 1,
-      "explanation": "Merriam-Webster selected \"agency\" as their defining word of the year for 2026.",
-      "context": "Merriam-Webster declares the word \"agency\" their word of the year for 2026.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
-      }
-    },
-    {
-      "id": "2026-12-14-8-q5",
-      "category": "International relations",
-      "story": "Israel–Morocco relations",
-      "question": "Six years after formal ties were established, King Mohammed VI named his country's first ambassador to Israel. Which nation does the king rule?",
-      "options": ["Bahrain", "Egypt", "Jordan", "Morocco"],
+      "id": "2026-12-16-13-q8",
+      "category": "Sports",
+      "story": "2026 FIFA Intercontinental Cup",
+      "question": "Which football team did Paris Saint-Germain defeat 2–0 to claim their second straight FIFA Intercontinental Cup title?",
+      "options": ["Pachuca", "Auckland City", "Al Ahly", "Mamelodi Sundowns"],
       "answerIndex": 3,
-      "explanation": "Moroccan monarch King Mohammed VI named career diplomat Zineb Bentahila as the nation's inaugural ambassador to Israel.",
-      "context": "Israel–Morocco relations: King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six years after bilateral relations normalized.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
-      "topicUrl": "https://en.wikipedia.org/wiki/Israel%E2%80%93Morocco_relations",
+      "explanation": "PSG defeated the South African side Mamelodi Sundowns with a 2–0 victory in Qatar to retain the trophy.",
+      "context": "2026 FIFA Intercontinental Cup: In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup",
       "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/"
+        "publisher": "BBC",
+        "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
       }
     },
     {
-      "id": "2026-12-14-9-q9",
-      "category": "Law and crime",
-      "story": "Luffy robberies",
-      "question": "A ringleader operating from an overseas detention centre in the Philippines received a death sentence from a district court in which country?",
-      "options": ["South Korea", "Malaysia", "Japan", "Singapore"],
-      "answerIndex": 2,
-      "explanation": "The Tokyo District Court handed down a death sentence to the leader behind the widely reported \"Luffy\" robbery ring.",
-      "context": "Luffy robberies: The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an immigration facility in the Philippines. The ruling is reportedly the first time the death penalty has been given for a robbery with a single fatality.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
-      "topicUrl": "https://en.wikipedia.org/wiki/Luffy_robberies",
-      "readMore": {
-        "publisher": "BBC News",
-        "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro"
-      }
-    },
-    {
-      "id": "2026-12-14-7-q6",
-      "category": "Health and environment",
-      "story": "",
-      "question": "Authorities in the Philippines reported a record mass die-off along the coast of Romblon involving at least 85 of which marine creatures?",
-      "options": ["Dolphins", "Manta rays", "Sea turtles", "Manatees"],
-      "answerIndex": 2,
-      "explanation": "Romblon provincial officials registered the country's worst mass mortality event for sea turtles after dozens were found washed up dead.",
-      "context": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's coastline between November 27 and December 13, marking the country's largest recorded mass mortality of sea turtles.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "id": "2026-12-16-6-q1",
+      "category": "Business and economy",
+      "story": "India–European Union relations",
+      "question": "Which major trading bloc recently concluded and signed a comprehensive free trade deal with India after almost twenty years of talks?",
+      "options": [
+        "The European Union",
+        "ASEAN",
+        "The Gulf Cooperation Council",
+        "Mercosur"
+      ],
+      "answerIndex": 0,
+      "explanation": "India and the European Union signed a landmark free trade agreement in Brussels following close to twenty years of ongoing negotiations.",
+      "context": "India–European Union relations: India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+      "topicUrl": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_relations",
       "readMore": {
         "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores"
+        "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
       }
     },
     {
-      "id": "2026-12-14-10-q8",
-      "category": "Politics and elections",
-      "story": "2026 Transnistrian presidential election",
-      "question": "In preliminary election results, Vitali Neagu was elected president of which unrecognized breakaway territory in Eastern Europe?",
-      "options": ["Transnistria", "Gagauzia", "South Ossetia", "Abkhazia"],
-      "answerIndex": 0,
-      "explanation": "Deputy prime minister Vitali Neagu won the presidential ballot in Transnistria, a separatist region of Moldova.",
-      "context": "2026 Transnistrian presidential election: In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
+      "id": "2026-12-16-10-q4",
+      "category": "Health and environment",
+      "story": "",
+      "question": "Health officials in Kenya issued urgent warnings after an outbreak of anthrax was linked to eating the meat of which animal?",
+      "options": ["Buffalo", "Warthog", "Hippopotamus", "Crocodile"],
+      "answerIndex": 2,
+      "explanation": "Dozens of people required hospital treatment and several died after consuming contaminated hippopotamus meat in Kenya.",
+      "context": "Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming anthrax-contaminated hippopotamus meat, with approximately 1,456 people exposed to the disease.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
       "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/"
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat"
+      }
+    },
+    {
+      "id": "2026-12-16-1-q12",
+      "category": "Armed conflicts and attacks",
+      "story": "Middle Eastern crisis > 2026 Iran war > 2026 Strait of Hormuz crisis",
+      "question": "Which strategic maritime waterway saw four tankers damaged by naval mines according to statements from Iran's military?",
+      "options": [
+        "Bosphorus",
+        "Strait of Malacca",
+        "Strait of Hormuz",
+        "Suez Canal"
+      ],
+      "answerIndex": 2,
+      "explanation": "Iran's Revolutionary Guard naval forces reported that four tankers were hit by sea mines while navigating the Strait of Hormuz.",
+      "context": "Middle Eastern crisis > 2026 Iran war > 2026 Strait of Hormuz crisis: Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+      "readMore": {
+        "publisher": "Al Jazeera",
+        "url": "https://aje.news/5xvref?update=5252207"
+      }
+    },
+    {
+      "id": "2026-12-16-7-q2",
+      "category": "Business and economy",
+      "story": "Television licensing in the United Kingdom",
+      "question": "What is the new name announced by the UK government for the levy planned to replace the traditional television licence fee from 2028?",
+      "options": [
+        "National Media Licence",
+        "Public Broadcasting Charge",
+        "Universal Content Duty",
+        "British Media Contribution"
+      ],
+      "answerIndex": 0,
+      "explanation": "Culture Secretary Lisa Nandy confirmed the current system will make way for a universal £150 charge known as the National Media Licence.",
+      "context": "Television licensing in the United Kingdom: The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+      "topicUrl": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+      "readMore": {
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
       }
     }
   ]
