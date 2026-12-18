@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T06:30:12.427Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:57:34.540Z",
+  "model": "gemini-3.6-flash, gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-17-event-57-q11",
-      "category": "Royalty",
+      "id": "2026-12-18-event-28-q11",
+      "category": "Music",
       "story": "On this day",
-      "question": "On this day in 1538, which monarch was excommunicated from the Catholic Church by Pope Paul III?",
+      "question": "On this day in 1892, which famous ballet composed by Pyotr Ilyich Tchaikovsky premiered in Saint Petersburg?",
       "options": [
-        "Francis I of France",
-        "Henry VIII of England",
-        "James V of Scotland",
-        "Charles V, Holy Roman Emperor"
-      ],
-      "answerIndex": 1,
-      "explanation": "Pope Paul III issued a decree of excommunication against King Henry VIII of England on 17 December 1538.",
-      "context": "On this day in 1538: Pope Paul III excommunicates Henry VIII of England.\nPope Paul III (Head of the Catholic Church from 1534 to 1549): Pope Paul III was head of the Catholic Church and ruler of the Papal States from 13 October 1534 to his death, in November 1549.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Paul_III"
-    },
-    {
-      "id": "2026-12-17-popular-8-q4",
-      "category": "Film",
-      "story": "Most read",
-      "question": "Between 2013 and 2015, which actor held the title of the world's highest-paid film actor annually?",
-      "options": [
-        "Sylvester Stallone",
-        "Shah Rukh Khan",
-        "Robert Downey Jr.",
-        "Abhishek Bachchan"
-      ],
-      "answerIndex": 2,
-      "explanation": "Robert Downey Jr. topped the list of highest-paid actors globally for three consecutive years from 2013 to 2015.",
-      "context": "Robert Downey Jr. (American actor (born 1965)): Robert John Downey Jr. is an American actor, producer and singer. His films as a leading actor have grossed over $14.3 billion worldwide, making him one of the highest-grossing actors of all time. Downey was the highest-paid actor in the world annually from 2013 to 2015. Known for his versatility across roles, he is the recipient of various accolades, including an Academy Award, a Daytime Emmy Award, three Golden Globe Awards, and two British Academy Film Awards.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Downey_Jr."
-    },
-    {
-      "id": "2026-12-17-popular-2-q1",
-      "category": "Science",
-      "story": "Most read",
-      "question": "Which female Sumatran orangutan, originally from Indonesia, became a celebrated tourism icon at the Singapore Zoo after being rescued in 1971?",
-      "options": ["Koko", "Ah Meng", "Chantek", "Jenny"],
-      "answerIndex": 1,
-      "explanation": "Ah Meng was a Sumatran orangutan who was brought to the Singapore Zoo in 1971 after being confiscated from illegal domestic captivity, subsequently becoming an iconic figure for local tourism.",
-      "context": "Ah Meng (Specific female Sumatran orangutan): Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore. Ah Meng was originally from Indonesia and was kept illegally in Singapore as a domestic pet before being recovered by a veterinarian in 1971. She was then eleven years old and was given a home at the Singapore Zoo.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ah_Meng"
-    },
-    {
-      "id": "2026-12-17-popular-21-q7",
-      "category": "Literature",
-      "story": "Most read",
-      "question": "Which philanthropist and novelist was married to Amazon co-founder Jeff Bezos between 1993 and 2019?",
-      "options": [
-        "MacKenzie Scott",
-        "Mamta Anand",
-        "Tanya Lapointe",
-        "Gauri Khan"
+        "The Nutcracker",
+        "The Sleeping Beauty",
+        "Giselle",
+        "Swan Lake"
       ],
       "answerIndex": 0,
-      "explanation": "MacKenzie Scott was an early contributor to Amazon and was married to Jeff Bezos for 26 years before their divorce in 2019.",
-      "context": "MacKenzie Scott (American philanthropist and novelist (born 1970)): MacKenzie Scott is an American novelist, philanthropist, and early contributor to Amazon. She was married to Jeff Bezos, the co-founder of Amazon, from 1993 to 2019.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/MacKenzie_Scott"
+      "explanation": "Tchaikovsky's classic two-act ballet The Nutcracker made its debut in Saint Petersburg on 18 December 1892.",
+      "context": "On this day in 1892: The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia.\nThe Nutcracker (1892 ballet by Pyotr Ilyich Tchaikovsky): The Nutcracker, Op. 71, is an 1892 two-act classical ballet by Pyotr Ilyich Tchaikovsky, set on Christmas Eve at the foot of a Christmas tree in a child's imagination featuring a Nutcracker doll.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Nutcracker"
     },
     {
-      "id": "2026-12-17-popular-24-q8",
-      "category": "Sport",
+      "id": "2026-12-18-popular-2-q1",
+      "category": "Film",
       "story": "Most read",
-      "question": "Who captained the India national cricket team to victory at the 2024 T20 World Cup?",
+      "question": "Which company co-produced the Marvel Cinematic Universe film Avengers: Secret Wars alongside Marvel Studios?",
+      "options": ["Bad Robot", "Amblin Entertainment", "Lucasfilm", "AGBO"],
+      "answerIndex": 3,
+      "explanation": "Avengers: Secret Wars was created as a joint production between Marvel Studios and AGBO.",
+      "context": "Avengers: Secret Wars (Upcoming Marvel Studios film): Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+    },
+    {
+      "id": "2026-12-18-popular-8-q4",
+      "category": "History",
+      "story": "Most read",
+      "question": "Which historic US counterintelligence operation from World War II is cited as an early example of 'harvest now, decrypt later' surveillance?",
       "options": [
-        "Quinton de Kock",
-        "Virat Kohli",
-        "Rohit Sharma",
-        "Syed Mushtaq Ali"
+        "Manhattan Project",
+        "Project Blue Book",
+        "Venona project",
+        "Operation Overlord"
       ],
       "answerIndex": 2,
-      "explanation": "Rohit Sharma served as India's winning captain during the 2024 T20 World Cup as well as the 2025 ICC Champions Trophy.",
-      "context": "Rohit Sharma (Indian cricketer (born 1987)): Rohit Gurunath Sharma is an Indian international cricketer and the former captain of the India national cricket team in all formats of the game. He is a right-handed top-order batter. He represents Mumbai in domestic cricket and is the captain of the Mumbai Indians in the Indian Premier League. Sharma was a member of the teams that won the 2007 T20 World Cup, the 2013 ICC Champions Trophy and was the winning captain of the 2024 T20 World Cup and the 2025 ICC Champions Trophy.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+      "explanation": "The Venona project gathered encrypted Soviet radio signals beginning in 1943, though decryption attempts did not start until 1946.",
+      "context": "Harvest now, decrypt later (Surveillance strategy): In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption technology that would render it readable in the future. A cited historical precedent for HNDL is the Venona project, a U.S. counterintelligence program initiated during World War II that collected encrypted Soviet messages beginning in 1943 but only saw decryption begin in 1946.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+    },
+    {
+      "id": "2026-12-18-popular-17-q7",
+      "category": "Sport",
+      "story": "Most read",
+      "question": "Which university's football team did politician Tommy Tuberville coach from 1999 to 2008?",
+      "options": [
+        "Louisiana State University",
+        "University of Alabama",
+        "Auburn University",
+        "University of Florida"
+      ],
+      "answerIndex": 2,
+      "explanation": "Before his political career as a US senator, Tommy Tuberville served as the head football coach at Auburn University.",
+      "context": "Tommy Tuberville (American politician and football coach (born 1954)): Thomas Hawley Tuberville is an American politician, businessman, and retired college football coach and sports broadcaster who is the governor-elect of Alabama. Since 2021, he has served as the senior United States senator from Alabama. Tuberville is a member of the Republican Party. Before entering politics, Tuberville was the head football coach at Auburn University from 1999 to 2008.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tommy_Tuberville"
+    },
+    {
+      "id": "2026-12-18-popular-10-q5",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Where was the 51st season of the reality television series Survivor filmed?",
+      "options": [
+        "Cook Islands",
+        "Mamanuca Islands",
+        "Galápagos Islands",
+        "Bora Bora"
+      ],
+      "answerIndex": 1,
+      "explanation": "Survivor 51 was filmed in Fiji's Mamanuca Islands, marking the 19th consecutive season hosted at that location.",
+      "context": "Survivor 51 (Season of television series): Survivor 51 is the 51st season of the American competitive reality television series Survivor. It premiered on September 23, 2026 on CBS in the United States. It was the 19th consecutive season to be filmed in the Mamanuca Islands in Fiji.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Survivor_51"
     }
   ]
 }
