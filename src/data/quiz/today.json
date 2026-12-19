@@ -1,63 +1,31 @@
 {
   "version": 1,
-  "date": "2026-12-18",
-  "newsDate": "2026-12-17",
-  "generatedAt": "2026-12-18T08:21:14.899Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-19",
+  "newsDate": "2026-12-18",
+  "generatedAt": "2026-12-19T05:19:51.991Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
-    "revisionIds": [1392207836, 1392208107],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+    "revisionIds": [1392304275, 1392337036],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-17-7-q2",
-      "category": "Business and economy",
-      "story": "Merger of Korean Air and Asiana Airlines",
-      "question": "Which South Korean airline ceased independent operations after completing its final flight and merging with Korean Air?",
-      "options": ["T'way Air", "Asiana Airlines", "Air Busan", "Jeju Air"],
-      "answerIndex": 1,
-      "explanation": "Asiana Airlines completed its final journey before fully integrating into Korean Air.",
-      "context": "Merger of Korean Air and Asiana Airlines: South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
-      "topicUrl": "https://en.wikipedia.org/wiki/Merger_of_Korean_Air_and_Asiana_Airlines",
-      "readMore": {
-        "publisher": "NHK",
-        "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
-      }
-    },
-    {
-      "id": "2026-12-17-13-q5",
-      "category": "Law and crime",
-      "story": "Iran–United Kingdom relations",
-      "question": "Two men were convicted at Woolwich Crown Court in London for spying on journalists on behalf of which country's intelligence forces?",
-      "options": ["Iran", "North Korea", "Russia", "China"],
-      "answerIndex": 0,
-      "explanation": "The pair were sentenced to prison terms after being found guilty of targeting Iran International staff for the Islamic Revolutionary Guard Corps.",
-      "context": "Iran–United Kingdom relations: The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
-      "topicUrl": "https://en.wikipedia.org/wiki/Iran%E2%80%93United_Kingdom_relations",
-      "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
-      }
-    },
-    {
-      "id": "2026-12-17-16-q8",
+      "id": "2026-12-17-18-q1",
       "category": "Politics and elections",
       "story": "Electoral reform in the United Kingdom > Proposed replacement of the House of Lords",
-      "question": "British Prime Minister Andy Burnham announced plans to replace the House of Lords with which type of institution?",
+      "question": "Which UK institution has Prime Minister Andy Burnham proposed abolishing and replacing with an elected senate?",
       "options": [
-        "A citizens' assembly",
-        "A unicameral committee",
-        "An elected senate",
-        "A council of regional mayors"
+        "Privy Council",
+        "House of Lords",
+        "Bank of England Court of Directors",
+        "Supreme Court"
       ],
-      "answerIndex": 2,
-      "explanation": "Burnham put forward a proposal to scrap the historic upper chamber in favour of a democratically chosen senate.",
-      "context": "Electoral reform in the United Kingdom > Proposed replacement of the House of Lords: British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+      "answerIndex": 1,
+      "explanation": "Andy Burnham announced plans to dismantle the seven-century-old unelected House of Lords in favour of a fully elected upper chamber.",
+      "context": "Electoral reform in the United Kingdom > Proposed replacement of the House of Lords: British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
       "topicUrl": "https://en.wikipedia.org/wiki/Proposed_replacement_of_the_House_of_Lords",
       "readMore": {
@@ -66,39 +34,66 @@
       }
     },
     {
-      "id": "2026-12-17-2-q12",
-      "category": "Armed conflicts and attacks",
-      "story": "Middle Eastern crisis > Yemeni civil war > 2026 Yemen offensives",
-      "question": "Residents in the Yemeni city of Taiz staged demonstrations demanding government action against a siege enforced by which group?",
-      "options": [
-        "Houthis",
-        "Southern Transitional Council",
-        "Islamic State",
-        "Al-Qaeda"
-      ],
-      "answerIndex": 0,
-      "explanation": "Locals took to the streets to protest the ongoing blockade maintained by Houthi forces.",
-      "context": "Middle Eastern crisis > Yemeni civil war > 2026 Yemen offensives: Protests are held by residents in Taiz, Yemen, against the government's failure to break the siege of the city by the Houthis.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Yemen_offensives",
+      "id": "2026-12-18-5-q5",
+      "category": "Law and crime",
+      "story": "Killing of Brian Thompson",
+      "question": "Luigi Mangione was sentenced to over 35 years in federal prison for the murder of Brian Thompson, who served as chief executive of which company?",
+      "options": ["CVS Health", "Anthem", "UnitedHealthcare", "Cigna"],
+      "answerIndex": 2,
+      "explanation": "Mangione received a prison sentence of more than 35 years for stalking and killing the CEO of healthcare giant UnitedHealthcare.",
+      "context": "Killing of Brian Thompson: Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+      "topicUrl": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson",
       "readMore": {
-        "publisher": "The National",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
       }
     },
     {
-      "id": "2026-12-17-8-q3",
+      "id": "2026-12-17-14-q10",
+      "category": "International relations",
+      "story": "Cuba–United States relations > 2026 United States fuel blockade on Cuba",
+      "question": "Diplomats from which country reportedly asked the United States for assistance to flee amid blackouts and an ongoing fuel blockade?",
+      "options": ["Venezuela", "Cuba", "Nicaragua", "Haiti"],
+      "answerIndex": 1,
+      "explanation": "American officials revealed that leaders in Cuba reached out seeking help to leave their country as fuel shortages and blackouts worsen.",
+      "context": "Cuba–United States relations > 2026 United States fuel blockade on Cuba: A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba",
+      "readMore": {
+        "publisher": "AFP via France 24",
+        "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
+      }
+    },
+    {
+      "id": "2026-12-18-2-q11",
+      "category": "Armed conflicts and attacks",
+      "story": "Middle Eastern crisis > 2026 Lebanon war",
+      "question": "The United Nations Security Council agreed on a schedule to gradually withdraw peacekeepers from which nation starting in 2027?",
+      "options": ["South Sudan", "Lebanon", "Syria", "Cyprus"],
+      "answerIndex": 1,
+      "explanation": "UN peacekeepers serving with UNIFIL in Lebanon are set to be phased out progressively throughout 2027 under an approved Council plan.",
+      "context": "Middle Eastern crisis > 2026 Lebanon war: The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Lebanon_war",
+      "readMore": {
+        "publisher": "AP",
+        "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
+      }
+    },
+    {
+      "id": "2026-12-17-9-q6",
       "category": "Business and economy",
       "story": "",
-      "question": "Which high-street variety store chain was saved from total collapse in a last-minute deal, protecting thousands of jobs across the UK and Ireland?",
-      "options": ["Wilko", "B&M", "Home Bargains", "Poundland"],
-      "answerIndex": 3,
-      "explanation": "Poundland was acquired by businessman Mohmed Salim Ismail Patel, saving roughly 10,500 jobs.",
-      "context": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs. The Gordon Brothers confirm that Poundland was bought from them by Blackburn-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
+      "question": "Which African nation suffered a massive nationwide blackout following the collapse of its national electricity grid?",
+      "options": ["South Africa", "Kenya", "Nigeria", "Ghana"],
+      "answerIndex": 2,
+      "explanation": "A complete failure of Nigeria's national power grid plunged the entire nation into a severe electricity outage.",
+      "context": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
       "readMore": {
-        "publisher": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+        "publisher": "AP",
+        "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
       }
     }
   ]
