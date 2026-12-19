@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T05:57:34.540Z",
-  "model": "gemini-3.6-flash, gemini-3.5-flash",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T05:47:12.389Z",
+  "model": "gemini-3.6-flash, gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-18-event-28-q11",
-      "category": "Music",
+      "id": "2026-12-19-selected-13-q1",
+      "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1892, which famous ballet composed by Pyotr Ilyich Tchaikovsky premiered in Saint Petersburg?",
-      "options": [
-        "The Nutcracker",
-        "The Sleeping Beauty",
-        "Giselle",
-        "Swan Lake"
-      ],
-      "answerIndex": 0,
-      "explanation": "Tchaikovsky's classic two-act ballet The Nutcracker made its debut in Saint Petersburg on 18 December 1892.",
-      "context": "On this day in 1892: The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia.\nThe Nutcracker (1892 ballet by Pyotr Ilyich Tchaikovsky): The Nutcracker, Op. 71, is an 1892 two-act classical ballet by Pyotr Ilyich Tchaikovsky, set on Christmas Eve at the foot of a Christmas tree in a child's imagination featuring a Nutcracker doll.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Nutcracker"
+      "question": "On this day in 1154, which monarch was crowned King of England at Westminster Abbey?",
+      "options": ["Richard I", "Stephen", "Henry II", "John"],
+      "answerIndex": 2,
+      "explanation": "Henry II was crowned King of England on 19 December 1154, initiating a reign that established control over England and extensive lands across France.",
+      "context": "On this day in 1154: Henry II (depicted) was crowned king of England in Westminster Abbey, London.\nHenry II of England (King of England from 1154 to 1189): Henry II was King of England from 1154 until his death in 1189. During his reign, he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called the Angevin Empire, and also held power over Scotland for a time and the Duchy of Brittany.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_II_of_England"
     },
     {
-      "id": "2026-12-18-popular-2-q1",
+      "id": "2026-12-19-popular-32-q11",
       "category": "Film",
       "story": "Most read",
-      "question": "Which company co-produced the Marvel Cinematic Universe film Avengers: Secret Wars alongside Marvel Studios?",
-      "options": ["Bad Robot", "Amblin Entertainment", "Lucasfilm", "AGBO"],
-      "answerIndex": 3,
-      "explanation": "Avengers: Secret Wars was created as a joint production between Marvel Studios and AGBO.",
-      "context": "Avengers: Secret Wars (Upcoming Marvel Studios film): Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
-    },
-    {
-      "id": "2026-12-18-popular-8-q4",
-      "category": "History",
-      "story": "Most read",
-      "question": "Which historic US counterintelligence operation from World War II is cited as an early example of 'harvest now, decrypt later' surveillance?",
+      "question": "Which English actress received a Critics' Choice Award and an Academy Award nomination, and played Stella Kowalski in a 2014 stage production of A Streetcar Named Desire?",
       "options": [
-        "Manhattan Project",
-        "Project Blue Book",
-        "Venona project",
-        "Operation Overlord"
+        "Vanessa Kirby",
+        "Keira Knightley",
+        "Claire Foy",
+        "Carey Mulligan"
       ],
-      "answerIndex": 2,
-      "explanation": "The Venona project gathered encrypted Soviet radio signals beginning in 1943, though decryption attempts did not start until 1946.",
-      "context": "Harvest now, decrypt later (Surveillance strategy): In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption technology that would render it readable in the future. A cited historical precedent for HNDL is the Venona project, a U.S. counterintelligence program initiated during World War II that collected encrypted Soviet messages beginning in 1943 but only saw decryption begin in 1946.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+      "answerIndex": 0,
+      "explanation": "Vanessa Kirby is an acclaimed stage and screen actress who played Stella Kowalski in a 2014 production of A Streetcar Named Desire.",
+      "context": "Vanessa Kirby (British actress): Vanessa Nuala Kirby is a British actress. She began her career on stage, giving acclaimed performances in the plays All My Sons (2010), A Midsummer Night's Dream (2010), Women Beware Women (2011), Three Sisters (2012), and A Streetcar Named Desire (2014) as Stella Kowalski.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Vanessa_Kirby"
     },
     {
-      "id": "2026-12-18-popular-17-q7",
+      "id": "2026-12-19-popular-18-q7",
+      "category": "Music",
+      "story": "Most read",
+      "question": "Venezuelan musician Arca released which studio album in July 2026 following her Kick album series?",
+      "options": ["Xen", "KiCK i", "Mutant", "XXXXX"],
+      "answerIndex": 3,
+      "explanation": "Arca released her ninth studio album, titled XXXXX, through XL Recordings in July 2026.",
+      "context": "XXXXX (album) (2026 studio album by Arca): XXXXX is the ninth studio album by Venezuelan musician Arca. It was released on 31 July 2026 through XL Recordings, marking her first studio album since the Kick series concluded with 2021's Kick IIIII.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/XXXXX_(album)"
+    },
+    {
+      "id": "2026-12-19-popular-27-q9",
       "category": "Sport",
       "story": "Most read",
-      "question": "Which university's football team did politician Tommy Tuberville coach from 1999 to 2008?",
+      "question": "Which Spanish football manager led the Portugal national team after previously managing Belgium and Everton?",
       "options": [
-        "Louisiana State University",
-        "University of Alabama",
-        "Auburn University",
-        "University of Florida"
+        "Julen Lopetegui",
+        "Unai Emery",
+        "Roberto Martínez",
+        "Luis Enrique"
       ],
       "answerIndex": 2,
-      "explanation": "Before his political career as a US senator, Tommy Tuberville served as the head football coach at Auburn University.",
-      "context": "Tommy Tuberville (American politician and football coach (born 1954)): Thomas Hawley Tuberville is an American politician, businessman, and retired college football coach and sports broadcaster who is the governor-elect of Alabama. Since 2021, he has served as the senior United States senator from Alabama. Tuberville is a member of the Republican Party. Before entering politics, Tuberville was the head football coach at Auburn University from 1999 to 2008.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Tommy_Tuberville"
+      "explanation": "Roberto Martínez is a former professional player and Spanish manager who recently coached the Portugal national team.",
+      "context": "Roberto Martínez (Spanish football manager (born 1973)): Roberto Martínez Montoliu is a Spanish professional football manager and former player. He was most recently the manager of the Portugal national team.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Roberto_Mart%C3%ADnez"
     },
     {
-      "id": "2026-12-18-popular-10-q5",
-      "category": "TV",
+      "id": "2026-12-19-popular-26-q12",
+      "category": "Geography",
       "story": "Most read",
-      "question": "Where was the 51st season of the reality television series Survivor filmed?",
+      "question": "Which building in London serves as the meeting site for the upper house of the United Kingdom Parliament?",
       "options": [
-        "Cook Islands",
-        "Mamanuca Islands",
-        "Galápagos Islands",
-        "Bora Bora"
+        "Buckingham Palace",
+        "Somerset House",
+        "Marlborough House",
+        "Palace of Westminster"
       ],
-      "answerIndex": 1,
-      "explanation": "Survivor 51 was filmed in Fiji's Mamanuca Islands, marking the 19th consecutive season hosted at that location.",
-      "context": "Survivor 51 (Season of television series): Survivor 51 is the 51st season of the American competitive reality television series Survivor. It premiered on September 23, 2026 on CBS in the United States. It was the 19th consecutive season to be filmed in the Mamanuca Islands in Fiji.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Survivor_51"
+      "answerIndex": 3,
+      "explanation": "The House of Lords meets in the Palace of Westminster alongside the House of Commons.",
+      "context": "House of Lords (Upper house of the UK Parliament): The House of Lords is the upper house of the Parliament of the United Kingdom. Like the lower house, the House of Commons, it meets in the Palace of Westminster in London, England. Its origins lie in the early 11th century and the emergence of bicameralism in the 14th century.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/House_of_Lords"
     }
   ]
 }
