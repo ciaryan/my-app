@@ -1,99 +1,104 @@
 {
   "version": 1,
-  "date": "2026-12-19",
-  "newsDate": "2026-12-18",
-  "generatedAt": "2026-12-19T05:19:51.991Z",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-20",
+  "newsDate": "2026-12-19",
+  "generatedAt": "2026-12-20T05:09:13.189Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-    "revisionIds": [1392304275, 1392337036],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
+    "revisionIds": [1392478331, 1392482033],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-17-18-q1",
-      "category": "Politics and elections",
-      "story": "Electoral reform in the United Kingdom > Proposed replacement of the House of Lords",
-      "question": "Which UK institution has Prime Minister Andy Burnham proposed abolishing and replacing with an elected senate?",
+      "id": "2026-12-18-14-q1",
+      "category": "Sports",
+      "story": "MLS Cup 2026",
+      "question": "Which football club secured their first Major League Soccer title by defeating the New England Revolution 1–0 in the final?",
       "options": [
-        "Privy Council",
-        "House of Lords",
-        "Bank of England Court of Directors",
-        "Supreme Court"
+        "Seattle Sounders FC",
+        "Toronto FC",
+        "Vancouver Whitecaps FC",
+        "Portland Timbers"
       ],
-      "answerIndex": 1,
-      "explanation": "Andy Burnham announced plans to dismantle the seven-century-old unelected House of Lords in favour of a fully elected upper chamber.",
-      "context": "Electoral reform in the United Kingdom > Proposed replacement of the House of Lords: British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
-      "topicUrl": "https://en.wikipedia.org/wiki/Proposed_replacement_of_the_House_of_Lords",
+      "answerIndex": 2,
+      "explanation": "Vancouver Whitecaps FC claimed their inaugural MLS championship with a 1–0 victory at BC Place.",
+      "context": "MLS Cup 2026: In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+      "topicUrl": "https://en.wikipedia.org/wiki/MLS_Cup_2026",
       "readMore": {
-        "publisher": "BBC News",
-        "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
       }
     },
     {
-      "id": "2026-12-18-5-q5",
+      "id": "2026-12-18-9-q5",
       "category": "Law and crime",
-      "story": "Killing of Brian Thompson",
-      "question": "Luigi Mangione was sentenced to over 35 years in federal prison for the murder of Brian Thompson, who served as chief executive of which company?",
-      "options": ["CVS Health", "Anthem", "UnitedHealthcare", "Cigna"],
-      "answerIndex": 2,
-      "explanation": "Mangione received a prison sentence of more than 35 years for stalking and killing the CEO of healthcare giant UnitedHealthcare.",
-      "context": "Killing of Brian Thompson: Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+      "story": "2026 United States intervention in Venezuela",
+      "question": "A US soldier was convicted of wire fraud for using non-public military knowledge to bet on political events using which prediction market platform?",
+      "options": ["Betfair", "Kalshi", "PredictIt", "Polymarket"],
+      "answerIndex": 3,
+      "explanation": "Gannon Ken Van Dyke won over $400,000 betting on the removal of Nicolás Maduro via Polymarket using insider details.",
+      "context": "2026 United States intervention in Venezuela: A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket. Van Dyke was acquitted of charges of four other charges related to fraud.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-      "topicUrl": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela",
       "readMore": {
         "publisher": "Reuters",
-        "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+        "url": "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/"
       }
     },
     {
-      "id": "2026-12-17-14-q10",
-      "category": "International relations",
-      "story": "Cuba–United States relations > 2026 United States fuel blockade on Cuba",
-      "question": "Diplomats from which country reportedly asked the United States for assistance to flee amid blackouts and an ongoing fuel blockade?",
-      "options": ["Venezuela", "Cuba", "Nicaragua", "Haiti"],
-      "answerIndex": 1,
-      "explanation": "American officials revealed that leaders in Cuba reached out seeking help to leave their country as fuel shortages and blackouts worsen.",
-      "context": "Cuba–United States relations > 2026 United States fuel blockade on Cuba: A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba",
-      "readMore": {
-        "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
-      }
-    },
-    {
-      "id": "2026-12-18-2-q11",
+      "id": "2026-12-19-4-q9",
       "category": "Armed conflicts and attacks",
-      "story": "Middle Eastern crisis > 2026 Lebanon war",
-      "question": "The United Nations Security Council agreed on a schedule to gradually withdraw peacekeepers from which nation starting in 2027?",
-      "options": ["South Sudan", "Lebanon", "Syria", "Cyprus"],
-      "answerIndex": 1,
-      "explanation": "UN peacekeepers serving with UNIFIL in Lebanon are set to be phased out progressively throughout 2027 under an approved Council plan.",
-      "context": "Middle Eastern crisis > 2026 Lebanon war: The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Lebanon_war",
+      "story": "Middle Eastern crisis > Yemeni civil war > Houthi–Saudi conflict",
+      "question": "Naval forces from which country intercepted three vessels off Yemen after accusing them of smuggling weapons?",
+      "options": ["Egypt", "Oman", "United Arab Emirates", "Saudi Arabia"],
+      "answerIndex": 3,
+      "explanation": "Saudi Arabia took action against three ships in coastal waters surrounding Yemen to stop arms shipments to Houthi forces.",
+      "context": "Middle Eastern crisis > Yemeni civil war > Houthi–Saudi conflict: Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
+      "topicUrl": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
       }
     },
     {
-      "id": "2026-12-17-9-q6",
-      "category": "Business and economy",
+      "id": "2026-12-18-7-q3",
+      "category": "Health and environment",
       "story": "",
-      "question": "Which African nation suffered a massive nationwide blackout following the collapse of its national electricity grid?",
-      "options": ["South Africa", "Kenya", "Nigeria", "Ghana"],
-      "answerIndex": 2,
-      "explanation": "A complete failure of Nigeria's national power grid plunged the entire nation into a severe electricity outage.",
-      "context": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+      "question": "Health authorities in China recently identified the country's first cases in 11 years of which viral respiratory illness?",
+      "options": ["Zika", "Ebola", "SARS", "MERS"],
+      "answerIndex": 3,
+      "explanation": "China recorded its first Middle East Respiratory Syndrome infections in over a decade, including one fatal case.",
+      "context": "China reports its first cases of MERS in 11 years, including one death.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
+        "publisher": "CNA",
+        "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
+      }
+    },
+    {
+      "id": "2026-12-18-11-q6",
+      "category": "Law and crime",
+      "story": "Neo-Nazism in Ukraine",
+      "question": "The US Department of State officially classified which neo-Nazi group as a foreign terrorist organization?",
+      "options": [
+        "Maniac Murder Cult",
+        "Blood and Honour",
+        "Atomwaffen Division",
+        "The Base"
+      ],
+      "answerIndex": 0,
+      "explanation": "The violent far-right group Maniac Murder Cult was added to the US list of foreign terrorist organizations.",
+      "context": "Neo-Nazism in Ukraine: The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+      "topicUrl": "https://en.wikipedia.org/wiki/Neo-Nazism_in_Ukraine",
+      "readMore": {
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
       }
     }
   ]
