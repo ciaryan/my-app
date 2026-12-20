@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T05:47:12.389Z",
-  "model": "gemini-3.6-flash, gemini-3.8-flash",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:36:19.303Z",
+  "model": "gemini-3.8-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,74 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-19-selected-13-q1",
+      "id": "2026-12-20-event-5-q11",
       "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1154, which monarch was crowned King of England at Westminster Abbey?",
-      "options": ["Richard I", "Stephen", "Henry II", "John"],
-      "answerIndex": 2,
-      "explanation": "Henry II was crowned King of England on 19 December 1154, initiating a reign that established control over England and extensive lands across France.",
-      "context": "On this day in 1154: Henry II (depicted) was crowned king of England in Westminster Abbey, London.\nHenry II of England (King of England from 1154 to 1189): Henry II was King of England from 1154 until his death in 1189. During his reign, he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called the Angevin Empire, and also held power over Scotland for a time and the Duchy of Brittany.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Henry_II_of_England"
+      "question": "On this day in 2007, Queen Elizabeth II surpassed which monarch to become the oldest sovereign in the history of the United Kingdom?",
+      "options": [
+        "King Edward VII",
+        "King William IV",
+        "King George III",
+        "Queen Victoria"
+      ],
+      "answerIndex": 3,
+      "explanation": "On 20 December 2007, Elizabeth II became the UK's longest-lived monarch by overtaking Queen Victoria's age of 81 years and 243 days.",
+      "context": "On this day in 2007: Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days.\nElizabeth II (Queen of the United Kingdom from 1952 to 2022): Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022. She was queen regnant of 32 sovereign states during her lifetime and was the monarch of 15 realms at her death.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
     },
     {
-      "id": "2026-12-19-popular-32-q11",
+      "id": "2026-12-20-popular-17-q2",
       "category": "Film",
       "story": "Most read",
-      "question": "Which English actress received a Critics' Choice Award and an Academy Award nomination, and played Stella Kowalski in a 2014 stage production of A Streetcar Named Desire?",
-      "options": [
-        "Vanessa Kirby",
-        "Keira Knightley",
-        "Claire Foy",
-        "Carey Mulligan"
-      ],
-      "answerIndex": 0,
-      "explanation": "Vanessa Kirby is an acclaimed stage and screen actress who played Stella Kowalski in a 2014 production of A Streetcar Named Desire.",
-      "context": "Vanessa Kirby (British actress): Vanessa Nuala Kirby is a British actress. She began her career on stage, giving acclaimed performances in the plays All My Sons (2010), A Midsummer Night's Dream (2010), Women Beware Women (2011), Three Sisters (2012), and A Streetcar Named Desire (2014) as Stella Kowalski.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Vanessa_Kirby"
+      "question": "Which action hero was played by Sylvester Stallone across multiple films, beginning with First Blood in 1982?",
+      "options": ["Barney Ross", "Judge Dredd", "Ray Breslin", "John Rambo"],
+      "answerIndex": 3,
+      "explanation": "Sylvester Stallone achieved international fame playing boxing icon Rocky Balboa and troubled veteran John Rambo.",
+      "context": "Sylvester Stallone (American actor and filmmaker (born 1946)): Sylvester Gardenzio Stallone is an American actor and filmmaker. He is known for his memorable leading roles as Rocky Balboa in the Rocky franchise and as John Rambo in the Rambo franchise. Stallone has received several accolades, including a Golden Globe Award, a Critics' Choice Movie Award, and the Kennedy Center Honor, and has been nominated for three Academy Awards.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sylvester_Stallone"
     },
     {
-      "id": "2026-12-19-popular-18-q7",
+      "id": "2026-12-20-popular-5-q4",
       "category": "Music",
       "story": "Most read",
-      "question": "Venezuelan musician Arca released which studio album in July 2026 following her Kick album series?",
-      "options": ["Xen", "KiCK i", "Mutant", "XXXXX"],
+      "question": "Which Australian singer and actress has achieved nine number-one singles on her country's ARIA charts?",
+      "options": [
+        "Dannii Minogue",
+        "Kylie Minogue",
+        "Natalie Imbruglia",
+        "Delta Goodrem"
+      ],
       "answerIndex": 3,
-      "explanation": "Arca released her ninth studio album, titled XXXXX, through XL Recordings in July 2026.",
-      "context": "XXXXX (album) (2026 studio album by Arca): XXXXX is the ninth studio album by Venezuelan musician Arca. It was released on 31 July 2026 through XL Recordings, marking her first studio album since the Kick series concluded with 2021's Kick IIIII.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/XXXXX_(album)"
+      "explanation": "Delta Goodrem has scored nine number-one hits and 17 top-ten singles on the ARIA Singles Chart.",
+      "context": "Delta Goodrem (Australian singer-songwriter (born 1984)): Delta Lea Goodrem is an Australian singer, songwriter and actress. She has a total of nine number-one singles and 17 top-ten hits on the ARIA Singles Chart. She has sold over nine million albums globally and overall has won three World Music Awards, 12 ARIA Music Awards, an MTV Video Music Award and several other awards.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Delta_Goodrem"
     },
     {
-      "id": "2026-12-19-popular-27-q9",
+      "id": "2026-12-20-popular-31-q9",
+      "category": "Literature",
+      "story": "Most read",
+      "question": "Which classic Marvel comic book villain made his debut in The Fantastic Four #5?",
+      "options": ["Magneto", "Galactus", "Doctor Doom", "Green Goblin"],
+      "answerIndex": 2,
+      "explanation": "Stan Lee and Jack Kirby introduced the armored monarch Doctor Doom in the fifth issue of The Fantastic Four.",
+      "context": "Doctor Doom (Marvel Comics supervillain): Doctor Doom is a supervillain appearing in American comic books published by Marvel Comics. Created by writer-editor Stan Lee and artist Jack Kirby, the character first appeared in The Fantastic Four #5, with his full origin story following two years later in Fantastic Four Annual #2 (1964).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Doom"
+    },
+    {
+      "id": "2026-12-20-popular-4-q3",
       "category": "Sport",
       "story": "Most read",
-      "question": "Which Spanish football manager led the Portugal national team after previously managing Belgium and Everton?",
+      "question": "With which male partner did British skeleton racer Tabby Stoecker win gold in the mixed team competition at the 2026 Winter Olympics?",
       "options": [
-        "Julen Lopetegui",
-        "Unai Emery",
-        "Roberto Martínez",
-        "Luis Enrique"
-      ],
-      "answerIndex": 2,
-      "explanation": "Roberto Martínez is a former professional player and Spanish manager who recently coached the Portugal national team.",
-      "context": "Roberto Martínez (Spanish football manager (born 1973)): Roberto Martínez Montoliu is a Spanish professional football manager and former player. He was most recently the manager of the Portugal national team.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Roberto_Mart%C3%ADnez"
-    },
-    {
-      "id": "2026-12-19-popular-26-q12",
-      "category": "Geography",
-      "story": "Most read",
-      "question": "Which building in London serves as the meeting site for the upper house of the United Kingdom Parliament?",
-      "options": [
-        "Buckingham Palace",
-        "Somerset House",
-        "Marlborough House",
-        "Palace of Westminster"
+        "Brogan Crowley",
+        "Craig Thompson",
+        "Marcus Wyatt",
+        "Matt Weston"
       ],
       "answerIndex": 3,
-      "explanation": "The House of Lords meets in the Palace of Westminster alongside the House of Commons.",
-      "context": "House of Lords (Upper house of the UK Parliament): The House of Lords is the upper house of the Parliament of the United Kingdom. Like the lower house, the House of Commons, it meets in the Palace of Westminster in London, England. Its origins lie in the early 11th century and the emergence of bicameralism in the 14th century.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/House_of_Lords"
+      "explanation": "Tabby Stoecker teamed up with Matt Weston to capture the mixed team skeleton title at the Milano-Cortina Games.",
+      "context": "Tabby Stoecker (British skeleton racer (born 2000)): Tabitha Clare Stoecker is a British skeleton racer. Partnering with Matt Weston, she became an Olympic champion in the inaugural edition of the mixed team event at the 2026 Winter Olympics in Milano-Cortina. She is a two-time IBSF World Championships silver medallist in the same event.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tabby_Stoecker"
     }
   ]
 }
