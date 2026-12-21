@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:36:19.303Z",
-  "model": "gemini-3.8-flash, gemini-3.6-flash",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:09:59.959Z",
+  "model": "gemini-3.6-flash, gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,74 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-20-event-5-q11",
-      "category": "Royalty",
+      "id": "2026-12-21-selected-8-q12",
+      "category": "Science",
       "story": "On this day",
-      "question": "On this day in 2007, Queen Elizabeth II surpassed which monarch to become the oldest sovereign in the history of the United Kingdom?",
-      "options": [
-        "King Edward VII",
-        "King William IV",
-        "King George III",
-        "Queen Victoria"
-      ],
-      "answerIndex": 3,
-      "explanation": "On 20 December 2007, Elizabeth II became the UK's longest-lived monarch by overtaking Queen Victoria's age of 81 years and 243 days.",
-      "context": "On this day in 2007: Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days.\nElizabeth II (Queen of the United Kingdom from 1952 to 2022): Elizabeth II was Queen of the United Kingdom and other Commonwealth realms from 6 February 1952 until her death in 2022. She was queen regnant of 32 sovereign states during her lifetime and was the monarch of 15 realms at her death.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_II"
+      "question": "On this day in 1968, NASA launched which mission, sending the first humans to orbit the Moon?",
+      "options": ["Apollo 10", "Apollo 8", "Apollo 7", "Apollo 11"],
+      "answerIndex": 1,
+      "explanation": "Apollo 8 launched from Kennedy Space Center on 21 December 1968, carrying its crew to the Moon where they orbited ten times.",
+      "context": "On this day in 1968: Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.\nApollo 8 (First crewed space mission to orbit the Moon): Apollo 8 was the first crewed spacecraft to leave Earth's gravitational sphere of influence, and the first human spaceflight to reach the Moon. The crew orbited the Moon ten times without landing and then returned to Earth.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_8"
     },
     {
-      "id": "2026-12-20-popular-17-q2",
+      "id": "2026-12-21-popular-10-q9",
       "category": "Film",
       "story": "Most read",
-      "question": "Which action hero was played by Sylvester Stallone across multiple films, beginning with First Blood in 1982?",
-      "options": ["Barney Ross", "Judge Dredd", "Ray Breslin", "John Rambo"],
-      "answerIndex": 3,
-      "explanation": "Sylvester Stallone achieved international fame playing boxing icon Rocky Balboa and troubled veteran John Rambo.",
-      "context": "Sylvester Stallone (American actor and filmmaker (born 1946)): Sylvester Gardenzio Stallone is an American actor and filmmaker. He is known for his memorable leading roles as Rocky Balboa in the Rocky franchise and as John Rambo in the Rambo franchise. Stallone has received several accolades, including a Golden Globe Award, a Critics' Choice Movie Award, and the Kennedy Center Honor, and has been nominated for three Academy Awards.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Sylvester_Stallone"
+      "question": "Who directed the 2021 epic space opera film Dune, co-writing the script alongside Jon Spaihts and Eric Roth?",
+      "options": [
+        "Ridley Scott",
+        "Christopher Nolan",
+        "Denis Villeneuve",
+        "George Miller"
+      ],
+      "answerIndex": 2,
+      "explanation": "Denis Villeneuve co-wrote and directed the 2021 adaptation of Frank Herbert's famous sci-fi novel Dune.",
+      "context": "Dune (2021 film) (Film by Denis Villeneuve): Dune is a 2021 American epic space opera film co-produced and directed by Denis Villeneuve, who co-wrote the screenplay with Jon Spaihts and Eric Roth. It is the first of a two-part adaptation of the 1965 novel by Frank Herbert and the first installment in Villeneuve's Dune film trilogy.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dune_(2021_film)"
     },
     {
-      "id": "2026-12-20-popular-5-q4",
+      "id": "2026-12-21-popular-26-q10",
       "category": "Music",
       "story": "Most read",
-      "question": "Which Australian singer and actress has achieved nine number-one singles on her country's ARIA charts?",
+      "question": "Which singer, known for her five-octave vocal range and signature whistle register, was dubbed the 'Songbird Supreme'?",
       "options": [
-        "Dannii Minogue",
-        "Kylie Minogue",
-        "Natalie Imbruglia",
-        "Delta Goodrem"
+        "Celine Dion",
+        "Whitney Houston",
+        "Mariah Carey",
+        "Christina Aguilera"
       ],
-      "answerIndex": 3,
-      "explanation": "Delta Goodrem has scored nine number-one hits and 17 top-ten singles on the ARIA Singles Chart.",
-      "context": "Delta Goodrem (Australian singer-songwriter (born 1984)): Delta Lea Goodrem is an Australian singer, songwriter and actress. She has a total of nine number-one singles and 17 top-ten hits on the ARIA Singles Chart. She has sold over nine million albums globally and overall has won three World Music Awards, 12 ARIA Music Awards, an MTV Video Music Award and several other awards.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+      "answerIndex": 2,
+      "explanation": "Mariah Carey gained the nickname 'Songbird Supreme' due to her incredible vocal range, whistle register, and influential melismatic style.",
+      "context": "Mariah Carey (American singer-songwriter (born 1969)): Mariah Carey is an American singer-songwriter, record producer, and actress. Dubbed the \"Songbird Supreme\", Carey is known for her five-octave vocal range, melismatic singing style, signature use of the whistle register, and diva persona. An influential figure in popular culture, she was ranked as the fifth-greatest singer of all time by Rolling Stone in 2023.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mariah_Carey"
     },
     {
-      "id": "2026-12-20-popular-31-q9",
+      "id": "2026-12-21-popular-33-q7",
       "category": "Literature",
       "story": "Most read",
-      "question": "Which classic Marvel comic book villain made his debut in The Fantastic Four #5?",
-      "options": ["Magneto", "Galactus", "Doctor Doom", "Green Goblin"],
-      "answerIndex": 2,
-      "explanation": "Stan Lee and Jack Kirby introduced the armored monarch Doctor Doom in the fifth issue of The Fantastic Four.",
-      "context": "Doctor Doom (Marvel Comics supervillain): Doctor Doom is a supervillain appearing in American comic books published by Marvel Comics. Created by writer-editor Stan Lee and artist Jack Kirby, the character first appeared in The Fantastic Four #5, with his full origin story following two years later in Fantastic Four Annual #2 (1964).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Doctor_Doom"
+      "question": "Which author wrote the 1969 science-fiction novel Dune Messiah, continuing the story started in his 1965 original?",
+      "options": [
+        "Arthur C. Clarke",
+        "Frank Herbert",
+        "Robert A. Heinlein",
+        "Isaac Asimov"
+      ],
+      "answerIndex": 1,
+      "explanation": "Frank Herbert authored Dune Messiah, the second entry in his classic six-novel Dune series.",
+      "context": "Dune Messiah (1969 science fiction novel by Frank Herbert): Dune Messiah is a 1969 science fiction novel by American writer Frank Herbert, the second in his Dune series of six novels. A sequel to Dune (1965), it was originally serialized in Galaxy magazine in 1969, and then published by Putnam the same year.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dune_Messiah"
     },
     {
-      "id": "2026-12-20-popular-4-q3",
+      "id": "2026-12-21-popular-28-q6",
       "category": "Sport",
       "story": "Most read",
-      "question": "With which male partner did British skeleton racer Tabby Stoecker win gold in the mixed team competition at the 2026 Winter Olympics?",
+      "question": "Which dancer made history on the 2020 series of Strictly Come Dancing by competing as part of the UK show's first same-sex partnership alongside boxer Nicola Adams?",
       "options": [
-        "Brogan Crowley",
-        "Craig Thompson",
-        "Marcus Wyatt",
-        "Matt Weston"
+        "Oti Mabuse",
+        "Katya Jones",
+        "Janette Manrara",
+        "Karen Hauer"
       ],
-      "answerIndex": 3,
-      "explanation": "Tabby Stoecker teamed up with Matt Weston to capture the mixed team skeleton title at the Milano-Cortina Games.",
-      "context": "Tabby Stoecker (British skeleton racer (born 2000)): Tabitha Clare Stoecker is a British skeleton racer. Partnering with Matt Weston, she became an Olympic champion in the inaugural edition of the mixed team event at the 2026 Winter Olympics in Milano-Cortina. She is a two-time IBSF World Championships silver medallist in the same event.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Tabby_Stoecker"
+      "answerIndex": 1,
+      "explanation": "Katya Jones was paired with Olympic boxing champion Nicola Adams in 2020, making them the first same-sex dance team on the UK series.",
+      "context": "Katya Jones (Russian dancer (born 1989)): Katya Jones is a Russian dancer and choreographer. She is best known for being a professional dancer in the competition show Strictly Come Dancing, which she won in 2017 with her dance partner Joe McFadden. In the 2020 series, Jones was paired with the retired professional and Olympic champion boxer Nicola Adams, the first same-sex couple to compete in the UK competition's format.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Katya_Jones"
     }
   ]
 }
