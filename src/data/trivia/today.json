@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T06:09:59.959Z",
-  "model": "gemini-3.6-flash, gemini-3.5-flash",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:02:07.131Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-21-selected-8-q12",
+      "id": "2026-12-22-event-28-q12",
       "category": "Science",
       "story": "On this day",
-      "question": "On this day in 1968, NASA launched which mission, sending the first humans to orbit the Moon?",
-      "options": ["Apollo 10", "Apollo 8", "Apollo 7", "Apollo 11"],
-      "answerIndex": 1,
-      "explanation": "Apollo 8 launched from Kennedy Space Center on 21 December 1968, carrying its crew to the Moon where they orbited ten times.",
-      "context": "On this day in 1968: Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.\nApollo 8 (First crewed space mission to orbit the Moon): Apollo 8 was the first crewed spacecraft to leave Earth's gravitational sphere of influence, and the first human spaceflight to reach the Moon. The crew orbited the Moon ten times without landing and then returned to Earth.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_8"
+      "question": "On this day in 1964, which Mach 3+ strategic reconnaissance aircraft made its first test flight at Palmdale, California?",
+      "options": [
+        "Lockheed SR-71 Blackbird",
+        "Lockheed U-2",
+        "North American XB-70 Valkyrie",
+        "Convair B-58 Hustler"
+      ],
+      "answerIndex": 0,
+      "explanation": "On 22 December 1964, the high-altitude Mach 3+ reconnaissance plane known as the SR-71 Blackbird completed its maiden test flight.",
+      "context": "On this day in 1964: The first test flight of the SR-71 (Blackbird) takes place at Air Force Plant 42 in Palmdale, California, United States.\nLockheed SR-71 Blackbird (US Air Force supersonic aircraft): The Lockheed SR-71 \"Blackbird\" is a retired long-range, high-altitude, Mach 3+ strategic reconnaissance aircraft that was developed and manufactured by the American aerospace company Lockheed Corporation and operated by the United States Air Force (USAF).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
     },
     {
-      "id": "2026-12-21-popular-10-q9",
+      "id": "2026-12-22-popular-18-q9",
       "category": "Film",
       "story": "Most read",
-      "question": "Who directed the 2021 epic space opera film Dune, co-writing the script alongside Jon Spaihts and Eric Roth?",
+      "question": "Who played the lead role of Paul Atreides in the 2024 epic science fiction movie Dune: Part Two?",
       "options": [
-        "Ridley Scott",
-        "Christopher Nolan",
-        "Denis Villeneuve",
-        "George Miller"
+        "Josh Brolin",
+        "Austin Butler",
+        "Timothée Chalamet",
+        "Dave Bautista"
       ],
       "answerIndex": 2,
-      "explanation": "Denis Villeneuve co-wrote and directed the 2021 adaptation of Frank Herbert's famous sci-fi novel Dune.",
-      "context": "Dune (2021 film) (Film by Denis Villeneuve): Dune is a 2021 American epic space opera film co-produced and directed by Denis Villeneuve, who co-wrote the screenplay with Jon Spaihts and Eric Roth. It is the first of a two-part adaptation of the 1965 novel by Frank Herbert and the first installment in Villeneuve's Dune film trilogy.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Dune_(2021_film)"
+      "explanation": "Timothée Chalamet headlined the ensemble cast of Denis Villeneuve's Dune: Part Two, playing the exiled heir Paul Atreides.",
+      "context": "Dune: Part Two (2024 film by Denis Villeneuve): Dune: Part Two is a 2024 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Jon Spaihts. A sequel to Dune (2021), it is the second film in a two-part adaptation of Frank Herbert's 1965 science fiction novel Dune, and is the second of a trilogy of films developed by Legendary Pictures. Timothée Chalamet leads an ensemble cast as Paul Atreides, an exiled monarch who allies with the Fremen to overthrow House Harkonnen as part of a quest to become a messianic figure.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Dune%3A_Part_Two"
     },
     {
-      "id": "2026-12-21-popular-26-q10",
+      "id": "2026-12-22-popular-7-q2",
       "category": "Music",
       "story": "Most read",
-      "question": "Which singer, known for her five-octave vocal range and signature whistle register, was dubbed the 'Songbird Supreme'?",
+      "question": "Which American songwriter and keyboardist of The Four Seasons wrote hits such as \"Sherry\" and \"December, 1963\"?",
+      "options": ["Frankie Valli", "Bob Gaudio", "Nick Massi", "Tommy DeVito"],
+      "answerIndex": 1,
+      "explanation": "Bob Gaudio played keyboards and sang backing vocals in The Four Seasons, writing or co-writing the majority of the group's classic hits.",
+      "context": "Bob Gaudio (American songwriter and musician (born 1942)): Robert John Gaudio is an American singer, songwriter, musician and record producer, best known as the keyboardist and backing vocalist of the 1960s pop rock band The Four Seasons. Gaudio wrote or co-wrote the vast majority of the group's music, including hits like \"Sherry\" and \"December, 1963 \", as well as \"Can't Take My Eyes Off You\" for Frankie Valli.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Gaudio"
+    },
+    {
+      "id": "2026-12-22-popular-10-q6",
+      "category": "Geography",
+      "story": "Most read",
+      "question": "Which long-serving Scottish weather presenter spent over 25 years fronting the forecast for BBC Breakfast before retiring in 2026?",
       "options": [
-        "Celine Dion",
-        "Whitney Houston",
-        "Mariah Carey",
-        "Christina Aguilera"
+        "Laura Tobin",
+        "Carol Kirkwood",
+        "Judith Ralston",
+        "Kirsty McCabe"
+      ],
+      "answerIndex": 1,
+      "explanation": "Carol Kirkwood trained with the Met Office and served as the primary weather presenter on BBC Breakfast for more than a quarter of a century.",
+      "context": "Carol Kirkwood (Scottish weather presenter (born 1962)): Carol Anne Kirkwood is a retired Scottish weather presenter. She was trained by the Met Office and worked for the BBC between 1998 and 2026. She is best known for being the main weather presenter for BBC Breakfast for over 25 years. She is also a published author.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Carol_Kirkwood"
+    },
+    {
+      "id": "2026-12-22-popular-25-q4",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Who created and wrote the HBO historical drama series The Gilded Age, which is set in 1880s New York City?",
+      "options": [
+        "David Chase",
+        "Tom Fontana",
+        "Julian Fellowes",
+        "Matthew Weiner"
       ],
       "answerIndex": 2,
-      "explanation": "Mariah Carey gained the nickname 'Songbird Supreme' due to her incredible vocal range, whistle register, and influential melismatic style.",
-      "context": "Mariah Carey (American singer-songwriter (born 1969)): Mariah Carey is an American singer-songwriter, record producer, and actress. Dubbed the \"Songbird Supreme\", Carey is known for her five-octave vocal range, melismatic singing style, signature use of the whistle register, and diva persona. An influential figure in popular culture, she was ranked as the fifth-greatest singer of all time by Rolling Stone in 2023.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mariah_Carey"
-    },
-    {
-      "id": "2026-12-21-popular-33-q7",
-      "category": "Literature",
-      "story": "Most read",
-      "question": "Which author wrote the 1969 science-fiction novel Dune Messiah, continuing the story started in his 1965 original?",
-      "options": [
-        "Arthur C. Clarke",
-        "Frank Herbert",
-        "Robert A. Heinlein",
-        "Isaac Asimov"
-      ],
-      "answerIndex": 1,
-      "explanation": "Frank Herbert authored Dune Messiah, the second entry in his classic six-novel Dune series.",
-      "context": "Dune Messiah (1969 science fiction novel by Frank Herbert): Dune Messiah is a 1969 science fiction novel by American writer Frank Herbert, the second in his Dune series of six novels. A sequel to Dune (1965), it was originally serialized in Galaxy magazine in 1969, and then published by Putnam the same year.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Dune_Messiah"
-    },
-    {
-      "id": "2026-12-21-popular-28-q6",
-      "category": "Sport",
-      "story": "Most read",
-      "question": "Which dancer made history on the 2020 series of Strictly Come Dancing by competing as part of the UK show's first same-sex partnership alongside boxer Nicola Adams?",
-      "options": [
-        "Oti Mabuse",
-        "Katya Jones",
-        "Janette Manrara",
-        "Karen Hauer"
-      ],
-      "answerIndex": 1,
-      "explanation": "Katya Jones was paired with Olympic boxing champion Nicola Adams in 2020, making them the first same-sex dance team on the UK series.",
-      "context": "Katya Jones (Russian dancer (born 1989)): Katya Jones is a Russian dancer and choreographer. She is best known for being a professional dancer in the competition show Strictly Come Dancing, which she won in 2017 with her dance partner Joe McFadden. In the 2020 series, Jones was paired with the retired professional and Olympic champion boxer Nicola Adams, the first same-sex couple to compete in the UK competition's format.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Katya_Jones"
+      "explanation": "The Gilded Age was created and written for HBO by Julian Fellowes, depicting society during New York's boom years in the 1880s.",
+      "context": "The Gilded Age (TV series) (American historical drama television series): The Gilded Age is an American historical drama television series created and written by Julian Fellowes for HBO that is set in the United States during the Gilded Age, the boom years of the 1880s, in New York City. Originally in development for NBC, it moved to HBO in 2019. The first season premiered on January 24, 2022. In July 2025, the series was renewed for a fourth season, which premiered on November 1, 2026.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Gilded_Age_(TV_series)"
     }
   ]
 }
