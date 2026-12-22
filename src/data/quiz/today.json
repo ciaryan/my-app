@@ -1,104 +1,108 @@
 {
   "version": 1,
-  "date": "2026-12-20",
-  "newsDate": "2026-12-19",
-  "generatedAt": "2026-12-20T05:09:13.189Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-22",
+  "newsDate": "2026-12-21",
+  "generatedAt": "2026-12-22T06:50:22.016Z",
+  "model": "gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
-    "revisionIds": [1392478331, 1392482033],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+    "revisionIds": [1392794798, 1392788169],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-18-14-q1",
-      "category": "Sports",
-      "story": "MLS Cup 2026",
-      "question": "Which football club secured their first Major League Soccer title by defeating the New England Revolution 1–0 in the final?",
+      "id": "2026-12-20-9-q4",
+      "category": "Arts and culture",
+      "story": "Censorship in Iran",
+      "question": "Which highly anticipated video game was recently banned from sale in Iran, following a similar ban imposed in neighbouring Iraq?",
       "options": [
-        "Seattle Sounders FC",
-        "Toronto FC",
-        "Vancouver Whitecaps FC",
-        "Portland Timbers"
+        "Cyberpunk 2077",
+        "Assassin's Creed Shadows",
+        "Grand Theft Auto VI",
+        "Call of Duty: Black Ops 6"
       ],
       "answerIndex": 2,
-      "explanation": "Vancouver Whitecaps FC claimed their inaugural MLS championship with a 1–0 victory at BC Place.",
-      "context": "MLS Cup 2026: In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-      "topicUrl": "https://en.wikipedia.org/wiki/MLS_Cup_2026",
+      "explanation": "The Iranian Computer and Video Games Foundation announced a national sales ban on Grand Theft Auto VI, mirroring an earlier decision by Iraq.",
+      "context": "Censorship in Iran: The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+      "topicUrl": "https://en.wikipedia.org/wiki/Censorship_in_Iran",
       "readMore": {
-        "publisher": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
       }
     },
     {
-      "id": "2026-12-18-9-q5",
+      "id": "2026-12-20-13-q5",
       "category": "Law and crime",
-      "story": "2026 United States intervention in Venezuela",
-      "question": "A US soldier was convicted of wire fraud for using non-public military knowledge to bet on political events using which prediction market platform?",
-      "options": ["Betfair", "Kalshi", "PredictIt", "Polymarket"],
-      "answerIndex": 3,
-      "explanation": "Gannon Ken Van Dyke won over $400,000 betting on the removal of Nicolás Maduro via Polymarket using insider details.",
-      "context": "2026 United States intervention in Venezuela: A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket. Van Dyke was acquitted of charges of four other charges related to fraud.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela",
-      "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/"
-      }
-    },
-    {
-      "id": "2026-12-19-4-q9",
-      "category": "Armed conflicts and attacks",
-      "story": "Middle Eastern crisis > Yemeni civil war > Houthi–Saudi conflict",
-      "question": "Naval forces from which country intercepted three vessels off Yemen after accusing them of smuggling weapons?",
-      "options": ["Egypt", "Oman", "United Arab Emirates", "Saudi Arabia"],
-      "answerIndex": 3,
-      "explanation": "Saudi Arabia took action against three ships in coastal waters surrounding Yemen to stop arms shipments to Houthi forces.",
-      "context": "Middle Eastern crisis > Yemeni civil war > Houthi–Saudi conflict: Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
-      "topicUrl": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict",
-      "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
-      }
-    },
-    {
-      "id": "2026-12-18-7-q3",
-      "category": "Health and environment",
       "story": "",
-      "question": "Health authorities in China recently identified the country's first cases in 11 years of which viral respiratory illness?",
-      "options": ["Zika", "Ebola", "SARS", "MERS"],
-      "answerIndex": 3,
-      "explanation": "China recorded its first Middle East Respiratory Syndrome infections in over a decade, including one fatal case.",
-      "context": "China reports its first cases of MERS in 11 years, including one death.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+      "question": "Why did at least 17 banks in Bangladesh temporarily take their online banking systems offline?",
+      "options": [
+        "New central bank capital requirements",
+        "Fears of ongoing cyberattacks",
+        "A national electrical grid failure",
+        "A scheduled software migration"
+      ],
+      "answerIndex": 1,
+      "explanation": "Multiple Bangladeshi financial institutions suspended digital services as a precaution after security incidents involving automated AI tools targeting public infrastructure.",
+      "context": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million (US$10,400). BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
       "readMore": {
-        "publisher": "CNA",
-        "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
+        "publisher": "The Financial Express",
+        "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
       }
     },
     {
-      "id": "2026-12-18-11-q6",
-      "category": "Law and crime",
-      "story": "Neo-Nazism in Ukraine",
-      "question": "The US Department of State officially classified which neo-Nazi group as a foreign terrorist organization?",
+      "id": "2026-12-21-9-q1",
+      "category": "Science and technology",
+      "story": "",
+      "question": "Which technology giant announced it will shut down its dedicated news application on Galaxy devices in favour of Google Discover?",
+      "options": ["Sony", "Samsung", "Huawei", "LG"],
+      "answerIndex": 1,
+      "explanation": "Samsung Electronics has decided to retire the Samsung News app on its Galaxy line of devices, opting to move users over to Google Discover instead.",
+      "context": "The Samsung News app on Galaxy devices is shut down as announced by Samsung Electronics switch to Google Discover.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+      "readMore": {
+        "publisher": "SamMobile",
+        "url": "https://www.sammobile.com/news/samsung-news-shut-down-galaxy-phones-tablets/"
+      }
+    },
+    {
+      "id": "2026-12-20-7-q8",
+      "category": "Armed conflicts and attacks",
+      "story": "2026 Bangladesh political violence",
+      "question": "In which country were border guard platoons deployed across nine districts due to demonstrations over the planned return of former prime minister Sheikh Hasina?",
+      "options": ["Sri Lanka", "Bangladesh", "Nepal", "Pakistan"],
+      "answerIndex": 1,
+      "explanation": "Border Guard Bangladesh stationed dozens of platoons to maintain order amidst widespread political protests connected to Sheikh Hasina.",
+      "context": "2026 Bangladesh political violence: Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
+      "readMore": {
+        "publisher": "AFP via France 24",
+        "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+      }
+    },
+    {
+      "id": "2026-12-21-8-q3",
+      "category": "Politics and elections",
+      "story": "Libyan crisis",
+      "question": "To which family member did Libyan military commander Khalifa Haftar formally hand over leadership powers?",
       "options": [
-        "Maniac Murder Cult",
-        "Blood and Honour",
-        "Atomwaffen Division",
-        "The Base"
+        "His son, Saddam Haftar",
+        "His brother, Abdul Haftar",
+        "His nephew, Tariq Haftar",
+        "His cousin, Ahmed Haftar"
       ],
       "answerIndex": 0,
-      "explanation": "The violent far-right group Maniac Murder Cult was added to the US list of foreign terrorist organizations.",
-      "context": "Neo-Nazism in Ukraine: The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-      "topicUrl": "https://en.wikipedia.org/wiki/Neo-Nazism_in_Ukraine",
+      "explanation": "Khalifa Haftar officially transferred authority over the Libyan National Army to his son, Saddam Haftar.",
+      "context": "Libyan crisis: Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+      "topicUrl": "https://en.wikipedia.org/wiki/Libyan_crisis",
       "readMore": {
         "publisher": "Reuters",
-        "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
+        "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
       }
     }
   ]
