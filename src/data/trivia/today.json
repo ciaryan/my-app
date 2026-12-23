@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T07:02:07.131Z",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:34:28.916Z",
+  "model": "gemini-3.8-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-22-event-28-q12",
-      "category": "Science",
+      "id": "2026-12-23-event-49-q11",
+      "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1964, which Mach 3+ strategic reconnaissance aircraft made its first test flight at Palmdale, California?",
-      "options": [
-        "Lockheed SR-71 Blackbird",
-        "Lockheed U-2",
-        "North American XB-70 Valkyrie",
-        "Convair B-58 Hustler"
-      ],
+      "question": "On this day in 558, which son of Clovis I was crowned King of the Franks, reuniting his father's realm under the Merovingian dynasty?",
+      "options": ["Chlothar I", "Theuderic I", "Charibert I", "Childebert I"],
       "answerIndex": 0,
-      "explanation": "On 22 December 1964, the high-altitude Mach 3+ reconnaissance plane known as the SR-71 Blackbird completed its maiden test flight.",
-      "context": "On this day in 1964: The first test flight of the SR-71 (Blackbird) takes place at Air Force Plant 42 in Palmdale, California, United States.\nLockheed SR-71 Blackbird (US Air Force supersonic aircraft): The Lockheed SR-71 \"Blackbird\" is a retired long-range, high-altitude, Mach 3+ strategic reconnaissance aircraft that was developed and manufactured by the American aerospace company Lockheed Corporation and operated by the United States Air Force (USAF).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+      "explanation": "On this day in 558, Chlothar I became the sole ruler and King of the Franks following the deaths of his brothers.",
+      "context": "On this day in 558: Chlothar I is crowned King of the Franks.\nChlothar I (King of the Franks (r. 511–558) of the Merovingian dynasty): Chlothar I, sometime called \"the Old\", also anglicised as Clotaire from the original French version, was a king of the Franks of the Merovingian dynasty and one of the four sons of Clovis I.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chlothar_I"
     },
     {
-      "id": "2026-12-22-popular-18-q9",
+      "id": "2026-12-23-popular-15-q2",
       "category": "Film",
       "story": "Most read",
-      "question": "Who played the lead role of Paul Atreides in the 2024 epic science fiction movie Dune: Part Two?",
+      "question": "Which actor voices the lead role of the private eye in Brad Bird's 2026 animated science-fiction film Ray Gunn?",
       "options": [
-        "Josh Brolin",
-        "Austin Butler",
-        "Timothée Chalamet",
-        "Dave Bautista"
-      ],
-      "answerIndex": 2,
-      "explanation": "Timothée Chalamet headlined the ensemble cast of Denis Villeneuve's Dune: Part Two, playing the exiled heir Paul Atreides.",
-      "context": "Dune: Part Two (2024 film by Denis Villeneuve): Dune: Part Two is a 2024 epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Jon Spaihts. A sequel to Dune (2021), it is the second film in a two-part adaptation of Frank Herbert's 1965 science fiction novel Dune, and is the second of a trilogy of films developed by Legendary Pictures. Timothée Chalamet leads an ensemble cast as Paul Atreides, an exiled monarch who allies with the Fremen to overthrow House Harkonnen as part of a quest to become a messianic figure.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Dune%3A_Part_Two"
-    },
-    {
-      "id": "2026-12-22-popular-7-q2",
-      "category": "Music",
-      "story": "Most read",
-      "question": "Which American songwriter and keyboardist of The Four Seasons wrote hits such as \"Sherry\" and \"December, 1963\"?",
-      "options": ["Frankie Valli", "Bob Gaudio", "Nick Massi", "Tommy DeVito"],
-      "answerIndex": 1,
-      "explanation": "Bob Gaudio played keyboards and sang backing vocals in The Four Seasons, writing or co-writing the majority of the group's classic hits.",
-      "context": "Bob Gaudio (American songwriter and musician (born 1942)): Robert John Gaudio is an American singer, songwriter, musician and record producer, best known as the keyboardist and backing vocalist of the 1960s pop rock band The Four Seasons. Gaudio wrote or co-wrote the vast majority of the group's music, including hits like \"Sherry\" and \"December, 1963 \", as well as \"Can't Take My Eyes Off You\" for Frankie Valli.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Bob_Gaudio"
-    },
-    {
-      "id": "2026-12-22-popular-10-q6",
-      "category": "Geography",
-      "story": "Most read",
-      "question": "Which long-serving Scottish weather presenter spent over 25 years fronting the forecast for BBC Breakfast before retiring in 2026?",
-      "options": [
-        "Laura Tobin",
-        "Carol Kirkwood",
-        "Judith Ralston",
-        "Kirsty McCabe"
+        "Bobby Cannavale",
+        "Sam Rockwell",
+        "Matt Berry",
+        "Alan Tudyk"
       ],
       "answerIndex": 1,
-      "explanation": "Carol Kirkwood trained with the Met Office and served as the primary weather presenter on BBC Breakfast for more than a quarter of a century.",
-      "context": "Carol Kirkwood (Scottish weather presenter (born 1962)): Carol Anne Kirkwood is a retired Scottish weather presenter. She was trained by the Met Office and worked for the BBC between 1998 and 2026. She is best known for being the main weather presenter for BBC Breakfast for over 25 years. She is also a published author.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Carol_Kirkwood"
+      "explanation": "Sam Rockwell voices the central character, Ray Gunn, described as the universe's last human private eye.",
+      "context": "Ray Gunn (2026 film by Brad Bird): Ray Gunn is a 2026 American animated mystery science fiction film directed by Brad Bird and written by Bird and Matthew Robbins, from a story by Bird. It stars Sam Rockwell as Ray Gunn, the last human private detective, in a retro-futuristic world inhabited by humans and aliens. The film co-stars Scarlett Johansson, Tom Waits, Bobby Cannavale, Alan Tudyk, Matt Berry, and Michelle Rodriguez.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ray_Gunn"
     },
     {
-      "id": "2026-12-22-popular-25-q4",
+      "id": "2026-12-23-popular-5-q4",
       "category": "TV",
       "story": "Most read",
-      "question": "Who created and wrote the HBO historical drama series The Gilded Age, which is set in 1880s New York City?",
+      "question": "Prior to his television career presenting shows such as Crimewatch, Rav Wilding served with which London-based police organisation alongside the British Transport Police?",
       "options": [
-        "David Chase",
-        "Tom Fontana",
-        "Julian Fellowes",
-        "Matthew Weiner"
+        "Metropolitan Police Service",
+        "Ministry of Defence Police",
+        "Greater Manchester Police",
+        "City of London Police"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wilding worked as an officer in both the British Transport Police and London's Metropolitan Police Service.",
+      "context": "Rav Wilding (British television personality and former police officer (born 1977)): Ravin Mika Wilding is a British television presenter and former police officer who served with the British Transport Police and Metropolitan Police Service.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rav_Wilding"
+    },
+    {
+      "id": "2026-12-23-popular-2-q3",
+      "category": "Sport",
+      "story": "Most read",
+      "question": "Before joining the New England Patriots in 2025, quarterback Tommy DeVito began his NFL career in 2023 with which team?",
+      "options": [
+        "New York Giants",
+        "Chicago Bears",
+        "Green Bay Packers",
+        "New York Jets"
+      ],
+      "answerIndex": 0,
+      "explanation": "DeVito entered the NFL as an undrafted free agent with the New York Giants in 2023 before moving to the Patriots.",
+      "context": "Tommy DeVito (American football) (American football player (born 1998)): Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orange and his last with the Illinois Fighting Illini. DeVito signed with the New York Giants as an undrafted free agent in 2023. He joined the Patriots in 2025. He is known for embracing his Italian heritage and for his nicknames \"Tommy Cutlets\" and \"Tommy Two Chains\".",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
+    },
+    {
+      "id": "2026-12-23-popular-8-q6",
+      "category": "Science",
+      "story": "Most read",
+      "question": "In biochemistry, phenylmethylsulfonyl fluoride (PMSF) is commonly utilised in cell preparations to inhibit which type of enzyme?",
+      "options": [
+        "DNA polymerases",
+        "RNA ligases",
+        "Serine proteases",
+        "Amylases"
       ],
       "answerIndex": 2,
-      "explanation": "The Gilded Age was created and written for HBO by Julian Fellowes, depicting society during New York's boom years in the 1880s.",
-      "context": "The Gilded Age (TV series) (American historical drama television series): The Gilded Age is an American historical drama television series created and written by Julian Fellowes for HBO that is set in the United States during the Gilded Age, the boom years of the 1880s, in New York City. Originally in development for NBC, it moved to HBO in 2019. The first season premiered on January 24, 2022. In July 2025, the series was renewed for a fourth season, which premiered on November 1, 2026.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/The_Gilded_Age_(TV_series)"
+      "explanation": "PMSF is a chemical compound frequently used as a serine protease inhibitor when preparing cell lysates.",
+      "context": "PMSF (Chemical compound): In biochemistry, phenylmethylsulfonyl fluoride (PMSF) is a serine protease inhibitor commonly used in the preparation of cell lysates. PMSF does not inactivate all serine proteases. The effective concentration of PMSF is between 0.1 - 1 mM. The half-life is short in aqueous solutions. At 4˚C, pH 8, PMSF is almost completely degraded after 1 day. Stock solutions are usually made up in anhydrous ethanol, isopropanol, or corn oil and diluted immediately before use.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/PMSF"
     }
   ]
 }
