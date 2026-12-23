@@ -1,108 +1,103 @@
 {
   "version": 1,
-  "date": "2026-12-22",
-  "newsDate": "2026-12-21",
-  "generatedAt": "2026-12-22T06:50:22.016Z",
-  "model": "gemini-3.5-flash",
+  "date": "2026-12-23",
+  "newsDate": "2026-12-22",
+  "generatedAt": "2026-12-23T06:06:51.397Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
-    "revisionIds": [1392794798, 1392788169],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+    "revisionIds": [1392948053],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-20-9-q4",
-      "category": "Arts and culture",
-      "story": "Censorship in Iran",
-      "question": "Which highly anticipated video game was recently banned from sale in Iran, following a similar ban imposed in neighbouring Iraq?",
+      "id": "2026-12-22-20-q8",
+      "category": "Sports",
+      "story": "",
+      "question": "Kenyan President William Ruto signed new legislation imposing stricter penalties for which sports-related offense?",
       "options": [
-        "Cyberpunk 2077",
-        "Assassin's Creed Shadows",
-        "Grand Theft Auto VI",
-        "Call of Duty: Black Ops 6"
+        "Match-fixing in football leagues",
+        "Illegal sports gambling operations",
+        "Bribing athletic officials",
+        "Supplying banned performance-enhancing drugs"
       ],
-      "answerIndex": 2,
-      "explanation": "The Iranian Computer and Video Games Foundation announced a national sales ban on Grand Theft Auto VI, mirroring an earlier decision by Iraq.",
-      "context": "Censorship in Iran: The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
-      "topicUrl": "https://en.wikipedia.org/wiki/Censorship_in_Iran",
+      "answerIndex": 3,
+      "explanation": "Kenya updated its laws to enforce heavy fines and potential prison terms of five years or more for anyone supplying prohibited substances to athletes.",
+      "context": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
       "readMore": {
-        "publisher": "CNN",
-        "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl"
+        "publisher": "AFP via RFI",
+        "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
       }
     },
     {
-      "id": "2026-12-20-13-q5",
+      "id": "2026-12-22-16-q4",
       "category": "Law and crime",
       "story": "",
-      "question": "Why did at least 17 banks in Bangladesh temporarily take their online banking systems offline?",
+      "question": "The mayor of which European capital was detained by authorities over allegations of corruption and failing to disclose property details?",
+      "options": ["Budapest", "Belgrade", "Zagreb", "Sofia"],
+      "answerIndex": 1,
+      "explanation": "Aleksandar Šapić, the mayor of Belgrade, was taken into custody after being accused of official misconduct and submitting inaccurate financial declarations.",
+      "context": "Serbian authorities detain Belgrade mayor Aleksandar Šapić on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "readMore": {
+        "publisher": "AP",
+        "url": "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23"
+      }
+    },
+    {
+      "id": "2026-12-22-17-q5",
+      "category": "Politics and elections",
+      "story": "2026 Israeli legislative election, Protests against Gadi Eisenkot",
+      "question": "Former Israeli Prime Minister Benjamin Netanyahu publicly claimed that his successor, Gadi Eisenkot, took which action regarding a planned strike on Iran?",
       "options": [
-        "New central bank capital requirements",
-        "Fears of ongoing cyberattacks",
-        "A national electrical grid failure",
-        "A scheduled software migration"
+        "Delayed it by six months",
+        "Cancelled the strike",
+        "Leaked plans to the media",
+        "Expanded the target list"
       ],
       "answerIndex": 1,
-      "explanation": "Multiple Bangladeshi financial institutions suspended digital services as a precaution after security incidents involving automated AI tools targeting public infrastructure.",
-      "context": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million (US$10,400). BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+      "explanation": "Netanyahu stated he ordered a military operation against Iran late in his term, but accused Eisenkot and Avigdor Lieberman of calling it off.",
+      "context": "2026 Israeli legislative election, Protests against Gadi Eisenkot: Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike. Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election",
       "readMore": {
-        "publisher": "The Financial Express",
-        "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
+        "publisher": "International Business Times",
+        "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
       }
     },
     {
-      "id": "2026-12-21-9-q1",
-      "category": "Science and technology",
-      "story": "",
-      "question": "Which technology giant announced it will shut down its dedicated news application on Galaxy devices in favour of Google Discover?",
-      "options": ["Sony", "Samsung", "Huawei", "LG"],
+      "id": "2026-12-22-9-q1",
+      "category": "Business and economy",
+      "story": "Senegal hidden debt scandal",
+      "question": "Which West African nation secured a $2 billion loan agreement with the International Monetary Fund to assist with its national financial troubles?",
+      "options": ["Nigeria", "Senegal", "Ivory Coast", "Ghana"],
       "answerIndex": 1,
-      "explanation": "Samsung Electronics has decided to retire the Samsung News app on its Galaxy line of devices, opting to move users over to Google Discover instead.",
-      "context": "The Samsung News app on Galaxy devices is shut down as announced by Samsung Electronics switch to Google Discover.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
-      "readMore": {
-        "publisher": "SamMobile",
-        "url": "https://www.sammobile.com/news/samsung-news-shut-down-galaxy-phones-tablets/"
-      }
-    },
-    {
-      "id": "2026-12-20-7-q8",
-      "category": "Armed conflicts and attacks",
-      "story": "2026 Bangladesh political violence",
-      "question": "In which country were border guard platoons deployed across nine districts due to demonstrations over the planned return of former prime minister Sheikh Hasina?",
-      "options": ["Sri Lanka", "Bangladesh", "Nepal", "Pakistan"],
-      "answerIndex": 1,
-      "explanation": "Border Guard Bangladesh stationed dozens of platoons to maintain order amidst widespread political protests connected to Sheikh Hasina.",
-      "context": "2026 Bangladesh political violence: Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
+      "explanation": "The International Monetary Fund agreed to a three-year loan package for Senegal worth $2 billion, releasing an immediate first installment.",
+      "context": "Senegal hidden debt scandal: The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "topicUrl": "https://en.wikipedia.org/wiki/Senegal_hidden_debt_scandal",
       "readMore": {
         "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+        "url": "https://www.france24.com/en/live-news/20261222-senegal-president-welcomes-2-billion-imf-bailout-loan"
       }
     },
     {
-      "id": "2026-12-21-8-q3",
-      "category": "Politics and elections",
-      "story": "Libyan crisis",
-      "question": "To which family member did Libyan military commander Khalifa Haftar formally hand over leadership powers?",
-      "options": [
-        "His son, Saddam Haftar",
-        "His brother, Abdul Haftar",
-        "His nephew, Tariq Haftar",
-        "His cousin, Ahmed Haftar"
-      ],
-      "answerIndex": 0,
-      "explanation": "Khalifa Haftar officially transferred authority over the Libyan National Army to his son, Saddam Haftar.",
-      "context": "Libyan crisis: Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
-      "topicUrl": "https://en.wikipedia.org/wiki/Libyan_crisis",
+      "id": "2026-12-22-13-q9",
+      "category": "International relations",
+      "story": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria",
+      "question": "Authorities in Nigeria closed several border crossings with which neighboring country after thousands of nomads crossed over to flee extremism?",
+      "options": ["Cameroon", "Benin", "Niger", "Chad"],
+      "answerIndex": 2,
+      "explanation": "Nigeria closed parts of its northern border after nearly 13,000 Mahamid Arab nomads entered Yobe State escaping religious violence in Niger.",
+      "context": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria: The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "topicUrl": "https://en.wikipedia.org/wiki/Niger%E2%80%93Nigeria_relations",
       "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
+        "publisher": "AP",
+        "url": "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1"
       }
     }
   ]
