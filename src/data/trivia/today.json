@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T06:34:28.916Z",
-  "model": "gemini-3.8-flash, gemini-3.6-flash",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T06:40:28.165Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-23-event-49-q11",
-      "category": "Royalty",
+      "id": "2026-12-24-selected-14-q12",
+      "category": "Music",
       "story": "On this day",
-      "question": "On this day in 558, which son of Clovis I was crowned King of the Franks, reuniting his father's realm under the Merovingian dynasty?",
-      "options": ["Chlothar I", "Theuderic I", "Charibert I", "Childebert I"],
-      "answerIndex": 0,
-      "explanation": "On this day in 558, Chlothar I became the sole ruler and King of the Franks following the deaths of his brothers.",
-      "context": "On this day in 558: Chlothar I is crowned King of the Franks.\nChlothar I (King of the Franks (r. 511–558) of the Merovingian dynasty): Chlothar I, sometime called \"the Old\", also anglicised as Clotaire from the original French version, was a king of the Franks of the Merovingian dynasty and one of the four sons of Clovis I.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Chlothar_I"
+      "question": "On this day in 1871, which tragic opera composed by Giuseppe Verdi made its grand premiere at the Khedivial Opera House in Cairo?",
+      "options": ["Rigoletto", "Nabucco", "Aida", "La Traviata"],
+      "answerIndex": 2,
+      "explanation": "Verdi's four-act opera Aida debuted in Egypt on 24 December 1871, conducted by Giovanni Bottesini.",
+      "context": "On this day in 1871: Aida, an opera by Giuseppe Verdi, made its debut in Cairo, Egypt.\nAida (1871 tragic opera by Giuseppe Verdi): Aida is a tragic opera in four acts by Giuseppe Verdi to an Italian libretto by Antonio Ghislanzoni. Set in the Old Kingdom of Egypt, it was commissioned by Cairo's Khedivial Opera House and had its première there on 24 December 1871, in a performance conducted by Giovanni Bottesini.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aida"
     },
     {
-      "id": "2026-12-23-popular-15-q2",
+      "id": "2026-12-24-popular-13-q6",
       "category": "Film",
       "story": "Most read",
-      "question": "Which actor voices the lead role of the private eye in Brad Bird's 2026 animated science-fiction film Ray Gunn?",
+      "question": "Which iconic actor plays the central role of William Munny in the 1992 revisionist Western film Unforgiven?",
       "options": [
-        "Bobby Cannavale",
-        "Sam Rockwell",
-        "Matt Berry",
-        "Alan Tudyk"
-      ],
-      "answerIndex": 1,
-      "explanation": "Sam Rockwell voices the central character, Ray Gunn, described as the universe's last human private eye.",
-      "context": "Ray Gunn (2026 film by Brad Bird): Ray Gunn is a 2026 American animated mystery science fiction film directed by Brad Bird and written by Bird and Matthew Robbins, from a story by Bird. It stars Sam Rockwell as Ray Gunn, the last human private detective, in a retro-futuristic world inhabited by humans and aliens. The film co-stars Scarlett Johansson, Tom Waits, Bobby Cannavale, Alan Tudyk, Matt Berry, and Michelle Rodriguez.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Ray_Gunn"
-    },
-    {
-      "id": "2026-12-23-popular-5-q4",
-      "category": "TV",
-      "story": "Most read",
-      "question": "Prior to his television career presenting shows such as Crimewatch, Rav Wilding served with which London-based police organisation alongside the British Transport Police?",
-      "options": [
-        "Metropolitan Police Service",
-        "Ministry of Defence Police",
-        "Greater Manchester Police",
-        "City of London Police"
-      ],
-      "answerIndex": 0,
-      "explanation": "Wilding worked as an officer in both the British Transport Police and London's Metropolitan Police Service.",
-      "context": "Rav Wilding (British television personality and former police officer (born 1977)): Ravin Mika Wilding is a British television presenter and former police officer who served with the British Transport Police and Metropolitan Police Service.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Rav_Wilding"
-    },
-    {
-      "id": "2026-12-23-popular-2-q3",
-      "category": "Sport",
-      "story": "Most read",
-      "question": "Before joining the New England Patriots in 2025, quarterback Tommy DeVito began his NFL career in 2023 with which team?",
-      "options": [
-        "New York Giants",
-        "Chicago Bears",
-        "Green Bay Packers",
-        "New York Jets"
-      ],
-      "answerIndex": 0,
-      "explanation": "DeVito entered the NFL as an undrafted free agent with the New York Giants in 2023 before moving to the Patriots.",
-      "context": "Tommy DeVito (American football) (American football player (born 1998)): Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orange and his last with the Illinois Fighting Illini. DeVito signed with the New York Giants as an undrafted free agent in 2023. He joined the Patriots in 2025. He is known for embracing his Italian heritage and for his nicknames \"Tommy Cutlets\" and \"Tommy Two Chains\".",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)"
-    },
-    {
-      "id": "2026-12-23-popular-8-q6",
-      "category": "Science",
-      "story": "Most read",
-      "question": "In biochemistry, phenylmethylsulfonyl fluoride (PMSF) is commonly utilised in cell preparations to inhibit which type of enzyme?",
-      "options": [
-        "DNA polymerases",
-        "RNA ligases",
-        "Serine proteases",
-        "Amylases"
+        "Gene Hackman",
+        "Morgan Freeman",
+        "Clint Eastwood",
+        "Richard Harris"
       ],
       "answerIndex": 2,
-      "explanation": "PMSF is a chemical compound frequently used as a serine protease inhibitor when preparing cell lysates.",
-      "context": "PMSF (Chemical compound): In biochemistry, phenylmethylsulfonyl fluoride (PMSF) is a serine protease inhibitor commonly used in the preparation of cell lysates. PMSF does not inactivate all serine proteases. The effective concentration of PMSF is between 0.1 - 1 mM. The half-life is short in aqueous solutions. At 4˚C, pH 8, PMSF is almost completely degraded after 1 day. Stock solutions are usually made up in anhydrous ethanol, isopropanol, or corn oil and diluted immediately before use.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/PMSF"
+      "explanation": "Clint Eastwood both directed and starred in Unforgiven, taking on the role of former outlaw William Munny.",
+      "context": "Unforgiven (1992 film by Clint Eastwood): Unforgiven is a 1992 American revisionist Western film produced and directed by Clint Eastwood from a screenplay by David Webb Peoples. It stars Eastwood as William Munny, an aging outlaw and killer who takes on one more job years after he turned to farming. The film co-stars Gene Hackman, Morgan Freeman, and Richard Harris.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Unforgiven"
+    },
+    {
+      "id": "2026-12-24-popular-10-q5",
+      "category": "Science",
+      "story": "Most read",
+      "question": "In computer networking, which application layer protocol provides the core foundation for data communication across the World Wide Web?",
+      "options": ["HTTP", "IMAP", "FTP", "SMTP"],
+      "answerIndex": 0,
+      "explanation": "HTTP is the foundational application layer protocol used for transferring hypermedia and hypertext documents on the World Wide Web.",
+      "context": "HTTP (Application layer protocol): HTTP is an application layer protocol in the Internet protocol suite for distributed, collaborative, hypermedia information systems. HTTP is the foundation of data communication for the World Wide Web, where hypertext documents include hyperlinks to other resources that the user can easily access, for example by a mouse click or by tapping the screen in a web browser.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/HTTP"
+    },
+    {
+      "id": "2026-12-24-popular-21-q8",
+      "category": "Literature",
+      "story": "Most read",
+      "question": "The 2004 sports drama film Million Dollar Baby was based on stories from which collection written by F.X. Toole?",
+      "options": [
+        "On the Ropes",
+        "Rope Burns: Stories from the Corner",
+        "The Cutman's Tale",
+        "Shadow Boxing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Paul Haggis adapted the film's screenplay from the 2000 book Rope Burns: Stories from the Corner, written by fight manager Jerry Boyd under the pseudonym F.X. Toole.",
+      "context": "Million Dollar Baby (2004 film by Clint Eastwood): Million Dollar Baby is a 2004 American sports drama film directed, co-produced, scored by and starring Clint Eastwood and written by Paul Haggis. It is based on stories from the 2000 collection Rope Burns: Stories from the Corner by F.X. Toole, the pen name of fight manager and cutman Jerry Boyd, and also stars Hilary Swank and Morgan Freeman.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Million_Dollar_Baby"
+    },
+    {
+      "id": "2026-12-24-popular-5-q1",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Which long-running daytime soap opera featured actress Frances Fisher playing the role of Detective Deborah Saxon between 1976 and 1981?",
+      "options": [
+        "The Edge of Night",
+        "All My Children",
+        "General Hospital",
+        "Days of Our Lives"
+      ],
+      "answerIndex": 0,
+      "explanation": "Frances Fisher kicked off her screen career on television by playing Detective Deborah Saxon in the ABC soap opera The Edge of Night.",
+      "context": "Frances Fisher (American actress (born 1952)): Frances Louise Fisher is an American actress. She began her career in theater and later starred as Detective Deborah Saxon in the ABC daytime soap opera The Edge of Night (1976–1981). In film, she is known for her roles in Unforgiven (1992), Titanic (1997), True Crime (1999), House of Sand and Fog (2003), Laws of Attraction (2004), The Kingdom (2007), In the Valley of Elah (2007), Jolene (2008), The Lincoln Lawyer (2011), and The Host (2013).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frances_Fisher"
     }
   ]
 }
