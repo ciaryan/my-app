@@ -1,103 +1,99 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "newsDate": "2026-12-22",
-  "generatedAt": "2026-12-23T06:06:51.397Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-24",
+  "newsDate": "2026-12-23",
+  "generatedAt": "2026-12-24T06:15:36.954Z",
+  "model": "gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
-    "revisionIds": [1392948053],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+    "revisionIds": [1393084998, 1393035785],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-22-20-q8",
+      "id": "2026-12-22-19-q8",
       "category": "Sports",
-      "story": "",
-      "question": "Kenyan President William Ruto signed new legislation imposing stricter penalties for which sports-related offense?",
+      "story": "Expansion of the NBA",
+      "question": "Nancy Walton Laurie and her husband Bill were granted an NBA expansion team set to begin play in which season?",
+      "options": ["2030–31", "2027–28", "2028–29", "2029–30"],
+      "answerIndex": 3,
+      "explanation": "Basketball executives approved the couple's bid to launch a new franchise starting in the 2029–30 basketball campaign.",
+      "context": "Expansion of the NBA: The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "topicUrl": "https://en.wikipedia.org/wiki/Expansion_of_the_NBA",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029"
+      }
+    },
+    {
+      "id": "2026-12-23-1-q12",
+      "category": "Armed conflicts and attacks",
+      "story": "Middle Eastern crisis > 2026 Iran war > 2026 Strait of Hormuz crisis",
+      "question": "Four commercial oil tankers were damaged by naval mines near which strategic maritime choke point?",
       "options": [
-        "Match-fixing in football leagues",
-        "Illegal sports gambling operations",
-        "Bribing athletic officials",
-        "Supplying banned performance-enhancing drugs"
+        "Bab-el-Mandeb",
+        "Strait of Malacca",
+        "Suez Canal",
+        "Strait of Hormuz"
       ],
       "answerIndex": 3,
-      "explanation": "Kenya updated its laws to enforce heavy fines and potential prison terms of five years or more for anyone supplying prohibited substances to athletes.",
-      "context": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "explanation": "Naval forces reported that four vessels caught fire following mine strikes close to the Strait of Hormuz.",
+      "context": "Middle Eastern crisis > 2026 Iran war > 2026 Strait of Hormuz crisis: The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
       "readMore": {
-        "publisher": "AFP via RFI",
-        "url": "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions"
+        "publisher": "Al Jazeera",
+        "url": "https://aje.news/uocksi?update=5271828"
       }
     },
     {
-      "id": "2026-12-22-16-q4",
-      "category": "Law and crime",
+      "id": "2026-12-23-13-q2",
+      "category": "Health and environment",
       "story": "",
-      "question": "The mayor of which European capital was detained by authorities over allegations of corruption and failing to disclose property details?",
-      "options": ["Budapest", "Belgrade", "Zagreb", "Sofia"],
-      "answerIndex": 1,
-      "explanation": "Aleksandar Šapić, the mayor of Belgrade, was taken into custody after being accused of official misconduct and submitting inaccurate financial declarations.",
-      "context": "Serbian authorities detain Belgrade mayor Aleksandar Šapić on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "question": "Which South American nation ordered the closure of the Los Bronces mine after toxic runoff threatened its capital city's water supply?",
+      "options": ["Chile", "Colombia", "Peru", "Argentina"],
+      "answerIndex": 0,
+      "explanation": "Mining officials in Chile ordered the site to remain closed until safety standards are met after acidic wastewater polluted a local river tributary.",
+      "context": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the Mapocho River, contaminating Santiago's drinking water.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23"
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill"
       }
     },
     {
-      "id": "2026-12-22-17-q5",
+      "id": "2026-12-23-16-q5",
       "category": "Politics and elections",
-      "story": "2026 Israeli legislative election, Protests against Gadi Eisenkot",
-      "question": "Former Israeli Prime Minister Benjamin Netanyahu publicly claimed that his successor, Gadi Eisenkot, took which action regarding a planned strike on Iran?",
-      "options": [
-        "Delayed it by six months",
-        "Cancelled the strike",
-        "Leaked plans to the media",
-        "Expanded the target list"
-      ],
-      "answerIndex": 1,
-      "explanation": "Netanyahu stated he ordered a military operation against Iran late in his term, but accused Eisenkot and Avigdor Lieberman of calling it off.",
-      "context": "2026 Israeli legislative election, Protests against Gadi Eisenkot: Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike. Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election",
+      "story": "2026 Philippine vice presidential confirmation",
+      "question": "The parliament of which Asian country confirmed senator Tito Sotto as its new vice president?",
+      "options": ["Philippines", "Indonesia", "Thailand", "Malaysia"],
+      "answerIndex": 0,
+      "explanation": "Lawmakers in the Philippines approved Tito Sotto to replace former vice president Sara Duterte following her impeachment.",
+      "context": "2026 Philippine vice presidential confirmation: The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation",
       "readMore": {
-        "publisher": "International Business Times",
-        "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
       }
     },
     {
-      "id": "2026-12-22-9-q1",
-      "category": "Business and economy",
-      "story": "Senegal hidden debt scandal",
-      "question": "Which West African nation secured a $2 billion loan agreement with the International Monetary Fund to assist with its national financial troubles?",
-      "options": ["Nigeria", "Senegal", "Ivory Coast", "Ghana"],
-      "answerIndex": 1,
-      "explanation": "The International Monetary Fund agreed to a three-year loan package for Senegal worth $2 billion, releasing an immediate first installment.",
-      "context": "Senegal hidden debt scandal: The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
-      "topicUrl": "https://en.wikipedia.org/wiki/Senegal_hidden_debt_scandal",
-      "readMore": {
-        "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261222-senegal-president-welcomes-2-billion-imf-bailout-loan"
-      }
-    },
-    {
-      "id": "2026-12-22-13-q9",
+      "id": "2026-12-23-15-q4",
       "category": "International relations",
-      "story": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria",
-      "question": "Authorities in Nigeria closed several border crossings with which neighboring country after thousands of nomads crossed over to flee extremism?",
-      "options": ["Cameroon", "Benin", "Niger", "Chad"],
-      "answerIndex": 2,
-      "explanation": "Nigeria closed parts of its northern border after nearly 13,000 Mahamid Arab nomads entered Yobe State escaping religious violence in Niger.",
-      "context": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria: The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
-      "topicUrl": "https://en.wikipedia.org/wiki/Niger%E2%80%93Nigeria_relations",
+      "story": "Saudi Arabia–Yemen relations",
+      "question": "Which nation provided nearly $60 million in financial support to Yemen to help stabilize its economy and public institutions?",
+      "options": ["Saudi Arabia", "Oman", "United Arab Emirates", "Qatar"],
+      "answerIndex": 0,
+      "explanation": "Saudi Arabia granted funding worth 224 million SAR to Yemen's recognized government to bolster state institutions.",
+      "context": "Saudi Arabia–Yemen relations: Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "topicUrl": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_relations",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1"
+        "publisher": "Al Arabiya",
+        "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen"
       }
     }
   ]
