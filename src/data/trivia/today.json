@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T06:40:28.165Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:57:44.727Z",
+  "model": "gemini-3.6-flash, gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,74 +11,84 @@
   },
   "questions": [
     {
-      "id": "2026-12-24-selected-14-q12",
-      "category": "Music",
+      "id": "2026-12-25-birth-155-q13",
+      "category": "Art",
       "story": "On this day",
-      "question": "On this day in 1871, which tragic opera composed by Giuseppe Verdi made its grand premiere at the Khedivial Opera House in Cairo?",
-      "options": ["Rigoletto", "Nabucco", "Aida", "La Traviata"],
+      "question": "Born on this day in 1911, which French-American artist is celebrated for her large-scale sculpture installations, such as her famous spider statues?",
+      "options": [
+        "Francesca Eastwood",
+        "Elizabeth Debicki",
+        "Louise Bourgeois",
+        "Dina Eastwood"
+      ],
       "answerIndex": 2,
-      "explanation": "Verdi's four-act opera Aida debuted in Egypt on 24 December 1871, conducted by Giovanni Bottesini.",
-      "context": "On this day in 1871: Aida, an opera by Giuseppe Verdi, made its debut in Cairo, Egypt.\nAida (1871 tragic opera by Giuseppe Verdi): Aida is a tragic opera in four acts by Giuseppe Verdi to an Italian libretto by Antonio Ghislanzoni. Set in the Old Kingdom of Egypt, it was commissioned by Cairo's Khedivial Opera House and had its première there on 24 December 1871, in a performance conducted by Giovanni Bottesini.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Aida"
+      "explanation": "Louise Bourgeois was a renowned French-American visual artist famous for her monumental sculpture works and installations.",
+      "context": "On this day in 1911: Louise Bourgeois, French-American sculptor and painter (died 2010)\nLouise Bourgeois (French-American artist (1911–2010)): Louise Joséphine Bourgeois was a French-American artist. Although she is best known for her large-scale sculpture and installation art, Bourgeois was also a prolific painter and printmaker.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Louise_Bourgeois"
     },
     {
-      "id": "2026-12-24-popular-13-q6",
+      "id": "2026-12-25-popular-25-q6",
       "category": "Film",
       "story": "Most read",
-      "question": "Which iconic actor plays the central role of William Munny in the 1992 revisionist Western film Unforgiven?",
+      "question": "Which 1946 classic film, directed by Frank Capra, took inspiration from the short story 'The Greatest Gift' by Philip Van Doren Stern?",
       "options": [
-        "Gene Hackman",
-        "Morgan Freeman",
-        "Clint Eastwood",
-        "Richard Harris"
+        "Home Alone",
+        "Flags of Our Fathers",
+        "It's a Wonderful Life",
+        "Love Actually"
       ],
       "answerIndex": 2,
-      "explanation": "Clint Eastwood both directed and starred in Unforgiven, taking on the role of former outlaw William Munny.",
-      "context": "Unforgiven (1992 film by Clint Eastwood): Unforgiven is a 1992 American revisionist Western film produced and directed by Clint Eastwood from a screenplay by David Webb Peoples. It stars Eastwood as William Munny, an aging outlaw and killer who takes on one more job years after he turned to farming. The film co-stars Gene Hackman, Morgan Freeman, and Richard Harris.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Unforgiven"
+      "explanation": "Capra's holiday fantasy drama was adapted from Stern's self-published short story 'The Greatest Gift'.",
+      "context": "It's a Wonderful Life (1946 American film directed by Frank Capra): It's a Wonderful Life is a 1946 American Christmas fantasy drama film directed, produced, and co-written by Frank Capra. It is based on the short story and booklet \"The Greatest Gift\", self-published by Philip Van Doren Stern in 1943, which itself is loosely based on the 1843 Charles Dickens novella A Christmas Carol.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life"
     },
     {
-      "id": "2026-12-24-popular-10-q5",
-      "category": "Science",
+      "id": "2026-12-25-popular-24-q5",
+      "category": "Music",
       "story": "Most read",
-      "question": "In computer networking, which application layer protocol provides the core foundation for data communication across the World Wide Web?",
-      "options": ["HTTP", "IMAP", "FTP", "SMTP"],
-      "answerIndex": 0,
-      "explanation": "HTTP is the foundational application layer protocol used for transferring hypermedia and hypertext documents on the World Wide Web.",
-      "context": "HTTP (Application layer protocol): HTTP is an application layer protocol in the Internet protocol suite for distributed, collaborative, hypermedia information systems. HTTP is the foundation of data communication for the World Wide Web, where hypertext documents include hyperlinks to other resources that the user can easily access, for example by a mouse click or by tapping the screen in a web browser.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/HTTP"
-    },
-    {
-      "id": "2026-12-24-popular-21-q8",
-      "category": "Literature",
-      "story": "Most read",
-      "question": "The 2004 sports drama film Million Dollar Baby was based on stories from which collection written by F.X. Toole?",
+      "question": "Which son of Clint Eastwood studied film at university before pursuing a career as a jazz bassist and composer?",
       "options": [
-        "On the Ropes",
-        "Rope Burns: Stories from the Corner",
-        "The Cutman's Tale",
-        "Shadow Boxing"
+        "Cédric Doumbé",
+        "Kyle Eastwood",
+        "Scott Eastwood",
+        "Nitesh Tiwari"
       ],
       "answerIndex": 1,
-      "explanation": "Paul Haggis adapted the film's screenplay from the 2000 book Rope Burns: Stories from the Corner, written by fight manager Jerry Boyd under the pseudonym F.X. Toole.",
-      "context": "Million Dollar Baby (2004 film by Clint Eastwood): Million Dollar Baby is a 2004 American sports drama film directed, co-produced, scored by and starring Clint Eastwood and written by Paul Haggis. It is based on stories from the 2000 collection Rope Burns: Stories from the Corner by F.X. Toole, the pen name of fight manager and cutman Jerry Boyd, and also stars Hilary Swank and Morgan Freeman.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Million_Dollar_Baby"
+      "explanation": "Kyle Eastwood studied film for two years before becoming a session musician, solo jazz bassist, and film composer.",
+      "context": "Kyle Eastwood (American jazz bassist and composer (born 1968)): Kyle Eastwood is an American jazz bassist, film composer and actor. He studied film at the University of Southern California for two years before embarking on a music career. After becoming a session player in the early 1990s and leading his own quartet, he released his first solo album, From There to Here, in 1998. His album The View from Here was released in 2013 by Jazz Village. In addition to his solo albums, Eastwood composed music for nine of his father Clint Eastwood's films.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kyle_Eastwood"
     },
     {
-      "id": "2026-12-24-popular-5-q1",
-      "category": "TV",
+      "id": "2026-12-25-popular-10-q2",
+      "category": "Science",
       "story": "Most read",
-      "question": "Which long-running daytime soap opera featured actress Frances Fisher playing the role of Detective Deborah Saxon between 1976 and 1981?",
+      "question": "Which international partner organisation is NOT one of the five space agencies operating the International Space Station?",
       "options": [
-        "The Edge of Night",
-        "All My Children",
-        "General Hospital",
-        "Days of Our Lives"
+        "JAXA (Japan)",
+        "CSA (Canada)",
+        "Roscosmos (Russia)",
+        "ISRO (India)"
       ],
-      "answerIndex": 0,
-      "explanation": "Frances Fisher kicked off her screen career on television by playing Detective Deborah Saxon in the ABC soap opera The Edge of Night.",
-      "context": "Frances Fisher (American actress (born 1952)): Frances Louise Fisher is an American actress. She began her career in theater and later starred as Detective Deborah Saxon in the ABC daytime soap opera The Edge of Night (1976–1981). In film, she is known for her roles in Unforgiven (1992), Titanic (1997), True Crime (1999), House of Sand and Fog (2003), Laws of Attraction (2004), The Kingdom (2007), In the Valley of Elah (2007), Jolene (2008), The Lincoln Lawyer (2011), and The Host (2013).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Frances_Fisher"
+      "answerIndex": 3,
+      "explanation": "The station is jointly run by five agencies: NASA, Roscosmos, ESA, JAXA, and CSA.",
+      "context": "International Space Station (Modular space station in low Earth orbit): The International Space Station (ISS) is a space station in low Earth orbit (LEO). It is the product of the International Space Station program and is operated by five partner space agencies: NASA, Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada). It is the first space station built, maintained and crewed through international cooperation, and the largest human spacecraft ever constructed.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/International_Space_Station"
+    },
+    {
+      "id": "2026-12-25-popular-28-q7",
+      "category": "Geography",
+      "story": "Most read",
+      "question": "In transport planning, what term describes the phenomenon where expanding road capacity leads to increased car usage rather than solving traffic congestion?",
+      "options": [
+        "Congestion pricing",
+        "Latent capacity",
+        "Induced demand",
+        "Traffic diversion"
+      ],
+      "answerIndex": 2,
+      "explanation": "Induced demand is the theory that providing additional roadway capacity prompts more people to drive, keeping congestion levels high.",
+      "context": "Induced demand (Phenomenon in which supply increases lead to a cycle of increased consumption): In transportation planning, induced demand, also called \"induced traffic\" or consumption of road capacity, is a hypothesis that traffic decongestant infrastructure incentivizes greater automobile usage and, thus, traffic persists despite increased infrastructure. Induced demand has become important in the debate over the expansion of transportation systems, and is often used as an argument against increasing roadway traffic capacity as a cure for congestion.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Induced_demand"
     }
   ]
 }
