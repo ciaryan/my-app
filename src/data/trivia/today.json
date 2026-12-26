@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T06:57:44.727Z",
-  "model": "gemini-3.6-flash, gemini-3.8-flash",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T06:33:02.624Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,84 +11,69 @@
   },
   "questions": [
     {
-      "id": "2026-12-25-birth-155-q13",
-      "category": "Art",
+      "id": "2026-12-26-event-37-q2",
+      "category": "Sport",
       "story": "On this day",
-      "question": "Born on this day in 1911, which French-American artist is celebrated for her large-scale sculpture installations, such as her famous spider statues?",
+      "question": "On this day in 1860, which two teams met in South Yorkshire to contest the world's oldest ongoing football fixture, known as the Rules derby?",
       "options": [
-        "Francesca Eastwood",
-        "Elizabeth Debicki",
-        "Louise Bourgeois",
-        "Dina Eastwood"
-      ],
-      "answerIndex": 2,
-      "explanation": "Louise Bourgeois was a renowned French-American visual artist famous for her monumental sculpture works and installations.",
-      "context": "On this day in 1911: Louise Bourgeois, French-American sculptor and painter (died 2010)\nLouise Bourgeois (French-American artist (1911–2010)): Louise Joséphine Bourgeois was a French-American artist. Although she is best known for her large-scale sculpture and installation art, Bourgeois was also a prolific painter and printmaker.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Louise_Bourgeois"
-    },
-    {
-      "id": "2026-12-25-popular-25-q6",
-      "category": "Film",
-      "story": "Most read",
-      "question": "Which 1946 classic film, directed by Frank Capra, took inspiration from the short story 'The Greatest Gift' by Philip Van Doren Stern?",
-      "options": [
-        "Home Alone",
-        "Flags of Our Fathers",
-        "It's a Wonderful Life",
-        "Love Actually"
-      ],
-      "answerIndex": 2,
-      "explanation": "Capra's holiday fantasy drama was adapted from Stern's self-published short story 'The Greatest Gift'.",
-      "context": "It's a Wonderful Life (1946 American film directed by Frank Capra): It's a Wonderful Life is a 1946 American Christmas fantasy drama film directed, produced, and co-written by Frank Capra. It is based on the short story and booklet \"The Greatest Gift\", self-published by Philip Van Doren Stern in 1943, which itself is loosely based on the 1843 Charles Dickens novella A Christmas Carol.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life"
-    },
-    {
-      "id": "2026-12-25-popular-24-q5",
-      "category": "Music",
-      "story": "Most read",
-      "question": "Which son of Clint Eastwood studied film at university before pursuing a career as a jazz bassist and composer?",
-      "options": [
-        "Cédric Doumbé",
-        "Kyle Eastwood",
-        "Scott Eastwood",
-        "Nitesh Tiwari"
-      ],
-      "answerIndex": 1,
-      "explanation": "Kyle Eastwood studied film for two years before becoming a session musician, solo jazz bassist, and film composer.",
-      "context": "Kyle Eastwood (American jazz bassist and composer (born 1968)): Kyle Eastwood is an American jazz bassist, film composer and actor. He studied film at the University of Southern California for two years before embarking on a music career. After becoming a session player in the early 1990s and leading his own quartet, he released his first solo album, From There to Here, in 1998. His album The View from Here was released in 2013 by Jazz Village. In addition to his solo albums, Eastwood composed music for nine of his father Clint Eastwood's films.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kyle_Eastwood"
-    },
-    {
-      "id": "2026-12-25-popular-10-q2",
-      "category": "Science",
-      "story": "Most read",
-      "question": "Which international partner organisation is NOT one of the five space agencies operating the International Space Station?",
-      "options": [
-        "JAXA (Japan)",
-        "CSA (Canada)",
-        "Roscosmos (Russia)",
-        "ISRO (India)"
+        "Aston Villa and Birmingham City",
+        "Notts County and Forest",
+        "Sheffield Wednesday and Sheffield United",
+        "Sheffield F.C. and Hallam F.C."
       ],
       "answerIndex": 3,
-      "explanation": "The station is jointly run by five agencies: NASA, Roscosmos, ESA, JAXA, and CSA.",
-      "context": "International Space Station (Modular space station in low Earth orbit): The International Space Station (ISS) is a space station in low Earth orbit (LEO). It is the product of the International Space Station program and is operated by five partner space agencies: NASA, Roscosmos (Russia), ESA (Europe), JAXA (Japan), and CSA (Canada). It is the first space station built, maintained and crewed through international cooperation, and the largest human spacecraft ever constructed.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/International_Space_Station"
+      "explanation": "The inaugural Rules derby took place on 26 December 1860, pitting Sheffield F.C. against Hallam F.C. in the oldest match in football history.",
+      "context": "On this day in 1860: First Rules derby is held between Sheffield F.C. and Hallam F.C., the oldest football fixture in the world.\nRules derby (Football rivalry between Sheffield F.C. and Hallam F.C.): The Rules derby is a football derby contested between Sheffield F.C. and Hallam F.C., two historic football clubs from Sheffield, South Yorkshire, England.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rules_derby"
     },
     {
-      "id": "2026-12-25-popular-28-q7",
-      "category": "Geography",
+      "id": "2026-12-26-popular-7-q7",
+      "category": "Film",
       "story": "Most read",
-      "question": "In transport planning, what term describes the phenomenon where expanding road capacity leads to increased car usage rather than solving traffic congestion?",
+      "question": "Which screenwriter wrote the script for David Fincher's 2026 standalone sequel film The Further Mis-Adventures of Cliff Booth?",
       "options": [
-        "Congestion pricing",
-        "Latent capacity",
-        "Induced demand",
-        "Traffic diversion"
+        "Brian K. Vaughan",
+        "Quentin Tarantino",
+        "John Hughes",
+        "Sjón"
       ],
+      "answerIndex": 1,
+      "explanation": "Quentin Tarantino wrote the script for the spin-off feature centered around character Cliff Booth.",
+      "context": "The Further Mis-Adventures of Cliff Booth (2026 film by David Fincher): The Further Mis-Adventures of Cliff Booth is a 2026 American crime comedy drama film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a standalone sequel and spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+    },
+    {
+      "id": "2026-12-26-popular-13-q9",
+      "category": "Music",
+      "story": "Most read",
+      "question": "Which 1966 Beach Boys album contains the track \"That's Not Me\", written by Brian Wilson and Tony Asher?",
+      "options": ["Endless Summer", "Surfer Girl", "Pet Sounds", "Wild Honey"],
       "answerIndex": 2,
-      "explanation": "Induced demand is the theory that providing additional roadway capacity prompts more people to drive, keeping congestion levels high.",
-      "context": "Induced demand (Phenomenon in which supply increases lead to a cycle of increased consumption): In transportation planning, induced demand, also called \"induced traffic\" or consumption of road capacity, is a hypothesis that traffic decongestant infrastructure incentivizes greater automobile usage and, thus, traffic persists despite increased infrastructure. Induced demand has become important in the debate over the expansion of transportation systems, and is often used as an argument against increasing roadway traffic capacity as a cure for congestion.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Induced_demand"
+      "explanation": "\"That's Not Me\" is a featured track on the Beach Boys' critically acclaimed 1966 studio album Pet Sounds.",
+      "context": "That's Not Me (The Beach Boys song) (1966 song by the Beach Boys): \"That's Not Me\" is a song by the American rock band the Beach Boys from their 1966 album Pet Sounds. Written by Brian Wilson and Tony Asher, it is distinguished for its sophisticated harmonic structure and its sudden shifts in mood and instrumental textures. Owing to its relatively sparse orchestration, it is the track on Pet Sounds that most closely resembles a conventional rock song.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/That's_Not_Me_(The_Beach_Boys_song)"
+    },
+    {
+      "id": "2026-12-26-popular-2-q5",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Which television network created the fantasy adaptation of the Harry Potter book series developed by Francesca Gardiner?",
+      "options": ["HBO", "BBC", "Netflix", "Amazon Prime"],
+      "answerIndex": 0,
+      "explanation": "HBO developed the television adaptation of J. K. Rowling's Harry Potter books, marking the franchise's second major screen adaptation.",
+      "context": "Harry Potter (TV series) (HBO fantasy television series): Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film & TV, Heyday Television, and Warner Bros.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+    },
+    {
+      "id": "2026-12-26-popular-9-q8",
+      "category": "Art",
+      "story": "Most read",
+      "question": "Before its shutdown, which social media application helped Jake Paul launch his online career in 2013, eventually earning him over 5 million followers?",
+      "options": ["Tumblr", "MySpace", "TikTok", "Vine"],
+      "answerIndex": 3,
+      "explanation": "Jake Paul started posting videos on Vine in September 2013, garnering over 5.3 million followers before the service was discontinued.",
+      "context": "Jake Paul (American influencer and professional boxer (born 1997)): Jake Joseph Paul is an American professional boxer, influencer, and former actor. He began his career posting videos on Vine in September 2013 and had amassed 5.3 million followers and 2 billion views before the app was discontinued. He launched his YouTube channel, Jake Paul, in May 2014, dedicated to vlogs and was ranked by Forbes as one of the highest-paid YouTube creators of the 2010s and 2020s.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jake_Paul"
     }
   ]
 }
