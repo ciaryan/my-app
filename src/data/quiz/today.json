@@ -1,99 +1,93 @@
 {
   "version": 1,
-  "date": "2026-12-24",
-  "newsDate": "2026-12-23",
-  "generatedAt": "2026-12-24T06:15:36.954Z",
-  "model": "gemini-3.5-flash",
+  "date": "2026-12-28",
+  "newsDate": "2026-12-27",
+  "generatedAt": "2026-12-28T06:42:10.599Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
-    "revisionIds": [1393084998, 1393035785],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+    "revisionIds": [1393650408, 1393615192],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-22-19-q8",
-      "category": "Sports",
-      "story": "Expansion of the NBA",
-      "question": "Nancy Walton Laurie and her husband Bill were granted an NBA expansion team set to begin play in which season?",
-      "options": ["2030–31", "2027–28", "2028–29", "2029–30"],
+      "id": "2026-12-27-10-q4",
+      "category": "Law and crime",
+      "story": "Trial of Sheikh Hasina",
+      "question": "Chief prosecutors in Bangladesh have declared that former Prime Minister Sheikh Hasina will be arrested if she returns from her exile in which neighbouring nation?",
+      "options": ["Nepal", "Pakistan", "Myanmar", "India"],
       "answerIndex": 3,
-      "explanation": "Basketball executives approved the couple's bid to launch a new franchise starting in the 2029–30 basketball campaign.",
-      "context": "Expansion of the NBA: The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
-      "topicUrl": "https://en.wikipedia.org/wiki/Expansion_of_the_NBA",
+      "explanation": "Bangladeshi officials confirmed that Sheikh Hasina, currently living in exile in India, faces immediate detention if she steps back into the country.",
+      "context": "Trial of Sheikh Hasina: Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "topicUrl": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029"
+        "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
       }
     },
     {
-      "id": "2026-12-23-1-q12",
+      "id": "2026-12-27-5-q1",
       "category": "Armed conflicts and attacks",
-      "story": "Middle Eastern crisis > 2026 Iran war > 2026 Strait of Hormuz crisis",
-      "question": "Four commercial oil tankers were damaged by naval mines near which strategic maritime choke point?",
-      "options": [
-        "Bab-el-Mandeb",
-        "Strait of Malacca",
-        "Suez Canal",
-        "Strait of Hormuz"
-      ],
-      "answerIndex": 3,
-      "explanation": "Naval forces reported that four vessels caught fire following mine strikes close to the Strait of Hormuz.",
-      "context": "Middle Eastern crisis > 2026 Iran war > 2026 Strait of Hormuz crisis: The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+      "story": "Sudanese civil war > 2026 Blue Nile campaign",
+      "question": "Which nation recently declared Ethiopia an aggressor state following alleged cross-border attacks by opposition militia forces?",
+      "options": ["Somalia", "Sudan", "Eritrea", "South Sudan"],
+      "answerIndex": 1,
+      "explanation": "Sudan officially labeled Ethiopia an aggressor state after claiming that Rapid Support Forces fighters launched cross-border raids from inside Ethiopian territory.",
+      "context": "Sudanese civil war > 2026 Blue Nile campaign: Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign",
       "readMore": {
-        "publisher": "Al Jazeera",
-        "url": "https://aje.news/uocksi?update=5271828"
+        "publisher": "AFP via Euronews",
+        "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
       }
     },
     {
-      "id": "2026-12-23-13-q2",
-      "category": "Health and environment",
-      "story": "",
-      "question": "Which South American nation ordered the closure of the Los Bronces mine after toxic runoff threatened its capital city's water supply?",
-      "options": ["Chile", "Colombia", "Peru", "Argentina"],
-      "answerIndex": 0,
-      "explanation": "Mining officials in Chile ordered the site to remain closed until safety standards are met after acidic wastewater polluted a local river tributary.",
-      "context": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the Mapocho River, contaminating Santiago's drinking water.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
-      "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill"
-      }
-    },
-    {
-      "id": "2026-12-23-16-q5",
+      "id": "2026-12-27-15-q8",
       "category": "Politics and elections",
-      "story": "2026 Philippine vice presidential confirmation",
-      "question": "The parliament of which Asian country confirmed senator Tito Sotto as its new vice president?",
-      "options": ["Philippines", "Indonesia", "Thailand", "Malaysia"],
-      "answerIndex": 0,
-      "explanation": "Lawmakers in the Philippines approved Tito Sotto to replace former vice president Sara Duterte following her impeachment.",
-      "context": "2026 Philippine vice presidential confirmation: The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation",
+      "story": "2027 Haitian general election",
+      "question": "The electoral body of which Caribbean country excluded several former leaders, including Michel Martelly, from its preliminary candidate list for the upcoming presidential race?",
+      "options": ["Jamaica", "Dominican Republic", "Haiti", "Cuba"],
+      "answerIndex": 2,
+      "explanation": "Haiti's electoral authority approved 19 presidential candidates while barring high-profile figures such as former president Michel Martelly from the list.",
+      "context": "2027 Haitian general election: The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse, and former acting prime minister Claude Joseph from its preliminary list.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "topicUrl": "https://en.wikipedia.org/wiki/2027_Haitian_general_election",
       "readMore": {
         "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+        "url": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
       }
     },
     {
-      "id": "2026-12-23-15-q4",
-      "category": "International relations",
-      "story": "Saudi Arabia–Yemen relations",
-      "question": "Which nation provided nearly $60 million in financial support to Yemen to help stabilize its economy and public institutions?",
-      "options": ["Saudi Arabia", "Oman", "United Arab Emirates", "Qatar"],
+      "id": "2026-12-27-11-q5",
+      "category": "Law and crime",
+      "story": "",
+      "question": "Which island nation reversed its ban on holiday festive celebrations at holiday resorts following criticism from the United States?",
+      "options": ["Maldives", "Mauritius", "Sri Lanka", "Seychelles"],
       "answerIndex": 0,
-      "explanation": "Saudi Arabia granted funding worth 224 million SAR to Yemen's recognized government to bolster state institutions.",
-      "context": "Saudi Arabia–Yemen relations: Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
-      "topicUrl": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_relations",
+      "explanation": "The government of the Maldives rolled back planned restrictions on Christmas and New Year festivities for tourists after receiving pushback from US officials.",
+      "context": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
       "readMore": {
-        "publisher": "Al Arabiya",
-        "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen"
+        "publisher": "AFP via Malay Mail",
+        "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
+      }
+    },
+    {
+      "id": "2026-12-27-16-q9",
+      "category": "Politics and elections",
+      "story": "",
+      "question": "Ministers from the Barisan Nasional coalition agreed to remain in Prime Minister Anwar Ibrahim's cabinet following an intervention by the king of which country?",
+      "options": ["Thailand", "Malaysia", "Indonesia", "Brunei"],
+      "answerIndex": 1,
+      "explanation": "Despite earlier withdrawing support, Barisan Nasional ministers agreed to stay in the Malaysian government on the instructions of King Ibrahim Iskandar.",
+      "context": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "readMore": {
+        "publisher": "AFP via The Manila Times",
+        "url": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880"
       }
     }
   ]
