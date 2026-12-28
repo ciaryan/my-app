@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T09:25:35.331Z",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T10:18:46.206Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,79 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-27-birth-201-q11",
-      "category": "Science",
+      "id": "2026-12-28-selected-23-q12",
+      "category": "Royalty",
       "story": "On this day",
-      "question": "Born on this day in 1822, which French scientist is celebrated for his breakthroughs in vaccination and microbial fermentation?",
-      "options": [
-        "Pierre Curie",
-        "René Laennec",
-        "Antoine Lavoisier",
-        "Louis Pasteur"
-      ],
-      "answerIndex": 3,
-      "explanation": "Louis Pasteur was born on 27 December 1822 and became internationally celebrated for establishing principles of immunization and pasteurisation.",
-      "context": "On this day in 1822: Louis Pasteur, French chemist and microbiologist (died 1895)\nLouis Pasteur (French chemist, pharmacist and microbiologist (1822–1895)): Louis Pasteur was a Catholic French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was named after him.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+      "question": "On this day in 484, Alaric II succeeded his father Euric as king of which ancient people?",
+      "options": ["Ostrogoths", "Visigoths", "Franks", "Vandals"],
+      "answerIndex": 1,
+      "explanation": "Alaric II became the King of the Visigoths on 28 December 484 following the death of his father, Euric.",
+      "context": "On this day in 484: Alaric II (depicted) succeeded his father Euric as King of the Visigoths.\nAlaric II (King of the Visigoths from 484 until 507): Alaric II was the King of the Visigoths from 484 until his death. He succeeded his father Euric as King of the Visigoths in Toulouse on 28 December 484; he was the great-grandson of the more famous Alaric I, who sacked Rome in 410. He established his capital at Aire-sur-l'Adour in Aquitaine.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alaric_II"
     },
     {
-      "id": "2026-12-27-popular-18-q5",
+      "id": "2026-12-28-popular-19-q7",
       "category": "Film",
       "story": "Most read",
-      "question": "Who co-wrote the 2011 sci-fi comedy film Paul alongside his frequent acting partner Simon Pegg?",
+      "question": "Which actor, who studied at Harvard and LAMDA, earned three Tony Awards and seven Emmy Awards throughout his career?",
       "options": [
-        "Martin Freeman",
-        "Joe Cornish",
-        "Nick Frost",
-        "Edgar Wright"
-      ],
-      "answerIndex": 2,
-      "explanation": "Nick Frost co-starred in and co-wrote the 2011 road-trip comedy Paul with his longtime screen collaborator Simon Pegg.",
-      "context": "Nick Frost (English actor, comedian and screenwriter (born 1972)): Nicholas John Frost is an English actor, comedian and screenwriter. He has appeared in the Three Flavours Cornetto trilogy of films, consisting of Shaun of the Dead (2004), Hot Fuzz (2007), and The World's End (2013), and the television comedy Spaced (1999–2001). He also appeared in Joe Cornish's film Attack the Block (2011). He co-starred in the 2011 film Paul, which he co-wrote with his friend and frequent collaborator Simon Pegg.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Nick_Frost"
-    },
-    {
-      "id": "2026-12-27-popular-12-q3",
-      "category": "Music",
-      "story": "Most read",
-      "question": "Heavy metal musician Zakk Wylde is famous for his long tenure as the lead guitarist for which legendary rock performer?",
-      "options": [
-        "Alice Cooper",
-        "Rob Halford",
-        "Ozzy Osbourne",
-        "Ronnie James Dio"
-      ],
-      "answerIndex": 2,
-      "explanation": "Zakk Wylde gained fame as the lead guitarist playing with Ozzy Osbourne before forming his own group, Black Label Society.",
-      "context": "Zakk Wylde (American rock musician (born 1967)): Zachary Phillip Wylde is an American musician. He is best known as the lead guitarist for Ozzy Osbourne and as the founder, lead guitarist, lead singer, songwriter and producer of the heavy metal band Black Label Society.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Zakk_Wylde"
-    },
-    {
-      "id": "2026-12-27-popular-8-q9",
-      "category": "History",
-      "story": "Most read",
-      "question": "Originally celebrated as a day to distribute donations to those in need, which traditional holiday takes place annually on 26 December?",
-      "options": ["Candlemas", "Epiphany", "Boxing Day", "St Andrew's Day"],
-      "answerIndex": 2,
-      "explanation": "Boxing Day, also referred to as Offering Day, is a traditional holiday celebrated across the Commonwealth the day after Christmas.",
-      "context": "Boxing Day (British-origin holiday on 26 December): Boxing Day, also known as Offering Day, is a holiday celebrated on 26 December, the day after Christmas Day. Boxing Day was once a day to donate gifts to those in need, but it has evolved to become a part of Christmas festivities. It originated in the United Kingdom and is celebrated in several Commonwealth nations. The attached bank holiday or public holiday may take place on 27 or 28 December if necessary to ensure it falls on a weekday.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Boxing_Day"
-    },
-    {
-      "id": "2026-12-27-popular-34-q6",
-      "category": "Literature",
-      "story": "Most read",
-      "question": "Under what pseudonym does British author J. K. Rowling publish her ongoing Cormoran Strike crime novels?",
-      "options": [
-        "Julian Barnes",
-        "Robert Galbraith",
-        "James Oliver",
-        "Richard Bachman"
+        "Sylvester Stallone",
+        "John Lithgow",
+        "Denzel Washington",
+        "Nick Cannon"
       ],
       "answerIndex": 1,
-      "explanation": "Alongside her best-selling Harry Potter series, J. K. Rowling writes the Cormoran Strike detective stories under the pen name Robert Galbraith.",
-      "context": "J. K. Rowling (British author (born 1965)): Joanne Rowling, better known by her pen name J. K. Rowling, is a British author, philanthropist, producer and screenwriter. She is best known for writing Harry Potter, a seven-volume fantasy series about a young wizard and the best-selling book series in history, with over 600 million copies sold. She also writes Cormoran Strike, an ongoing crime fiction series, under the alias Robert Galbraith.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/J._K._Rowling"
+      "explanation": "John Lithgow studied at Harvard University and LAMDA before enjoying a decorated career that includes seven Emmy Awards and three Tony Awards.",
+      "context": "John Lithgow (American actor (born 1945)): John Arthur Lithgow is an American actor. He studied at Harvard University and the London Academy of Music and Dramatic Art before becoming known for his diverse work on stage and screen. He has received numerous accolades including four Actor Awards, seven Emmy Awards, two Golden Globes, a Laurence Olivier Award, and three Tony Awards, as well as nominations for two Academy Awards, a British Academy Television Award and four Grammy Awards.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Lithgow"
+    },
+    {
+      "id": "2026-12-28-popular-9-q1",
+      "category": "TV",
+      "story": "Most read",
+      "question": "Which English actress began her television career as a teenager on the CBBC action series M.I. High?",
+      "options": ["Janet McTeer", "Bel Powley", "Lily Collins", "Emma Watson"],
+      "answerIndex": 1,
+      "explanation": "Bel Powley's early acting career included starring as a teenager in CBBC's action-focused programme M.I. High from 2007 to 2008.",
+      "context": "Bel Powley (British actress (born 1992)): Isobel Dorothy Powley Booth is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. High (2007–2008).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bel_Powley"
+    },
+    {
+      "id": "2026-12-28-popular-16-q9",
+      "category": "Art",
+      "story": "Most read",
+      "question": "Before launching a successful career on screen, which actress's performances drew heavily on her formal background in dance training?",
+      "options": [
+        "Bel Powley",
+        "Lily Collins",
+        "Elizabeth Debicki",
+        "Emma Watson"
+      ],
+      "answerIndex": 2,
+      "explanation": "Elizabeth Debicki's acting work is known for drawing on her dance training, focusing on body posture and detailed movement.",
+      "context": "Elizabeth Debicki (Australian actress (born 1990)): Elizabeth Debicki is an Australian actress. Known for her work on screen and stage, her performances draw on dance training, with close attention to physical detail, posture and movement. Her accolades include a Primetime Emmy Award, a Golden Globe, a Trophée Chopard and three AACTA Awards, in addition to a nomination for a BAFTA Award.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
+    },
+    {
+      "id": "2026-12-28-popular-30-q8",
+      "category": "Sport",
+      "story": "Most read",
+      "question": "Former American football player John Tuggle spent his single NFL season as a running back for which team?",
+      "options": [
+        "New York Jets",
+        "Buffalo Bills",
+        "Dallas Cowboys",
+        "New York Giants"
+      ],
+      "answerIndex": 3,
+      "explanation": "John Tuggle played one season in the National Football League for the New York Giants after being selected as the final pick in the 1983 draft.",
+      "context": "John Tuggle (American football player (1961–1986)): John Davis Tuggle was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/John_Tuggle"
     }
   ]
 }
