@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T10:18:46.206Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T10:04:50.116Z",
+  "model": "gemini-3.8-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,74 +11,64 @@
   },
   "questions": [
     {
-      "id": "2026-12-28-selected-23-q12",
+      "id": "2026-12-29-event-25-q11",
       "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 484, Alaric II succeeded his father Euric as king of which ancient people?",
-      "options": ["Ostrogoths", "Visigoths", "Franks", "Vandals"],
+      "question": "On this day in 1874, a military coup in Sagunto brought an end to the First Spanish Republic and restored the monarchy under which king?",
+      "options": ["Amadeo I", "Alfonso XII", "Juan Carlos I", "Ferdinand VII"],
       "answerIndex": 1,
-      "explanation": "Alaric II became the King of the Visigoths on 28 December 484 following the death of his father, Euric.",
-      "context": "On this day in 484: Alaric II (depicted) succeeded his father Euric as King of the Visigoths.\nAlaric II (King of the Visigoths from 484 until 507): Alaric II was the King of the Visigoths from 484 until his death. He succeeded his father Euric as King of the Visigoths in Toulouse on 28 December 484; he was the great-grandson of the more famous Alaric I, who sacked Rome in 410. He established his capital at Aire-sur-l'Adour in Aquitaine.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Alaric_II"
+      "explanation": "On 29 December 1874, General Arsenio Martínez Campos led a coup that ended the First Republic and restored the Bourbon throne under Prince Alfonso.",
+      "context": "On this day in 1874: The military coup of Gen. Martinez Campos in Sagunto ends the failed First Spanish Republic and the monarchy is restored as Prince Alfonso is proclaimed King of Spain.\nArsenio Martínez Campos (Spanish general and politician (1831–1900)): Arsenio Martínez-Campos y Antón, was a Spanish officer who rose against the First Spanish Republic in a military revolution in 1874 and restored Spain's Bourbon dynasty. Later, he became Captain-General of Cuba where he was tasked with stopping pro-independence rebels.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arsenio_Mart%C3%ADnez_Campos"
     },
     {
-      "id": "2026-12-28-popular-19-q7",
+      "id": "2026-12-29-popular-32-q9",
       "category": "Film",
       "story": "Most read",
-      "question": "Which actor, who studied at Harvard and LAMDA, earned three Tony Awards and seven Emmy Awards throughout his career?",
-      "options": [
-        "Sylvester Stallone",
-        "John Lithgow",
-        "Denzel Washington",
-        "Nick Cannon"
-      ],
-      "answerIndex": 1,
-      "explanation": "John Lithgow studied at Harvard University and LAMDA before enjoying a decorated career that includes seven Emmy Awards and three Tony Awards.",
-      "context": "John Lithgow (American actor (born 1945)): John Arthur Lithgow is an American actor. He studied at Harvard University and the London Academy of Music and Dramatic Art before becoming known for his diverse work on stage and screen. He has received numerous accolades including four Actor Awards, seven Emmy Awards, two Golden Globes, a Laurence Olivier Award, and three Tony Awards, as well as nominations for two Academy Awards, a British Academy Television Award and four Grammy Awards.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/John_Lithgow"
+      "question": "Which American filmmaker helmed the historical feature films The Witch, The Lighthouse, and Nosferatu?",
+      "options": ["Jordan Peele", "Ari Aster", "Robert Eggers", "David Lowery"],
+      "answerIndex": 2,
+      "explanation": "Robert Eggers is acclaimed for his period horror and folklore films including The Witch, The Lighthouse, and Nosferatu.",
+      "context": "Robert Eggers (American filmmaker (born 1983)): Robert Houston Eggers is an American filmmaker. He is best known for writing and directing the films The Witch (2015), The Lighthouse (2019), The Northman (2022), Nosferatu (2024), and Werwulf (2026). His films are set before the 20th century and noted for their historical authenticity and blending of gothic horror, folklore, and mythology.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Eggers"
     },
     {
-      "id": "2026-12-28-popular-9-q1",
+      "id": "2026-12-29-popular-15-q1",
+      "category": "Music",
+      "story": "Most read",
+      "question": "Which Canadian-American singer-songwriter achieved enduring pop hits with tracks such as 'Diana', 'Lonely Boy', and 'Put Your Head on My Shoulder'?",
+      "options": ["Paul Anka", "Bobby Vinton", "Neil Sedaka", "Frankie Avalon"],
+      "answerIndex": 0,
+      "explanation": "Paul Anka rose to fame with major hits including 'Diana', 'Lonely Boy', and 'Put Your Head on My Shoulder'.",
+      "context": "Paul Anka (Canadian and American singer and actor (born 1941)): Paul Albert Anka is a Canadian and American singer-songwriter and actor. His songs include \"Diana\", \"You Are My Destiny\", \"Lonely Boy\", \"Put Your Head on My Shoulder\" and \"(You're) Having My Baby\".",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Paul_Anka"
+    },
+    {
+      "id": "2026-12-29-popular-24-q2",
       "category": "TV",
       "story": "Most read",
-      "question": "Which English actress began her television career as a teenager on the CBBC action series M.I. High?",
-      "options": ["Janet McTeer", "Bel Powley", "Lily Collins", "Emma Watson"],
-      "answerIndex": 1,
-      "explanation": "Bel Powley's early acting career included starring as a teenager in CBBC's action-focused programme M.I. High from 2007 to 2008.",
-      "context": "Bel Powley (British actress (born 1992)): Isobel Dorothy Powley Booth is an English actress. Born and raised in London, Powley was educated at Holland Park School. She began acting as a teenager on television, starring on the CBBC action television series M.I. High (2007–2008).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Bel_Powley"
-    },
-    {
-      "id": "2026-12-28-popular-16-q9",
-      "category": "Art",
-      "story": "Most read",
-      "question": "Before launching a successful career on screen, which actress's performances drew heavily on her formal background in dance training?",
+      "question": "Which young actress was selected to play Hermione Granger in the 2026 HBO television adaptation of Harry Potter?",
       "options": [
-        "Bel Powley",
-        "Lily Collins",
-        "Elizabeth Debicki",
-        "Emma Watson"
+        "Ruby Stokes",
+        "Amita Suman",
+        "Arabella Stanton",
+        "Mia McKenna-Bruce"
       ],
       "answerIndex": 2,
-      "explanation": "Elizabeth Debicki's acting work is known for drawing on her dance training, focusing on body posture and detailed movement.",
-      "context": "Elizabeth Debicki (Australian actress (born 1990)): Elizabeth Debicki is an Australian actress. Known for her work on screen and stage, her performances draw on dance training, with close attention to physical detail, posture and movement. Her accolades include a Primetime Emmy Award, a Golden Globe, a Trophée Chopard and three AACTA Awards, in addition to a nomination for a BAFTA Award.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
+      "explanation": "Arabella Stanton, who previously starred in the West End production of Matilda the Musical, was cast as Hermione Granger.",
+      "context": "Arabella Stanton (British actress (born 2014)): Arabella Stanton is a British actress best known for playing Hermione Granger in HBO's television series Harry Potter (2026–) and Matilda Wormwood in the West End's Matilda the Musical (2023–2024).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Arabella_Stanton"
     },
     {
-      "id": "2026-12-28-popular-30-q8",
-      "category": "Sport",
+      "id": "2026-12-29-popular-3-q6",
+      "category": "Geography",
       "story": "Most read",
-      "question": "Former American football player John Tuggle spent his single NFL season as a running back for which team?",
-      "options": [
-        "New York Jets",
-        "Buffalo Bills",
-        "Dallas Cowboys",
-        "New York Giants"
-      ],
+      "question": "The island nation of Cuba shares maritime borders across surrounding waters, situated directly west of which Caribbean territory?",
+      "options": ["Puerto Rico", "Martinique", "Jamaica", "Hispaniola"],
       "answerIndex": 3,
-      "explanation": "John Tuggle played one season in the National Football League for the New York Giants after being selected as the final pick in the 1983 draft.",
-      "context": "John Tuggle (American football player (1961–1986)): John Davis Tuggle was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/John_Tuggle"
+      "explanation": "Cuba is located in the Caribbean directly west of the island of Hispaniola and east of Mexico's Yucatán Peninsula.",
+      "context": "Cuba (Country in the Caribbean): Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cuba"
     }
   ]
 }
