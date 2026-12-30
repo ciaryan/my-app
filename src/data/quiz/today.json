@@ -1,93 +1,102 @@
 {
   "version": 1,
-  "date": "2026-12-28",
-  "newsDate": "2026-12-27",
-  "generatedAt": "2026-12-28T06:42:10.599Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-30",
+  "newsDate": "2026-12-29",
+  "generatedAt": "2026-12-30T06:44:36.913Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
-    "revisionIds": [1393650408, 1393615192],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+    "revisionIds": [1393985148, 1394002883],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-27-10-q4",
-      "category": "Law and crime",
-      "story": "Trial of Sheikh Hasina",
-      "question": "Chief prosecutors in Bangladesh have declared that former Prime Minister Sheikh Hasina will be arrested if she returns from her exile in which neighbouring nation?",
-      "options": ["Nepal", "Pakistan", "Myanmar", "India"],
+      "id": "2026-12-29-15-q9",
+      "category": "Politics and elections",
+      "story": "",
+      "question": "The formal enthronement of the 10th Jebtsundamba Khutuktu took place at Gandantegchinlen Monastery in which country?",
+      "options": ["Bhutan", "Nepal", "India", "Mongolia"],
       "answerIndex": 3,
-      "explanation": "Bangladeshi officials confirmed that Sheikh Hasina, currently living in exile in India, faces immediate detention if she steps back into the country.",
-      "context": "Trial of Sheikh Hasina: Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
-      "topicUrl": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina",
+      "explanation": "The religious leader was enthroned in Ulaanbaatar, prompting neighbouring China to ask Mongolia to resist the Dalai Lama's influence.",
+      "context": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+        "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
       }
     },
     {
-      "id": "2026-12-27-5-q1",
-      "category": "Armed conflicts and attacks",
-      "story": "Sudanese civil war > 2026 Blue Nile campaign",
-      "question": "Which nation recently declared Ethiopia an aggressor state following alleged cross-border attacks by opposition militia forces?",
-      "options": ["Somalia", "Sudan", "Eritrea", "South Sudan"],
-      "answerIndex": 1,
-      "explanation": "Sudan officially labeled Ethiopia an aggressor state after claiming that Rapid Support Forces fighters launched cross-border raids from inside Ethiopian territory.",
-      "context": "Sudanese civil war > 2026 Blue Nile campaign: Sudan declares Ethiopia as an aggressor state, stating that units of the Rapid Support Forces had conducted attacks at the Gallabat–Metemma border from Ethiopian territory.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign",
-      "readMore": {
-        "publisher": "AFP via Euronews",
-        "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
-      }
-    },
-    {
-      "id": "2026-12-27-15-q8",
-      "category": "Politics and elections",
-      "story": "2027 Haitian general election",
-      "question": "The electoral body of which Caribbean country excluded several former leaders, including Michel Martelly, from its preliminary candidate list for the upcoming presidential race?",
-      "options": ["Jamaica", "Dominican Republic", "Haiti", "Cuba"],
-      "answerIndex": 2,
-      "explanation": "Haiti's electoral authority approved 19 presidential candidates while barring high-profile figures such as former president Michel Martelly from the list.",
-      "context": "2027 Haitian general election: The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse, and former acting prime minister Claude Joseph from its preliminary list.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
-      "topicUrl": "https://en.wikipedia.org/wiki/2027_Haitian_general_election",
-      "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
-      }
-    },
-    {
-      "id": "2026-12-27-11-q5",
+      "id": "2026-12-29-11-q5",
       "category": "Law and crime",
       "story": "",
-      "question": "Which island nation reversed its ban on holiday festive celebrations at holiday resorts following criticism from the United States?",
-      "options": ["Maldives", "Mauritius", "Sri Lanka", "Seychelles"],
-      "answerIndex": 0,
-      "explanation": "The government of the Maldives rolled back planned restrictions on Christmas and New Year festivities for tourists after receiving pushback from US officials.",
-      "context": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "question": "Lawmakers in Kyrgyzstan advanced legislation to outlaw surrogacy for which group, introducing heavy prison terms for breaches?",
+      "options": [
+        "Non-residents without property",
+        "Foreign nationals",
+        "People over forty",
+        "Unmarried couples"
+      ],
+      "answerIndex": 1,
+      "explanation": "A parliamentary committee in Kyrgyzstan backed a ban preventing foreigners from using surrogacy services, following the discovery of dozens of babies at a house in Bishkek.",
+      "context": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
       "readMore": {
-        "publisher": "AFP via Malay Mail",
-        "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
+        "publisher": "AFP via France 24",
+        "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
       }
     },
     {
-      "id": "2026-12-27-16-q9",
-      "category": "Politics and elections",
-      "story": "",
-      "question": "Ministers from the Barisan Nasional coalition agreed to remain in Prime Minister Anwar Ibrahim's cabinet following an intervention by the king of which country?",
-      "options": ["Thailand", "Malaysia", "Indonesia", "Brunei"],
-      "answerIndex": 1,
-      "explanation": "Despite earlier withdrawing support, Barisan Nasional ministers agreed to stay in the Malaysian government on the instructions of King Ibrahim Iskandar.",
-      "context": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "id": "2026-12-29-3-q2",
+      "category": "Armed conflicts and attacks",
+      "story": "Operation Southern Spear > 2026 United States fuel blockade on Cuba > 2026 United States attack on Cuba",
+      "question": "Which aviation authority relaxed its restrictions on flights heading to and from Cuba following strikes in the region?",
+      "options": [
+        "Civil Aviation Authority",
+        "Transport Canada",
+        "Federal Aviation Administration",
+        "European Union Aviation Safety Agency"
+      ],
+      "answerIndex": 2,
+      "explanation": "The US Federal Aviation Administration chose to scale down flight restrictions to Cuba after strikes took place earlier.",
+      "context": "Operation Southern Spear > 2026 United States fuel blockade on Cuba > 2026 United States attack on Cuba: The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
       "readMore": {
-        "publisher": "AFP via The Manila Times",
-        "url": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880"
+        "publisher": "Miami Herald",
+        "url": "https://www.miamiherald.com/news/business/article318773303.html"
+      }
+    },
+    {
+      "id": "2026-12-29-6-q3",
+      "category": "Business and economy",
+      "story": "",
+      "question": "The labour department of which country intervened to halt both planned layoffs at AirAsia and an impending pilot strike?",
+      "options": ["Indonesia", "Thailand", "Malaysia", "Philippines"],
+      "answerIndex": 3,
+      "explanation": "Authorities in the Philippines stepped in to suspend 235 staff redundancies and a planned walkout by pilots at AirAsia Philippines.",
+      "context": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+      "readMore": {
+        "publisher": "ABS-CBN News",
+        "url": "https://www.abs-cbn.com/news/business/2026/12/29/dole-stops-impending-termination-of-airasia-pilots-fas-1605"
+      }
+    },
+    {
+      "id": "2026-12-29-14-q8",
+      "category": "Politics and elections",
+      "story": "International adoption of South Korean children",
+      "question": "Which country reported that 2026 would conclude without a single overseas adoption of a child to a non-relative for the first time in 70 years?",
+      "options": ["South Korea", "China", "Vietnam", "Japan"],
+      "answerIndex": 0,
+      "explanation": "South Korea's welfare ministry announced that following state control over adoptions and international treaty ratification, no foreign non-relative adoptions were approved in 2026.",
+      "context": "International adoption of South Korean children: The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+      "topicUrl": "https://en.wikipedia.org/wiki/International_adoption_of_South_Korean_children",
+      "readMore": {
+        "publisher": "AP",
+        "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
       }
     }
   ]
