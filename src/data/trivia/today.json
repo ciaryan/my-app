@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:04:50.116Z",
-  "model": "gemini-3.8-flash, gemini-3.6-flash",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:06:16.016Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,64 +11,84 @@
   },
   "questions": [
     {
-      "id": "2026-12-29-event-25-q11",
+      "id": "2026-12-30-event-29-q4",
       "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1874, a military coup in Sagunto brought an end to the First Spanish Republic and restored the monarchy under which king?",
-      "options": ["Amadeo I", "Alfonso XII", "Juan Carlos I", "Ferdinand VII"],
+      "question": "On this day in 1916, for which ruler and his wife Queen Zita was the final coronation of a Hungarian monarch performed?",
+      "options": [
+        "King Leopold II",
+        "King Charles IV",
+        "King Ferdinand I",
+        "King Franz Joseph I"
+      ],
       "answerIndex": 1,
-      "explanation": "On 29 December 1874, General Arsenio Martínez Campos led a coup that ended the First Republic and restored the Bourbon throne under Prince Alfonso.",
-      "context": "On this day in 1874: The military coup of Gen. Martinez Campos in Sagunto ends the failed First Spanish Republic and the monarchy is restored as Prince Alfonso is proclaimed King of Spain.\nArsenio Martínez Campos (Spanish general and politician (1831–1900)): Arsenio Martínez-Campos y Antón, was a Spanish officer who rose against the First Spanish Republic in a military revolution in 1874 and restored Spain's Bourbon dynasty. Later, he became Captain-General of Cuba where he was tasked with stopping pro-independence rebels.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Arsenio_Mart%C3%ADnez_Campos"
+      "explanation": "The last coronation ceremony of a Hungarian monarch took place in 1916 for King Charles IV and Queen Zita.",
+      "context": "On this day in 1916: The last coronation in Hungary is performed for King Charles IV and Queen Zita.\nCoronation of the Hungarian monarch (Legitimation ceremony in the Kingdom of Hungary): The coronation of the Hungarian monarch was a ceremony in which the king or queen of the Kingdom of Hungary was formally crowned and invested with regalia. It corresponded to the coronation ceremonies in other European monarchies.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Coronation_of_the_Hungarian_monarch"
     },
     {
-      "id": "2026-12-29-popular-32-q9",
+      "id": "2026-12-30-popular-20-q13",
       "category": "Film",
       "story": "Most read",
-      "question": "Which American filmmaker helmed the historical feature films The Witch, The Lighthouse, and Nosferatu?",
-      "options": ["Jordan Peele", "Ari Aster", "Robert Eggers", "David Lowery"],
-      "answerIndex": 2,
-      "explanation": "Robert Eggers is acclaimed for his period horror and folklore films including The Witch, The Lighthouse, and Nosferatu.",
-      "context": "Robert Eggers (American filmmaker (born 1983)): Robert Houston Eggers is an American filmmaker. He is best known for writing and directing the films The Witch (2015), The Lighthouse (2019), The Northman (2022), Nosferatu (2024), and Werwulf (2026). His films are set before the 20th century and noted for their historical authenticity and blending of gothic horror, folklore, and mythology.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Eggers"
+      "question": "Which filmmaker directed the 2026 action-adventure film Jumanji: Open World?",
+      "options": [
+        "Francis Lawrence",
+        "Denis Villeneuve",
+        "Robert Eggers",
+        "Jake Kasdan"
+      ],
+      "answerIndex": 3,
+      "explanation": "Jake Kasdan directed and co-wrote Jumanji: Open World, the fifth entry in the franchise.",
+      "context": "Jumanji: Open World (2026 film by Jake Kasdan): Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg. It is the fifth and final installment in the Jumanji film series and the sequel to Jumanji: The Next Level (2019).",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
-      "id": "2026-12-29-popular-15-q1",
+      "id": "2026-12-30-popular-19-q7",
       "category": "Music",
       "story": "Most read",
-      "question": "Which Canadian-American singer-songwriter achieved enduring pop hits with tracks such as 'Diana', 'Lonely Boy', and 'Put Your Head on My Shoulder'?",
-      "options": ["Paul Anka", "Bobby Vinton", "Neil Sedaka", "Frankie Avalon"],
-      "answerIndex": 0,
-      "explanation": "Paul Anka rose to fame with major hits including 'Diana', 'Lonely Boy', and 'Put Your Head on My Shoulder'.",
-      "context": "Paul Anka (Canadian and American singer and actor (born 1941)): Paul Albert Anka is a Canadian and American singer-songwriter and actor. His songs include \"Diana\", \"You Are My Destiny\", \"Lonely Boy\", \"Put Your Head on My Shoulder\" and \"(You're) Having My Baby\".",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Paul_Anka"
+      "question": "Which American alternative rock group was formed in 1988 following the departure of Kendra Smith from the band Opal?",
+      "options": [
+        "The Velvet Underground",
+        "Mazzy Star",
+        "Cowboy Junkies",
+        "Galaxie 500"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mazzy Star formed in Santa Monica when vocalist Hope Sandoval joined David Roback after the breakup of Opal.",
+      "context": "Mazzy Star (American alternative rock band): Mazzy Star was an American alternative rock band formed in 1988 in Santa Monica, California, from remnants of the group Opal. Founding member David Roback's friend Hope Sandoval became the group's vocalist when Kendra Smith left Opal.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mazzy_Star"
     },
     {
-      "id": "2026-12-29-popular-24-q2",
+      "id": "2026-12-30-popular-35-q1",
       "category": "TV",
       "story": "Most read",
-      "question": "Which young actress was selected to play Hermione Granger in the 2026 HBO television adaptation of Harry Potter?",
+      "question": "Which English actor portrays Draco Malfoy in the 2026 HBO television adaptation of Harry Potter?",
       "options": [
-        "Ruby Stokes",
-        "Amita Suman",
-        "Arabella Stanton",
-        "Mia McKenna-Bruce"
+        "Dominic McLaughlin",
+        "Aaron Taylor-Johnson",
+        "Paapa Essiedu",
+        "Lox Pratt"
       ],
-      "answerIndex": 2,
-      "explanation": "Arabella Stanton, who previously starred in the West End production of Matilda the Musical, was cast as Hermione Granger.",
-      "context": "Arabella Stanton (British actress (born 2014)): Arabella Stanton is a British actress best known for playing Hermione Granger in HBO's television series Harry Potter (2026–) and Matilda Wormwood in the West End's Matilda the Musical (2023–2024).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Arabella_Stanton"
+      "answerIndex": 3,
+      "explanation": "Lox Pratt was cast as Draco Malfoy in the HBO television series, having previously starred as Jack Merridew in Lord of the Flies.",
+      "context": "Lox Pratt (English actor (born 2011)): Lachlan \"Lox\" Pratt is a British actor. He portrayed Jack Merridew in the BBC television adaptation of Lord of the Flies and as of 2026, portrays Draco Malfoy in HBO's Harry Potter television series.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lox_Pratt"
     },
     {
-      "id": "2026-12-29-popular-3-q6",
-      "category": "Geography",
+      "id": "2026-12-30-popular-21-q10",
+      "category": "Sport",
       "story": "Most read",
-      "question": "The island nation of Cuba shares maritime borders across surrounding waters, situated directly west of which Caribbean territory?",
-      "options": ["Puerto Rico", "Martinique", "Jamaica", "Hispaniola"],
-      "answerIndex": 3,
-      "explanation": "Cuba is located in the Caribbean directly west of the island of Hispaniola and east of Mexico's Yucatán Peninsula.",
-      "context": "Cuba (Country in the Caribbean): Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Cuba"
+      "question": "Which English darts player achieved three consecutive WDF women's world championships?",
+      "options": [
+        "Beau Greaves",
+        "Fallon Sherrock",
+        "Trina Gulliver",
+        "Lisa Ashton"
+      ],
+      "answerIndex": 0,
+      "explanation": "Beau Greaves is a three-time WDF Women's World Champion and has also established a dominant record in the PDC Women's Series.",
+      "context": "Beau Greaves (English darts player (born 2004)): Beau Greaves is an English professional darts player who competes in Professional Darts Corporation (PDC) events and previously competed in World Darts Federation (WDF) and British Darts Organisation (BDO) events. She is a three-time women's world champion, having won three consecutive WDF World Darts Championship titles. She is a three-time Women's World Matchplay champion and has won a record 61 PDC Women's Series titles.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Beau_Greaves"
     }
   ]
 }
