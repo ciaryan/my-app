@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T07:06:16.016Z",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T07:11:13.689Z",
+  "model": "gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
     "url": "https://en.wikipedia.org/wiki/Main_Page",
@@ -11,84 +11,79 @@
   },
   "questions": [
     {
-      "id": "2026-12-30-event-29-q4",
+      "id": "2026-12-31-selected-15-q11",
       "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1916, for which ruler and his wife Queen Zita was the final coronation of a Hungarian monarch performed?",
-      "options": [
-        "King Leopold II",
-        "King Charles IV",
-        "King Ferdinand I",
-        "King Franz Joseph I"
-      ],
-      "answerIndex": 1,
-      "explanation": "The last coronation ceremony of a Hungarian monarch took place in 1916 for King Charles IV and Queen Zita.",
-      "context": "On this day in 1916: The last coronation in Hungary is performed for King Charles IV and Queen Zita.\nCoronation of the Hungarian monarch (Legitimation ceremony in the Kingdom of Hungary): The coronation of the Hungarian monarch was a ceremony in which the king or queen of the Kingdom of Hungary was formally crowned and invested with regalia. It corresponded to the coronation ceremonies in other European monarchies.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Coronation_of_the_Hungarian_monarch"
+      "question": "On this day in 1857, Queen Victoria chose which logging town to become the new capital of the British colony of Canada?",
+      "options": ["Toronto", "Quebec City", "Ottawa", "Montreal"],
+      "answerIndex": 2,
+      "explanation": "Queen Victoria selected Ottawa, which was a small logging community at the time, as the capital of Canada.",
+      "context": "On this day in 1857: Queen Victoria announced the choice of Ottawa , then a small logging town, to be the capital of the British colony of Canada.\nQueen Victoria (Queen of the United Kingdom from 1837 to 1901): Victoria was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria"
     },
     {
-      "id": "2026-12-30-popular-20-q13",
+      "id": "2026-12-31-popular-1-q1",
       "category": "Film",
       "story": "Most read",
-      "question": "Which filmmaker directed the 2026 action-adventure film Jumanji: Open World?",
+      "question": "Which actor plays the lead role of Victor von Doom, also known as Doctor Doom, in the 2026 film Avengers: Doomsday?",
       "options": [
-        "Francis Lawrence",
-        "Denis Villeneuve",
-        "Robert Eggers",
-        "Jake Kasdan"
+        "Chris Evans",
+        "Mark Ruffalo",
+        "Robert Downey Jr.",
+        "Benedict Cumberbatch"
       ],
-      "answerIndex": 3,
-      "explanation": "Jake Kasdan directed and co-wrote Jumanji: Open World, the fifth entry in the franchise.",
-      "context": "Jumanji: Open World (2026 film by Jake Kasdan): Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg. It is the fifth and final installment in the Jumanji film series and the sequel to Jumanji: The Next Level (2019).",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
+      "answerIndex": 2,
+      "explanation": "Robert Downey Jr. leads the ensemble cast of Avengers: Doomsday playing the iconic villain Doctor Doom.",
+      "context": "Avengers: Doomsday (2026 Marvel Studios film): Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-      "id": "2026-12-30-popular-19-q7",
+      "id": "2026-12-31-popular-29-q5",
       "category": "Music",
       "story": "Most read",
-      "question": "Which American alternative rock group was formed in 1988 following the departure of Kendra Smith from the band Opal?",
+      "question": "American musician Hope Sandoval is best known as the lead vocalist of which alternative rock band?",
       "options": [
-        "The Velvet Underground",
-        "Mazzy Star",
-        "Cowboy Junkies",
-        "Galaxie 500"
-      ],
-      "answerIndex": 1,
-      "explanation": "Mazzy Star formed in Santa Monica when vocalist Hope Sandoval joined David Roback after the breakup of Opal.",
-      "context": "Mazzy Star (American alternative rock band): Mazzy Star was an American alternative rock band formed in 1988 in Santa Monica, California, from remnants of the group Opal. Founding member David Roback's friend Hope Sandoval became the group's vocalist when Kendra Smith left Opal.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Mazzy_Star"
-    },
-    {
-      "id": "2026-12-30-popular-35-q1",
-      "category": "TV",
-      "story": "Most read",
-      "question": "Which English actor portrays Draco Malfoy in the 2026 HBO television adaptation of Harry Potter?",
-      "options": [
-        "Dominic McLaughlin",
-        "Aaron Taylor-Johnson",
-        "Paapa Essiedu",
-        "Lox Pratt"
+        "The Cranberries",
+        "Cocteau Twins",
+        "Portishead",
+        "Mazzy Star"
       ],
       "answerIndex": 3,
-      "explanation": "Lox Pratt was cast as Draco Malfoy in the HBO television series, having previously starred as Jack Merridew in Lord of the Flies.",
-      "context": "Lox Pratt (English actor (born 2011)): Lachlan \"Lox\" Pratt is a British actor. He portrayed Jack Merridew in the BBC television adaptation of Lord of the Flies and as of 2026, portrays Draco Malfoy in HBO's Harry Potter television series.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lox_Pratt"
+      "explanation": "Hope Sandoval rose to prominence as the lead singer of the group Mazzy Star.",
+      "context": "Hope Sandoval (American singer (born 1966)): Hope Sandoval is an American singer and songwriter. She was the lead singer of Mazzy Star and is the lead singer of Hope Sandoval & the Warm Inventions.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hope_Sandoval"
     },
     {
-      "id": "2026-12-30-popular-21-q10",
+      "id": "2026-12-31-popular-10-q3",
+      "category": "History",
+      "story": "Most read",
+      "question": "Fidel Castro served as the prime minister of Cuba for 17 years before transitioning into which role in 1976?",
+      "options": [
+        "Ambassador",
+        "Foreign Minister",
+        "General Secretary",
+        "President"
+      ],
+      "answerIndex": 3,
+      "explanation": "After serving as prime minister starting in 1959, Fidel Castro was president of Cuba from 1976 until 2008.",
+      "context": "Fidel Castro (Leader of Cuba from 1959 to 2008): Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2008. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and business were nationalized, and socialist reforms were implemented throughout society.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+      "id": "2026-12-31-popular-20-q7",
       "category": "Sport",
       "story": "Most read",
-      "question": "Which English darts player achieved three consecutive WDF women's world championships?",
+      "question": "Draymond Green has won four NBA championships playing for which professional basketball team?",
       "options": [
-        "Beau Greaves",
-        "Fallon Sherrock",
-        "Trina Gulliver",
-        "Lisa Ashton"
+        "Boston Celtics",
+        "Los Angeles Lakers",
+        "Chicago Bulls",
+        "Golden State Warriors"
       ],
-      "answerIndex": 0,
-      "explanation": "Beau Greaves is a three-time WDF Women's World Champion and has also established a dominant record in the PDC Women's Series.",
-      "context": "Beau Greaves (English darts player (born 2004)): Beau Greaves is an English professional darts player who competes in Professional Darts Corporation (PDC) events and previously competed in World Darts Federation (WDF) and British Darts Organisation (BDO) events. She is a three-time women's world champion, having won three consecutive WDF World Darts Championship titles. She is a three-time Women's World Matchplay champion and has won a record 61 PDC Women's Series titles.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Beau_Greaves"
+      "answerIndex": 3,
+      "explanation": "Draymond Green is a four-time NBA champion forward playing for the Golden State Warriors.",
+      "context": "Draymond Green (American basketball player (born 1990)): Draymond Jamal Green is an American professional basketball player for the Golden State Warriors of the National Basketball Association (NBA). Green, who plays primarily at the power forward position, is a four-time NBA champion, a four-time NBA All-Star, a two-time member of the All-NBA Team, and a two-time Olympic gold medalist.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Draymond_Green"
     }
   ]
 }
