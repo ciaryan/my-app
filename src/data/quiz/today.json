@@ -1,102 +1,104 @@
 {
   "version": 1,
-  "date": "2026-12-30",
-  "newsDate": "2026-12-29",
-  "generatedAt": "2026-12-30T06:44:36.913Z",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-31",
+  "newsDate": "2026-12-30",
+  "generatedAt": "2026-12-31T06:27:30.308Z",
+  "model": "gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
-    "revisionIds": [1393985148, 1394002883],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+    "revisionIds": [1394178047, 1394184561],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-29-15-q9",
-      "category": "Politics and elections",
-      "story": "",
-      "question": "The formal enthronement of the 10th Jebtsundamba Khutuktu took place at Gandantegchinlen Monastery in which country?",
-      "options": ["Bhutan", "Nepal", "India", "Mongolia"],
-      "answerIndex": 3,
-      "explanation": "The religious leader was enthroned in Ulaanbaatar, prompting neighbouring China to ask Mongolia to resist the Dalai Lama's influence.",
-      "context": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+      "id": "2026-12-30-7-q2",
+      "category": "Business and economy",
+      "story": "Energy crisis in Venezuela, Turkey–Venezuela relations > Zulia energy collapse",
+      "question": "A Turkish energy company sent a floating power plant barge to which South American nation to assist with severe electrical blackouts?",
+      "options": ["Venezuela", "Chile", "Brazil", "Colombia"],
+      "answerIndex": 0,
+      "explanation": "The floating power plant arrived in Lake Maracaibo to boost Venezuela's national grid following recurring blackout issues.",
+      "context": "Energy crisis in Venezuela, Turkey–Venezuela relations > Zulia energy collapse: The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "topicUrl": "https://en.wikipedia.org/wiki/Zulia_energy_collapse",
+      "readMore": {
+        "publisher": "Turkish Minute",
+        "url": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/"
+      }
+    },
+    {
+      "id": "2026-12-30-13-q5",
+      "category": "Law and crime",
+      "story": "2026 Binance hack",
+      "question": "According to intelligence reports, which country acquired an estimated $7 billion via cyberattacks on foreign businesses in 2026 to bypass sanctions?",
+      "options": ["Iran", "Russia", "North Korea", "China"],
+      "answerIndex": 2,
+      "explanation": "South Korean intelligence claimed that North Korea conducted extensive cryptocurrency thefts in 2026 to evade global trade sanctions.",
+      "context": "2026 Binance hack: The South Korean intelligence service reports that North Korea obtained an unprecedented US$7 billion in cryptocurrency through cyberattacks against foreign companies in 2026, including the alleged theft of $6 billion from Binance, to circumvent international sanctions.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026_Binance_hack",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+        "url": "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul"
       }
     },
     {
-      "id": "2026-12-29-11-q5",
-      "category": "Law and crime",
-      "story": "",
-      "question": "Lawmakers in Kyrgyzstan advanced legislation to outlaw surrogacy for which group, introducing heavy prison terms for breaches?",
-      "options": [
-        "Non-residents without property",
-        "Foreign nationals",
-        "People over forty",
-        "Unmarried couples"
-      ],
-      "answerIndex": 1,
-      "explanation": "A parliamentary committee in Kyrgyzstan backed a ban preventing foreigners from using surrogacy services, following the discovery of dozens of babies at a house in Bishkek.",
-      "context": "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
-      "readMore": {
-        "publisher": "AFP via France 24",
-        "url": "https://www.france24.com/en/live-news/20261229-kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country"
-      }
-    },
-    {
-      "id": "2026-12-29-3-q2",
+      "id": "2026-12-30-5-q7",
       "category": "Armed conflicts and attacks",
-      "story": "Operation Southern Spear > 2026 United States fuel blockade on Cuba > 2026 United States attack on Cuba",
-      "question": "Which aviation authority relaxed its restrictions on flights heading to and from Cuba following strikes in the region?",
-      "options": [
-        "Civil Aviation Authority",
-        "Transport Canada",
-        "Federal Aviation Administration",
-        "European Union Aviation Safety Agency"
-      ],
-      "answerIndex": 2,
-      "explanation": "The US Federal Aviation Administration chose to scale down flight restrictions to Cuba after strikes took place earlier.",
-      "context": "Operation Southern Spear > 2026 United States fuel blockade on Cuba > 2026 United States attack on Cuba: The Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-      "readMore": {
-        "publisher": "Miami Herald",
-        "url": "https://www.miamiherald.com/news/business/article318773303.html"
-      }
-    },
-    {
-      "id": "2026-12-29-6-q3",
-      "category": "Business and economy",
-      "story": "",
-      "question": "The labour department of which country intervened to halt both planned layoffs at AirAsia and an impending pilot strike?",
-      "options": ["Indonesia", "Thailand", "Malaysia", "Philippines"],
+      "story": "Russo-Ukrainian war > Prisoners of war in the Russo-Ukrainian war",
+      "question": "Russia and Ukraine agreed to a notable prisoner exchange along the Ukrainian border with which neighbouring country?",
+      "options": ["Poland", "Romania", "Moldova", "Belarus"],
       "answerIndex": 3,
-      "explanation": "Authorities in the Philippines stepped in to suspend 235 staff redundancies and a planned walkout by pilots at AirAsia Philippines.",
-      "context": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+      "explanation": "The two nations swapped 350 detainees each along the border shared between Ukraine and Belarus.",
+      "context": "Russo-Ukrainian war > Prisoners of war in the Russo-Ukrainian war: Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "topicUrl": "https://en.wikipedia.org/wiki/Prisoners_of_war_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
       "readMore": {
-        "publisher": "ABS-CBN News",
-        "url": "https://www.abs-cbn.com/news/business/2026/12/29/dole-stops-impending-termination-of-airasia-pilots-fas-1605"
+        "publisher": "Xinhua",
+        "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
       }
     },
     {
-      "id": "2026-12-29-14-q8",
-      "category": "Politics and elections",
-      "story": "International adoption of South Korean children",
-      "question": "Which country reported that 2026 would conclude without a single overseas adoption of a child to a non-relative for the first time in 70 years?",
-      "options": ["South Korea", "China", "Vietnam", "Japan"],
-      "answerIndex": 0,
-      "explanation": "South Korea's welfare ministry announced that following state control over adoptions and international treaty ratification, no foreign non-relative adoptions were approved in 2026.",
-      "context": "International adoption of South Korean children: The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
-      "topicUrl": "https://en.wikipedia.org/wiki/International_adoption_of_South_Korean_children",
+      "id": "2026-12-30-6-q1",
+      "category": "Arts and culture",
+      "story": "2026–2027 El Niño event",
+      "question": "Which major event in California was forced to postpone for the very first time in its history due to severe weather?",
+      "options": [
+        "The San Diego Comic-Con",
+        "Coachella",
+        "The Golden Globes",
+        "The Rose Parade"
+      ],
+      "answerIndex": 3,
+      "explanation": "Adverse weather conditions led to the historical first-time postponement of the famous Rose Parade in Pasadena.",
+      "context": "2026–2027 El Niño event: The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "topicUrl": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
       "readMore": {
-        "publisher": "AP",
-        "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
+      }
+    },
+    {
+      "id": "2026-12-30-11-q3",
+      "category": "Health and environment",
+      "story": "",
+      "question": "New European Union anti-deforestation rules came into force applying to large and medium-sized firms. What is the cutoff date after which products from newly cleared land are banned?",
+      "options": [
+        "31 December 2020",
+        "31 December 2022",
+        "31 December 2018",
+        "31 December 2015"
+      ],
+      "answerIndex": 0,
+      "explanation": "The EU's deforestation regulations restrict companies from trading commodities linked to land cleared after the final day of 2020.",
+      "context": "The European Union's regulation on deforestation takes effect for large and medium-sized companies, prohibiting trade in specified commodities sourced from land deforested after December 31, 2020.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/new-eu-deforestation-law-sparks-concern-among-small-farmers"
       }
     }
   ]
