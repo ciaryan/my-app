@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T07:11:13.689Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:36:06.971Z",
   "model": "gemini-3.5-flash",
   "source": {
     "name": "Wikipedia: most-read articles and On this day",
@@ -11,79 +11,74 @@
   },
   "questions": [
     {
-      "id": "2026-12-31-selected-15-q11",
+      "id": "2027-01-01-event-107-q12",
       "category": "Royalty",
       "story": "On this day",
-      "question": "On this day in 1857, Queen Victoria chose which logging town to become the new capital of the British colony of Canada?",
-      "options": ["Toronto", "Quebec City", "Ottawa", "Montreal"],
-      "answerIndex": 2,
-      "explanation": "Queen Victoria selected Ottawa, which was a small logging community at the time, as the capital of Canada.",
-      "context": "On this day in 1857: Queen Victoria announced the choice of Ottawa , then a small logging town, to be the capital of the British colony of Canada.\nQueen Victoria (Queen of the United Kingdom from 1837 to 1901): Victoria was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Victoria"
+      "question": "On this day in 1651, Charles II was crowned as king of which country at Scone Palace?",
+      "options": ["England", "Scotland", "Ireland", "France"],
+      "answerIndex": 1,
+      "explanation": "Charles II was crowned King of Scotland at Scone Palace on 1 January 1651, before later becoming King of England and Ireland following the Restoration.",
+      "context": "On this day in 1651: Charles II is crowned King of Scotland at Scone Palace.\nCharles II of England (King of England, Scotland, and Ireland from 1660 to 1685): Charles II was King of Scotland from 1649 until 1651 and King of England, Scotland, and Ireland from the 1660 Restoration of the monarchy until his death in 1685.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_II_of_England"
     },
     {
-      "id": "2026-12-31-popular-1-q1",
+      "id": "2027-01-01-popular-2-q1",
       "category": "Film",
       "story": "Most read",
-      "question": "Which actor plays the lead role of Victor von Doom, also known as Doctor Doom, in the 2026 film Avengers: Doomsday?",
+      "question": "Which actor takes on the main titular role in the 2026 Indian action thriller film King?",
       "options": [
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Robert Downey Jr.",
-        "Benedict Cumberbatch"
+        "Abhishek Bachchan",
+        "Shah Rukh Khan",
+        "Jackie Shroff",
+        "Anil Kapoor"
       ],
-      "answerIndex": 2,
-      "explanation": "Robert Downey Jr. leads the ensemble cast of Avengers: Doomsday playing the iconic villain Doctor Doom.",
-      "context": "Avengers: Doomsday (2026 Marvel Studios film): Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      "answerIndex": 1,
+      "explanation": "Shah Rukh Khan plays the title character in the film King, which was directed and co-written by Siddharth Anand.",
+      "context": "King (2026 film) (Indian film by Siddharth Anand): King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/King_(2026_film)"
     },
     {
-      "id": "2026-12-31-popular-29-q5",
+      "id": "2027-01-01-popular-12-q4",
       "category": "Music",
       "story": "Most read",
-      "question": "American musician Hope Sandoval is best known as the lead vocalist of which alternative rock band?",
+      "question": "Which traditional Scottish song, written by Robert Burns, is customary across the English-speaking world to sing at midnight on New Year's Eve?",
       "options": [
-        "The Cranberries",
-        "Cocteau Twins",
-        "Portishead",
-        "Mazzy Star"
+        "Auld Lang Syne",
+        "Flower of Scotland",
+        "Loch Lomond",
+        "Scots Wha Hae"
       ],
-      "answerIndex": 3,
-      "explanation": "Hope Sandoval rose to prominence as the lead singer of the group Mazzy Star.",
-      "context": "Hope Sandoval (American singer (born 1966)): Hope Sandoval is an American singer and songwriter. She was the lead singer of Mazzy Star and is the lead singer of Hope Sandoval & the Warm Inventions.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+      "answerIndex": 0,
+      "explanation": "\"Auld Lang Syne\" is traditionally sung around midnight on New Year's Eve to mark the end of the year.",
+      "context": "Auld Lang Syne (Robert Burns poem set to traditional melody): \"Auld Lang Syne\" is a Scottish song. In the English-speaking world, it is traditionally sung to bid farewell to the old year at the stroke of midnight on New Year's Eve, which is known as Hogmanay in Scotland. The song is also heard at funerals, graduations and as a farewell or ending to other occasions. Many branches of the Scouting movement use it to close jamborees and other functions.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
     },
     {
-      "id": "2026-12-31-popular-10-q3",
-      "category": "History",
-      "story": "Most read",
-      "question": "Fidel Castro served as the prime minister of Cuba for 17 years before transitioning into which role in 1976?",
-      "options": [
-        "Ambassador",
-        "Foreign Minister",
-        "General Secretary",
-        "President"
-      ],
-      "answerIndex": 3,
-      "explanation": "After serving as prime minister starting in 1959, Fidel Castro was president of Cuba from 1976 until 2008.",
-      "context": "Fidel Castro (Leader of Cuba from 1959 to 2008): Fidel Alejandro Castro Ruz was a Cuban revolutionary and politician who was the leader of Cuba from 1959 to 2008. He served as prime minister from 1959 to 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Ideologically a Marxist–Leninist and Cuban nationalist, under his administration, Cuba became a one-party communist state; industry and business were nationalized, and socialist reforms were implemented throughout society.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Fidel_Castro"
-    },
-    {
-      "id": "2026-12-31-popular-20-q7",
+      "id": "2027-01-01-popular-10-q3",
       "category": "Sport",
       "story": "Most read",
-      "question": "Draymond Green has won four NBA championships playing for which professional basketball team?",
+      "question": "Former sprinter Linford Christie is the only British male athlete to win 100 metres gold medals in all four major championships, including the Olympics, World Championships, Commonwealth Games, and which other competition?",
       "options": [
-        "Boston Celtics",
-        "Los Angeles Lakers",
-        "Chicago Bulls",
-        "Golden State Warriors"
+        "European Championships",
+        "Diamond League",
+        "Pan American Games",
+        "World Indoor Championships"
       ],
-      "answerIndex": 3,
-      "explanation": "Draymond Green is a four-time NBA champion forward playing for the Golden State Warriors.",
-      "context": "Draymond Green (American basketball player (born 1990)): Draymond Jamal Green is an American professional basketball player for the Golden State Warriors of the National Basketball Association (NBA). Green, who plays primarily at the power forward position, is a four-time NBA champion, a four-time NBA All-Star, a two-time member of the All-NBA Team, and a two-time Olympic gold medalist.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Draymond_Green"
+      "answerIndex": 0,
+      "explanation": "Christie won the 100 metres gold at the Olympic Games, World Championships, European Championships, and Commonwealth Games.",
+      "context": "Linford Christie (Jamaican-born British sprinter (born 1960)): Linford Christie is a Jamaican-born British former sprinter and athletics coach. He is the only British man to have won gold medals in the 100 metres at all four major competitions open to British athletes: the Olympic Games, the World Championships, the European Championships and the Commonwealth Games. He was the first European athlete to break the 10-second barrier in the 100 m and held the British record in the event for over 30 years.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Linford_Christie"
+    },
+    {
+      "id": "2027-01-01-popular-18-q6",
+      "category": "Geography",
+      "story": "Most read",
+      "question": "In Spain, a midnight tradition on New Year's Eve involves eating twelve of which fruit to bring in the new year?",
+      "options": ["Cherries", "Olives", "Grapes", "Figs"],
+      "answerIndex": 2,
+      "explanation": "The Spanish tradition of the Twelve Grapes involves consuming one grape on each stroke of the clock at midnight on 31 December.",
+      "context": "Twelve Grapes (Spanish New Year tradition): The Twelve Grapes is a Spanish tradition that consists of eating a grape with each of the twelve clock bell strikes at midnight of 31 December to welcome the New Year. Each grape and clock bell strike represents each of the coming twelve months.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Twelve_Grapes"
     }
   ]
 }

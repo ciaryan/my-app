@@ -2249,6 +2249,36 @@
       "date": "2026-12-31",
       "question": "Draymond Green has won four NBA championships playing for which professional basketball team?",
       "answer": "Golden State Warriors"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Charles_II_of_England",
+      "date": "2027-01-01",
+      "question": "On this day in 1651, Charles II was crowned as king of which country at Scone Palace?",
+      "answer": "Scotland"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "date": "2027-01-01",
+      "question": "Which actor takes on the main titular role in the 2026 Indian action thriller film King?",
+      "answer": "Shah Rukh Khan"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+      "date": "2027-01-01",
+      "question": "Which traditional Scottish song, written by Robert Burns, is customary across the English-speaking world to sing at midnight on New Year's Eve?",
+      "answer": "Auld Lang Syne"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linford_Christie",
+      "date": "2027-01-01",
+      "question": "Former sprinter Linford Christie is the only British male athlete to win 100 metres gold medals in all four major championships, including the Olympics, World Championships, Commonwealth Games, and which other competition?",
+      "answer": "European Championships"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Twelve_Grapes",
+      "date": "2027-01-01",
+      "question": "In Spain, a midnight tradition on New Year's Eve involves eating twelve of which fruit to bring in the new year?",
+      "answer": "Grapes"
     }
   ]
 }
