@@ -1,104 +1,95 @@
 {
   "version": 1,
-  "date": "2026-12-31",
-  "newsDate": "2026-12-30",
-  "generatedAt": "2026-12-31T06:27:30.308Z",
-  "model": "gemini-3.6-flash",
+  "date": "2027-01-01",
+  "newsDate": "2026-12-31",
+  "generatedAt": "2027-01-01T06:58:54.712Z",
+  "model": "gemini-3.8-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-    "revisionIds": [1394178047, 1394184561],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+    "revisionIds": [1394318930, 1394319909],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-30-7-q2",
-      "category": "Business and economy",
-      "story": "Energy crisis in Venezuela, Turkey–Venezuela relations > Zulia energy collapse",
-      "question": "A Turkish energy company sent a floating power plant barge to which South American nation to assist with severe electrical blackouts?",
-      "options": ["Venezuela", "Chile", "Brazil", "Colombia"],
-      "answerIndex": 0,
-      "explanation": "The floating power plant arrived in Lake Maracaibo to boost Venezuela's national grid following recurring blackout issues.",
-      "context": "Energy crisis in Venezuela, Turkey–Venezuela relations > Zulia energy collapse: The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/Zulia_energy_collapse",
-      "readMore": {
-        "publisher": "Turkish Minute",
-        "url": "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/"
-      }
-    },
-    {
-      "id": "2026-12-30-13-q5",
-      "category": "Law and crime",
-      "story": "2026 Binance hack",
-      "question": "According to intelligence reports, which country acquired an estimated $7 billion via cyberattacks on foreign businesses in 2026 to bypass sanctions?",
-      "options": ["Iran", "Russia", "North Korea", "China"],
-      "answerIndex": 2,
-      "explanation": "South Korean intelligence claimed that North Korea conducted extensive cryptocurrency thefts in 2026 to evade global trade sanctions.",
-      "context": "2026 Binance hack: The South Korean intelligence service reports that North Korea obtained an unprecedented US$7 billion in cryptocurrency through cyberattacks against foreign companies in 2026, including the alleged theft of $6 billion from Binance, to circumvent international sanctions.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026_Binance_hack",
-      "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul"
-      }
-    },
-    {
-      "id": "2026-12-30-5-q7",
+      "id": "2026-12-31-1-q1",
       "category": "Armed conflicts and attacks",
-      "story": "Russo-Ukrainian war > Prisoners of war in the Russo-Ukrainian war",
-      "question": "Russia and Ukraine agreed to a notable prisoner exchange along the Ukrainian border with which neighbouring country?",
-      "options": ["Poland", "Romania", "Moldova", "Belarus"],
-      "answerIndex": 3,
-      "explanation": "The two nations swapped 350 detainees each along the border shared between Ukraine and Belarus.",
-      "context": "Russo-Ukrainian war > Prisoners of war in the Russo-Ukrainian war: Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/Prisoners_of_war_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)",
+      "story": "Yemeni civil war > Red Sea crisis, Houthi–Saudi conflict",
+      "question": "Which body of water saw coalition forces clear dozens of naval mines deployed along commercial shipping lanes at the end of December 2026?",
+      "options": ["Persian Gulf", "Baltic Sea", "Red Sea", "Black Sea"],
+      "answerIndex": 2,
+      "explanation": "The Saudi-led coalition stated that mines placed by Houthi forces along major maritime routes in the southern Red Sea were disarmed.",
+      "context": "Yemeni civil war > Red Sea crisis, Houthi–Saudi conflict: The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+      "topicUrl": "https://en.wikipedia.org/wiki/Red_Sea_crisis",
       "readMore": {
-        "publisher": "Xinhua",
-        "url": "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html"
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
       }
     },
     {
-      "id": "2026-12-30-6-q1",
-      "category": "Arts and culture",
-      "story": "2026–2027 El Niño event",
-      "question": "Which major event in California was forced to postpone for the very first time in its history due to severe weather?",
-      "options": [
-        "The San Diego Comic-Con",
-        "Coachella",
-        "The Golden Globes",
-        "The Rose Parade"
-      ],
+      "id": "2026-12-30-8-q6",
+      "category": "Business and economy",
+      "story": "Economic policy of the second Trump administration > Somalia–United States relations",
+      "question": "Citing worries over terrorist financing, the United States signed an executive order blocking most money transfers directed to which African country?",
+      "options": ["Mali", "Eritrea", "Sudan", "Somalia"],
       "answerIndex": 3,
-      "explanation": "Adverse weather conditions led to the historical first-time postponement of the famous Rose Parade in Pasadena.",
-      "context": "2026–2027 El Niño event: The Rose Parade in Pasadena, California, United States, is postponed for the first time in its history due to bad weather.",
+      "explanation": "The US executive order halted the vast majority of financial remittances passing through or originating in the US bound for Somalia.",
+      "context": "Economic policy of the second Trump administration > Somalia–United States relations: U.S. president Trump signs an executive order prohibiting most money transfers to Somalia originating from or passing through the U.S., citing concerns over terrorist financing.",
       "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
-      "readMore": {
-        "publisher": "CNN",
-        "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
-      }
-    },
-    {
-      "id": "2026-12-30-11-q3",
-      "category": "Health and environment",
-      "story": "",
-      "question": "New European Union anti-deforestation rules came into force applying to large and medium-sized firms. What is the cutoff date after which products from newly cleared land are banned?",
-      "options": [
-        "31 December 2020",
-        "31 December 2022",
-        "31 December 2018",
-        "31 December 2015"
-      ],
-      "answerIndex": 0,
-      "explanation": "The EU's deforestation regulations restrict companies from trading commodities linked to land cleared after the final day of 2020.",
-      "context": "The European Union's regulation on deforestation takes effect for large and medium-sized companies, prohibiting trade in specified commodities sourced from land deforested after December 31, 2020.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "topicUrl": "https://en.wikipedia.org/wiki/Somalia%E2%80%93United_States_relations",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/new-eu-deforestation-law-sparks-concern-among-small-farmers"
+        "url": "https://www.afp.com/en/somalia-expresses-grave-concern-over-us-remittances-ban"
+      }
+    },
+    {
+      "id": "2026-12-30-15-q7",
+      "category": "Law and crime",
+      "story": "2022 Greek surveillance scandal",
+      "question": "Government ministers were barred from giving testimony during an appeals trial regarding the alleged use of Predator spyware in which European country?",
+      "options": ["Greece", "Italy", "Cyprus", "Spain"],
+      "answerIndex": 0,
+      "explanation": "The Greek administration cited national security concerns when preventing ministers and deputies from testifying over the Predator wiretapping scandal.",
+      "context": "2022 Greek surveillance scandal: The Greek government prohibits ministers and deputy ministers from testifying in an appeals trial concerning its alleged use of Predator spyware to monitor dozens of individuals, citing national security concerns. The government denies using the software.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "topicUrl": "https://en.wikipedia.org/wiki/2022_Greek_surveillance_scandal",
+      "readMore": {
+        "publisher": "AFP via RFI",
+        "url": "https://www.rfi.fr/en/middle-east/20261230-greece-bans-ministers-from-testifying-in-israeli-made-spyware-trial"
+      }
+    },
+    {
+      "id": "2026-12-31-4-q2",
+      "category": "Business and economy",
+      "story": "Economic policy of the second Trump administration > Rwanda–United States relations, South Africa–United States relations",
+      "question": "US President Donald Trump announced that preferential trade privileges under the African Growth and Opportunity Act would end for South Africa and which other nation?",
+      "options": ["Kenya", "Nigeria", "Rwanda", "Ghana"],
+      "answerIndex": 2,
+      "explanation": "Donald Trump signed a proclamation withdrawing trade benefits from both Rwanda and South Africa for failing to meet the scheme's criteria.",
+      "context": "Economic policy of the second Trump administration > Rwanda–United States relations, South Africa–United States relations: U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+      "topicUrl": "https://en.wikipedia.org/wiki/Rwanda%E2%80%93United_States_relations",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal"
+      }
+    },
+    {
+      "id": "2026-12-30-18-q8",
+      "category": "Law and crime",
+      "story": "Odebrecht case",
+      "question": "Ricardo Martinelli, who was sentenced in absentia to ten years behind bars for money laundering tied to the Odebrecht scandal, is the former president of which country?",
+      "options": ["Panama", "Guatemala", "Honduras", "Costa Rica"],
+      "answerIndex": 0,
+      "explanation": "A court in Panama handed down a ten-year prison sentence and an $11 million fine to the nation's former leader Ricardo Martinelli.",
+      "context": "Odebrecht case: A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company Odebrecht. Martinelli resides in Colombia under political asylum.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+      "topicUrl": "https://en.wikipedia.org/wiki/Odebrecht_case",
+      "readMore": {
+        "publisher": "AFP",
+        "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
       }
     }
   ]
