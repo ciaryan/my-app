@@ -1,95 +1,100 @@
 {
   "version": 1,
-  "date": "2027-01-01",
-  "newsDate": "2026-12-31",
-  "generatedAt": "2027-01-01T06:58:54.712Z",
-  "model": "gemini-3.8-flash",
+  "date": "2027-01-02",
+  "newsDate": "2027-01-01",
+  "generatedAt": "2027-01-02T09:17:28.619Z",
+  "model": "gemini-3.5-flash, gemini-3.6-flash",
   "source": {
     "name": "Wikipedia: Portal:Current events",
-    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
-    "revisionIds": [1394318930, 1394319909],
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+    "revisionIds": [1394500815, 1394476407],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "questions": [
     {
-      "id": "2026-12-31-1-q1",
-      "category": "Armed conflicts and attacks",
-      "story": "Yemeni civil war > Red Sea crisis, Houthi–Saudi conflict",
-      "question": "Which body of water saw coalition forces clear dozens of naval mines deployed along commercial shipping lanes at the end of December 2026?",
-      "options": ["Persian Gulf", "Baltic Sea", "Red Sea", "Black Sea"],
-      "answerIndex": 2,
-      "explanation": "The Saudi-led coalition stated that mines placed by Houthi forces along major maritime routes in the southern Red Sea were disarmed.",
-      "context": "Yemeni civil war > Red Sea crisis, Houthi–Saudi conflict: The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
-      "topicUrl": "https://en.wikipedia.org/wiki/Red_Sea_crisis",
-      "readMore": {
-        "publisher": "Reuters",
-        "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
-      }
-    },
-    {
-      "id": "2026-12-30-8-q6",
-      "category": "Business and economy",
-      "story": "Economic policy of the second Trump administration > Somalia–United States relations",
-      "question": "Citing worries over terrorist financing, the United States signed an executive order blocking most money transfers directed to which African country?",
-      "options": ["Mali", "Eritrea", "Sudan", "Somalia"],
+      "id": "2027-01-01-12-q1",
+      "category": "Arts and culture",
+      "story": "2027 in public domain",
+      "question": "Which iconic Disney character, along with classic films like Frankenstein and Dracula, officially entered the public domain on Public Domain Day in 2027?",
+      "options": ["Donald Duck", "Goofy", "Mickey Mouse", "Pluto"],
       "answerIndex": 3,
-      "explanation": "The US executive order halted the vast majority of financial remittances passing through or originating in the US bound for Somalia.",
-      "context": "Economic policy of the second Trump administration > Somalia–United States relations: U.S. president Trump signs an executive order prohibiting most money transfers to Somalia originating from or passing through the U.S., citing concerns over terrorist financing.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/Somalia%E2%80%93United_States_relations",
+      "explanation": "Works entering the public domain in 2027 include the early 1931 screen appearances of Frankenstein, Dracula, and Disney's famous canine, Pluto.",
+      "context": "2027 in public domain: Public Domain Day occurs in international copyright law. Works newly entering the public domain include the 1931 American films Frankenstein and Dracula, the first named appearance of the Disney character Pluto, and the first appearance of the French children's book character Babar the Elephant.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/2027_in_public_domain",
+      "readMore": {
+        "publisher": "Smithsonian",
+        "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
+      }
+    },
+    {
+      "id": "2027-01-01-14-q3",
+      "category": "Health and environment",
+      "story": "Smoking in the United Kingdom",
+      "question": "Under new legislation taking effect in the UK, people born in or after which year are legally prohibited from buying tobacco products and cigarettes?",
+      "options": ["2009", "2000", "2012", "2005"],
+      "answerIndex": 0,
+      "explanation": "The UK's Tobacco and Vapes Act 2026 makes it illegal to sell tobacco products to anyone born from 2009 onwards.",
+      "context": "Smoking in the United Kingdom: The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/Smoking_in_the_United_Kingdom",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/somalia-expresses-grave-concern-over-us-remittances-ban"
+        "url": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk"
       }
     },
     {
-      "id": "2026-12-30-15-q7",
-      "category": "Law and crime",
-      "story": "2022 Greek surveillance scandal",
-      "question": "Government ministers were barred from giving testimony during an appeals trial regarding the alleged use of Predator spyware in which European country?",
-      "options": ["Greece", "Italy", "Cyprus", "Spain"],
-      "answerIndex": 0,
-      "explanation": "The Greek administration cited national security concerns when preventing ministers and deputies from testifying over the Predator wiretapping scandal.",
-      "context": "2022 Greek surveillance scandal: The Greek government prohibits ministers and deputy ministers from testifying in an appeals trial concerning its alleged use of Predator spyware to monitor dozens of individuals, citing national security concerns. The government denies using the software.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/2022_Greek_surveillance_scandal",
+      "id": "2027-01-01-4-q5",
+      "category": "Armed conflicts and attacks",
+      "story": "Middle Eastern crisis > Iran war > 2027 Israeli–United States strikes on Iran",
+      "question": "The United States military deployed a massive GBU-43/B MOAB weapon during strikes targeting military installations in which country?",
+      "options": ["Yemen", "Iran", "Syria", "Iraq"],
+      "answerIndex": 1,
+      "explanation": "US Central Command confirmed using the heavy MOAB munition against missile launch facilities and command targets located in Iran.",
+      "context": "Middle Eastern crisis > Iran war > 2027 Israeli–United States strikes on Iran: The United States Central Command confirms it dropped a GBU-43/B MOAB on Iran to target military commanders, missile launch sites, and the nuclear program.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/2027_Israeli%E2%80%93United_States_strikes_on_Iran",
       "readMore": {
-        "publisher": "AFP via RFI",
-        "url": "https://www.rfi.fr/en/middle-east/20261230-greece-bans-ministers-from-testifying-in-israeli-made-spyware-trial"
+        "publisher": "Air & Space Forces Magazine",
+        "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
       }
     },
     {
-      "id": "2026-12-31-4-q2",
+      "id": "2027-01-01-13-q2",
       "category": "Business and economy",
-      "story": "Economic policy of the second Trump administration > Rwanda–United States relations, South Africa–United States relations",
-      "question": "US President Donald Trump announced that preferential trade privileges under the African Growth and Opportunity Act would end for South Africa and which other nation?",
-      "options": ["Kenya", "Nigeria", "Rwanda", "Ghana"],
-      "answerIndex": 2,
-      "explanation": "Donald Trump signed a proclamation withdrawing trade benefits from both Rwanda and South Africa for failing to meet the scheme's criteria.",
-      "context": "Economic policy of the second Trump administration > Rwanda–United States relations, South Africa–United States relations: U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
-      "topicUrl": "https://en.wikipedia.org/wiki/Rwanda%E2%80%93United_States_relations",
+      "story": "Collapse of Evergrande Group",
+      "question": "A major property subsidiary of which struggling Asian real estate giant was declared bankrupt by a court in Guangzhou after failing to clear its debts?",
+      "options": [
+        "Sino-Ocean Group",
+        "Country Garden",
+        "Kaisa Group",
+        "Evergrande Group"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hengda Real Estate Group, the core property arm of China's Evergrande Group, was officially declared bankrupt because its assets could no longer meet its financial liabilities.",
+      "context": "Collapse of Evergrande Group: An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/Collapse_of_Evergrande_Group",
       "readMore": {
         "publisher": "AFP",
-        "url": "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal"
+        "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
       }
     },
     {
-      "id": "2026-12-30-18-q8",
-      "category": "Law and crime",
-      "story": "Odebrecht case",
-      "question": "Ricardo Martinelli, who was sentenced in absentia to ten years behind bars for money laundering tied to the Odebrecht scandal, is the former president of which country?",
-      "options": ["Panama", "Guatemala", "Honduras", "Costa Rica"],
-      "answerIndex": 0,
-      "explanation": "A court in Panama handed down a ten-year prison sentence and an $11 million fine to the nation's former leader Ricardo Martinelli.",
-      "context": "Odebrecht case: A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company Odebrecht. Martinelli resides in Colombia under political asylum.",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
-      "topicUrl": "https://en.wikipedia.org/wiki/Odebrecht_case",
+      "id": "2027-01-01-15-q4",
+      "category": "International relations",
+      "story": "Malaysia–Singapore relations",
+      "question": "Travel requirements between Singapore and which neighbouring nation were updated after an online digital arrival card exemption was ended?",
+      "options": ["Thailand", "Vietnam", "Malaysia", "Indonesia"],
+      "answerIndex": 2,
+      "explanation": "Singaporean citizens must now complete the online Malaysia Digital Arrival Card prior to crossing the border into Malaysia.",
+      "context": "Malaysia–Singapore relations: The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+      "topicUrl": "https://en.wikipedia.org/wiki/Malaysia%E2%80%93Singapore_relations",
       "readMore": {
-        "publisher": "AFP",
-        "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear"
       }
     }
   ]
